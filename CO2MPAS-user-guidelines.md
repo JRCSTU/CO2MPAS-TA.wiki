@@ -9,7 +9,7 @@
 
 ## Outline of the user guidelines
   
-[1.](https://github.com/VictorValverde/co2mpas/wiki/CO2MPAS-user-manual#1-aim-of-the-co2mpas-model) Aim of the CO<sub>2</sub>MPAS model.    
+[1.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#1-aim-of-the-co2mpas-model) Aim of the CO<sub>2</sub>MPAS model.    
 [2.](https://github.com/VictorValverde/co2mpas/wiki/CO2MPAS-user-manual#2-downloading-and-installing-the-software) Downloading and installing the software.  
 [3.](https://github.com/VictorValverde/co2mpas/wiki/CO2MPAS-user-manual#3-my-first-co2mpas-run) My first CO<sub>2</sub>MPAS run.    
 4. Exploring the output of the model.  
