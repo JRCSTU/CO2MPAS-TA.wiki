@@ -12,7 +12,7 @@
 [1.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#1-aim-of-the-co2mpas-model) Aim of the CO<sub>2</sub>MPAS model.    
 [2.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software) Downloading and installing the software.  
 [3.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#3-my-first-co2mpas-run) My first CO<sub>2</sub>MPAS run.    
-4. Exploring the output of the model.  
+[4.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model) Exploring the output of the model.  
   4.1 The summary file.  
   4.2 The complete output file.  
 5. Introducing a new vehicle.  
