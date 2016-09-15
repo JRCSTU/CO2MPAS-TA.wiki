@@ -13,16 +13,18 @@
 [2.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software) Downloading and installing the software.  
 [3.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#3-my-first-co2mpas-run) My first CO<sub>2</sub>MPAS run.    
 [4.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model) Exploring the output of the model.  
-  4.1 The summary file.  
-  4.2 The complete output file.  
-5. Introducing a new vehicle.  
-  5.1 Creating an empty input file.  
-  5.2 Filling in the template.  
+  1. The summary file.  
+  2. The complete output file.  
+  
+[5.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#5-introducing-a-new-vehicle) Introducing a new vehicle.  
+  1. Creating an empty input file.  
+  2. Filling in the template.  
      5.2.1 Inputs tab.  
      5.2.2 Vehicle signals: the time series.  
      5.2.3 Gearbox ratios and velocity speed ratios.  
      5.2.4 T1 map.  
-6. CO<sub>2</sub>MPAS execution options.    
+  
+[6.](). CO<sub>2</sub>MPAS execution options.    
   6.1 Getting only the summary file.  
   6.2 The schema. What it is and how to by-pass it.    
   6.3 The CO<sub>2</sub>MPAS cache. What is it and how to avoid it.  
