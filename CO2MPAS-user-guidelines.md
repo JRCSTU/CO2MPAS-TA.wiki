@@ -23,16 +23,16 @@
      2. Vehicle signals: the time series.  
      3. Gearbox ratios and velocity speed ratios.  
      4. T1 map.  
-  
+   
 [6.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-execution-options) CO<sub>2</sub>MPAS execution options.    
   1. Getting only the summary file.  
   2. The schema. What it is and how to by-pass it.    
   3. The CO<sub>2</sub>MPAS cache. What is it and how to avoid it.  
   4. The workflow. How to print and explore it.    
   5. Crafting a personalised output file.    
-  6. Getting additional information regarding the CO<sub>2</sub>MPAS run. 
+  6. Getting additional information regarding the CO<sub>2</sub>MPAS run.   
      
-7. Untangling CO<sub>2</sub>MPAS error messages.  
+[7](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-execution-options). Untangling CO<sub>2</sub>MPAS error messages.  
 2. Aligning time series, the datasync tool.  
 3. Updating CO<sub>2</sub>MPAS.  
 4. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
