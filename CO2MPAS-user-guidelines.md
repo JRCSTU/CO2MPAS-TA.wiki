@@ -13,30 +13,31 @@
 [2.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software) Downloading and installing the software.  
 [3.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#3-my-first-co2mpas-run) My first CO<sub>2</sub>MPAS run.    
 [4.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model) Exploring the output of the model.  
-  * The summary file.  
-  * The complete output file.  
+  1. The summary file.  
+  2. The complete output file.  
   
 [5.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#5-introducing-a-new-vehicle) Introducing a new vehicle.  
-  * Creating an empty input file.  
-  * Filling in the template.  
-     5.2.1 Inputs tab.  
-     5.2.2 Vehicle signals: the time series.  
-     5.2.3 Gearbox ratios and velocity speed ratios.  
-     5.2.4 T1 map.  
+  1. Creating an empty input file.  
+  2. Filling in the template.  
+     1. Inputs tab.  
+     2. Vehicle signals: the time series.  
+     3. Gearbox ratios and velocity speed ratios.  
+     4. T1 map.  
   
 [6.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-execution-options) CO<sub>2</sub>MPAS execution options.    
-  6.1 Getting only the summary file.  
-  6.2 The schema. What it is and how to by-pass it.    
-  6.3 The CO<sub>2</sub>MPAS cache. What is it and how to avoid it.  
-  6.4 The workflow. How to print and explore it.    
-  6.5 Crafting a personalised output file.    
-  6.6 Getting additional information regarding the CO<sub>2</sub>MPAS run.    
+  1. Getting only the summary file.  
+  2. The schema. What it is and how to by-pass it.    
+  3. The CO<sub>2</sub>MPAS cache. What is it and how to avoid it.  
+  4. The workflow. How to print and explore it.    
+  5. Crafting a personalised output file.    
+  6. Getting additional information regarding the CO<sub>2</sub>MPAS run. 
+     
 7. Untangling CO<sub>2</sub>MPAS error messages.  
-8. Aligning time series, the datasync tool.  
-9. Updating CO<sub>2</sub>MPAS.  
-10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
-11. How to assess CO<sub>2</sub>MPAS results.  
-12. Glossary of terms used in CO<sub>2</sub>MPAS.   
+2. Aligning time series, the datasync tool.  
+3. Updating CO<sub>2</sub>MPAS.  
+4. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
+5. How to assess CO<sub>2</sub>MPAS results.  
+6. Glossary of terms used in CO<sub>2</sub>MPAS.   
 
 ***
 
@@ -58,6 +59,9 @@ CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/w
 ## 3. My first CO<sub>2</sub>MPAS run.        
 ## 4. Exploring the output of the model.  
 ## 5. Introducing a new vehicle.  
+By default, CO<sub>2</sub>MPAS model makes use of the theoretical WLTP and NEDC cycles. It is possible however overwrite the theoretical cycles with driven ones by using the ad-hoc tabs in the CO<sub>2</sub>MPAS input file.  
+The prediction.WLTP tab can be fed with times, velocities and gearshifting as measured during the WLTP test.  
+The prediction.NEDC tab can be fed with times, velocities and gearshifting as measured during the NEDC test. This is a utility that can be used to run capped NEDC cycles, NEDC cycles that use a particular gearshifting (starting from 2nd gear) or for class 2 NEDC cycles.  
 ## 6. CO<sub>2</sub>MPAS execution options.    
 ## 7. Untangling CO<sub>2</sub>MPAS error messages.  
 ## 8. Aligning time series, the datasync tool.  
