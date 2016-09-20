@@ -32,7 +32,7 @@
   5. Crafting a personalised output file.    
   6. Getting additional information regarding the CO<sub>2</sub>MPAS run.   
      
-[7](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-execution-options). Untangling CO<sub>2</sub>MPAS error messages.  
+[7.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-untangling-co2mpas-error-messages). Untangling CO<sub>2</sub>MPAS error messages.  
 2. Aligning time series, the datasync tool.  
 3. Updating CO<sub>2</sub>MPAS.  
 4. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
