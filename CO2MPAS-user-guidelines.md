@@ -36,7 +36,7 @@
 8. Aligning time series, the datasync tool.  
 9. Updating CO<sub>2</sub>MPAS.  
 10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
-11. How to assess CO<sub>2</sub>MPAS results.  
+[11. How to assess CO<sub>2</sub>MPAS results.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#11-how-to-assess-co2mpas-results)  
 [12. Glossary of terms used in CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#12-glossary-of-terms-used-in-co2mpas)   
 
 ***
