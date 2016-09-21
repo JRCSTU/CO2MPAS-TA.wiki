@@ -3,7 +3,7 @@
 
 ### This page contains user guidelines intended for first users of CO<sub>2</sub>MPAS. It contains the explanations and definitions required to understand how to use the model, understand its needs, and analyse its outputs. These guidelines are particularly written for users without specific IT knowledge.   
   
-### Furthermore, the document contains a glossary with the definitions of the variables used in CO<sub>2</sub>MPAS.    
+### Furthermore, the document contains a [glossary](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#12-glossary-of-terms-used-in-co2mpas) with the definitions of the variables used in CO<sub>2</sub>MPAS.    
 
 ***
 
@@ -37,7 +37,7 @@
 9. Updating CO<sub>2</sub>MPAS.  
 10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
 11. How to assess CO<sub>2</sub>MPAS results.  
-12. Glossary of terms used in CO<sub>2</sub>MPAS.   
+[12. Glossary of terms used in CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#12-glossary-of-terms-used-in-co2mpas)   
 
 ***
 
