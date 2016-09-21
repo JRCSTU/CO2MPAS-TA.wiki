@@ -71,3 +71,62 @@ The prediction.NEDC tab can be fed with times, velocities and gearshifting as me
 ## 10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
 ## 11. How to assess CO<sub>2</sub>MPAS results
 ## 12. Glossary of terms used in CO<sub>2</sub>MPAS.  
+* NEDC
+* WLTP
+* engine_idle_fuel_consumption
+* fuel_type
+* engine_fuel_lower_heating_value
+* fuel_carbon_content
+* engine_capacity
+* engine_stroke
+* engine_max_power
+* engine_max_speed_at_max_power
+* engine_max_speed
+* engine_max_torque
+* idle_engine_speed_median
+* engine_idle_fuel_consumption
+* final_drive_ratio
+* r_dynamic
+* gear_box_type
+* start_stop_activation_time
+* alternator_nominal_voltage
+* battery_capacity
+* initial_state_of_charge NEDC
+* initial_temperature NEDC
+* initial_state_of_charge WLTP-H
+* initial_temperature WLTP-H
+* initial_state_of_charge WLTP-L
+* initial_temperature WLTP-L
+* alternator_efficiency
+* velocity_speed_ratios
+* co2_params
+* gear_box_ratios
+* full_load_speeds
+* full_load_torques
+* full_load_powers
+* vehicle_mass
+* f0
+* f1
+* f2
+* target co2_emission_low WLTP
+* target co2_emission_medium WLTP
+* target co2_emission_high WLTP
+* target co2_emission_extra_high WLTP
+* target co2_emission_UDC NEDC
+* target co2_emission_EUDC NEDC
+* target co2_emission_value NEDC
+* n_dyno_axes NEDC
+* n_wheel_drive NEDC
+* engine_is_turbo
+* has_start_stop
+* has_energy_recuperation
+* engine_has_variable_valve_actuation
+* has_thermal_management
+* engine_has_direct_injection
+* has_lean_burn
+* engine_has_cylinder_deactivation
+* has_exhausted_gas_recirculation
+* has_particle_filter
+* has_selective_catalytic_reduction 
+* has_nox_storage_catalyst
+* has_torque_converter
