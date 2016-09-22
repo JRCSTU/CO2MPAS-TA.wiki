@@ -57,6 +57,30 @@ CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/w
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/win-co2mpas.png)
    
 ## 3. My first CO<sub>2</sub>MPAS run.        
+The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file.  
+To get familiar with this input file it is advisable to first use the demo files that are provided with CO<sub>2</sub>MPAS. In order to create the demo files click on the Windows Start-Menu --> All Programs --> CO2MPAS --> New CO2MPAS demos --> when the pop-up menu appears, select the folder that will contain the demo files --> The demo files (.xlsx) have been created in the designated folder.
+
+![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/CreateDemos.gif)
+
+Welcome to the CO2MPAS declaration file.
+
+All the inputs required to run simulations with the CO2MPAS model are provided through this file.
+Tabs marked in red are required for the model to run in declaration mode.
+
+The Inputs tab has to be necessarily filled in to run simulations. This tab contains information regarding the simulated vehicle: characteristics of the engine, fuel, gearbox, tyres, and battery; road loads; CO2 emission targets; drive modes; and further optional installed technologies. Compulsary cells are marked in yellow. Green cells are optional, and they are not used by the model. They are used for reporting purposes.
+
+The NEDC-H and NEDC-L tabs are optional. These tabs are intended to be populated with the time series measured during the NEDC-H and NEDC-L tests, respectively: time, velocity, gear, engine speed, engine coolant temperature, engine load, engine power, alternator and battery currents, fuel consumption, CO2 emission. These time series are considered as targets by the model. Columns must have the same length.
+
+The WLTP-H and WLTP-L tabs are intended to be populated with the time series measured during the WLTP-H and WLTP-L tests, respectively. The time series are used to calibrate the CO2MPAS model. At least one of the two tabs has to filled in to enable CO2MPAS model to run. The tabs contain the following time series: time, velocity, gear, engine speed, engine coolant temperature, engine load, engine power, alternator and battery currents. Optionally, the fuel consumption, CO2 emission. Columns must have the same length.
+
+The WLTP-Precon tab is required. By providing velocity, alternator current, and battery current time series from a preconditioning WLTP cycle, the model identifies the initial state of the vehicle.  In case an input needed to calibrate the model is not provided, the model selects it from the preconditioning’s outputs. Columns must have the same length.
+
+The prediction.WLTP is an optional tab. It aims at calculating reference Delta values (WLTP - NEDC emission values) according to WLTP velocity and gear shifting time series as calculated by specific tools. If the tab is left empty, the Delta values are calculated based on the theoretical WLTP velocities and gear shifts.
+
+The model requires the ratio of each gear to run. The data have to be provided in the gear_box_ratios tab.
+
+The T1_map tab is required. The T1 map (array of speed, torque, and power) of the tested vehicle has be provided here as a way to establish the full load curve.
+
 ## 4. Exploring the output of the model.  
 ## 5. Introducing a new vehicle.  
 By default, CO<sub>2</sub>MPAS model makes use of the theoretical WLTP and NEDC cycles. It is possible however overwrite the theoretical cycles with driven ones by using the ad-hoc tabs in the CO<sub>2</sub>MPAS input file.   
