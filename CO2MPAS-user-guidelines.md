@@ -62,7 +62,8 @@ To get familiar with this input file it is advisable to first use the demo files
 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/CreateDemos.gif)
 
-Welcome to the CO2MPAS declaration file.
+Here follows an overview of the contents of the CO2MPAS input file.  
+- The ```Outline``` tab Welcome to the CO2MPAS declaration file.
 
 All the inputs required to run simulations with the CO2MPAS model are provided through this file.
 Tabs marked in red are required for the model to run in declaration mode.
