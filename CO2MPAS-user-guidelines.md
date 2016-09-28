@@ -114,7 +114,9 @@ The prediction.NEDC tab can be fed with times, velocities and gearshifting as me
 * gear_box_type
 * start_stop_activation_time
 * alternator_nominal_voltage
+* alternator current: alternator current is considered negative when the current flows from the alternator to the electrical system of the vehicle.
 * battery_capacity
+* battey current: Battery current is assumed positive when charging the battery and negative when battery is depleted.  
 * initial_state_of_charge NEDC
 * initial_temperature NEDC
 * initial_state_of_charge WLTP-H
