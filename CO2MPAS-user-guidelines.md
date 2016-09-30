@@ -100,6 +100,16 @@ The prediction.WLTP tab can be fed with times, velocities and gearshifting as me
   
 The prediction.NEDC tab can be fed with times, velocities and gearshifting as measured during the NEDC test. This is a utility that can be used to run capped NEDC cycles, NEDC cycles that use a particular gearshifting (starting from 2nd gear) or for class 2 NEDC cycles.  
 ## 6. CO<sub>2</sub>MPAS execution options.    
+
+*     out-template: it is useful to store CO2MPAS outputs in a pre-populated Excel file whose path has to be indicated to either the GUI or the console.
+*     plot-workflow: this flag opens the workflow-plot in a browser after the CO2MPAS run is finished. The plot is a tool useful to investigate how CO2MPAS works and it enables to access in an easy way to all the intermediate calculations that the model computes for a single run.
+*     overwrite-cache: when CO2MPAS runs a file for the 1st time, it creates automatically a cache folder that enables faster simulations the next time the same file is run. This functionality was developed initially for internal validation of large number of input files on slightly different CO2MPAS versions. However, for normal CO2MPAS users, the recommendation is to over-write the cache each time the file is run to be sure that changes done in the input file are applied to the run. Therefore set it to yes in the GUI and use --overwrite-cache in the console.
+*     soft-validation: CO2MPAS uses a schema to assess the quality of the input file. This schema checks for example not having negative battery capacity and it sets limits for some parameters (for example initial SOC). If you are confident with the input provided, the schema can be by-passed using the --soft-validation flag when launching a simulation i.e >> co2mpas batch input -O output --soft-validation
+*     only-summary: used to get only the summary and not individual vehicle outputs. It is useful when running large number of vehicles to overload the computer with files that are not gonna be checked afterwards since the info of interest is already in the summary.
+*     force: when used (or set to yes in the GUI) it makes CO2MPAS to overwrite existing files with the same name. Usually it is not needed since CO2MPAS outputs have the date and our of the simulation launch but it can be useful if it is used combined with out-template.
+  
+In a default CO2MPAS run from the console (co2mpas batch input_folder -O output_folder) all the flags are set no. Therefore to make the same run from the GUI set them all to n.
+
 ## 7. Untangling CO<sub>2</sub>MPAS error messages.  
 ## 8. Aligning time series, the datasync tool.  
 ## 9. Updating CO<sub>2</sub>MPAS.  
