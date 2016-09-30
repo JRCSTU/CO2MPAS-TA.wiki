@@ -13,7 +13,7 @@
 [2. Downloading and installing the software.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software)   
 [3. My first CO<sub>2</sub>MPAS run.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#3-my-first-co2mpas-run)     
   1. Getting the demo files.  
-  2. Running the model.
+  2. Running the CO<sub>2</sub>MPAS model.
   
 [4. Exploring the output of the model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model)   
   1. The output file.  
@@ -59,19 +59,22 @@ To download CO<sub>2</sub>MPAS an install it in your computer follow the followi
 ![](https://co2mpas.io/_images/Co2mpasALLINONE-Extract.gif)    
 * Double-click on the INSTALL.bat file which will add CO<sub>2</sub>MPAS in the Windows Start-Menu.  
 * It is possible now to use CO<sub>2</sub>MPAS utilities from the Windows Start-Menu.  
-![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/win-co2mpas.png)
-     
+       
 Linux users with a Python-3 installation with the scientific Python libraries updated to the correspondent _All-in-One_ versions ([list of libraries](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Python_libraries_version)), can install the CO<sub>2</sub>MPAS package through the command console (_pip install co2mpas_).   
    
 ## 3. My first CO<sub>2</sub>MPAS run.        
 ### 3.1 Getting  the demo files.  
 The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file.  
   
-To get familiar with this input file it is advisable to first use the demo files that are provided with CO<sub>2</sub>MPAS. In order to create the demo files click on the Windows Start-Menu --> All Programs --> CO2MPAS --> New CO2MPAS demos --> when the pop-up menu appears, select the folder that will contain the demo files --> The demo files (.xlsx) have been created in the designated folder.
+To get familiar with this input file it is advisable to first use the demo files that are provided with CO<sub>2</sub>MPAS.  
+In order to get the demo files click on the Windows Start-Menu --> All Programs --> CO2MPAS --> New CO2MPAS demos --> when the pop-up menu appears, select the folder that will contain the demo files --> The demo files (.xlsx) have been created in the designated folder.
 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/CreateDemos.gif)
 
-
+### 3.2 Running the CO<sub>2</sub>MPAS model.  
+To run CO<sub>2</sub>MPAS using the demo files as input simply use the click "Run CO2MPAS" from the Windows Start-Menu.  
+![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/win-co2mpas.png) 	
+  
 ## 4. Exploring the output of the model.  
 ## 5. Introducing a new vehicle.  
 Here follows an overview of the contents of the CO2MPAS input file.  
