@@ -42,12 +42,17 @@
 ***
 
 ## 1. Aim of the CO<sub>2</sub>MPAS model.    
-CO<sub>2</sub>MPAS is a CO<sub>2</sub> and fuel consumption simulator for light-duty vehicles (cars and vans), specifically developed to back-translate CO<sub>2</sub> emissions [gCO<sub>2</sub>/km] from WLTP cycles into NEDC ones, according to the EU legislation.  
+CO<sub>2</sub>MPAS is a CO<sub>2</sub> simulator for light-duty vehicles (cars and vans), specifically developed to back-translate CO<sub>2</sub> emissions [gCO<sub>2</sub>/km] from WLTP cycles into NEDC ones, according to the EU legislation.  
   
 Essentially, the CO<sub>2</sub>MPAS model reads data measured during a WLTP test of a given vehicle and predicts the CO<sub>2</sub> emission value that this same vehicle would have on a NEDC test.   
   
 ## 2. Downloading and installing the software.  
-CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) programming language which is a "platform independent software" meaning that it can run on Microsoft Windows, Linux and Mac OS X computers. The CO<sub>2</sub>MPAS-Team has crafted an installation file (called _All-in-One_) that contains all the utilities needed to run CO<sub>2</sub>MPAS in computers running Windows or Mac OS. To download CO<sub>2</sub>MPAS an install it in your computer follow the following steps. Linux users with a Python-3 installation with all scientific packages updated to their latest versions, can install the CO<sub>2</sub>MPAS package through the command console (_pip install co2mpas_).   
+CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) programming language. The CO<sub>2</sub>MPAS _All-in-One_ is a utility developed by the CO<sub>2</sub>MPAS-Team to provide users a fully functional Python environment to be able to run the CO<sub>2</sub>MPAS tool. It is important to be aware that CO<sub>2</sub>MPAS results depend on the version of the Python libraries installed in the computer. Therefore slightly different CO<sub>2</sub> predictions may ocurr for different combinations of Python libraries. The _All-in-One_ contains all the Python libraries (updated to their last version at the time of the release) needed to run CO<sub>2</sub>MPAS in computers running Windows or Mac OS. For type-approval declaration purposes it is mandatory to run CO<sub>2</sub>MPAS through the _All-in-One_ utility since this is the only way to guarantee that the CO<sub>2</sub>MPAS results are reproducable (exactly the same when run in different computers) and replicable (same result for different runs in the same computer).
+
+
+To download CO<sub>2</sub>MPAS an install it in your computer follow the following steps. 
+
+Linux users with a Python-3 installation with all scientific packages updated to their latest versions, can install the CO<sub>2</sub>MPAS package through the command console (_pip install co2mpas_).   
      
 * Download the _All-in-One_ from this [link](https://files.co2mpas.io/LATEST/co2mpas_ALLINONE-64bit-v1.3.0.7z). Note that it is a compressed file weighting 423 MB file.  
 * Uncompress the _All-in-One_ file that has a .7z extension with the 7-zip software. This software is similar to winzip and winrar but unlike those 7-zip avoids out-of-memory errors when expanding long directories. 7-zip software can be downloaded for free from [here](http://portableapps.com/apps/utilities/7-zip_portable).   
