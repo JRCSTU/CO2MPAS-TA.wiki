@@ -12,6 +12,9 @@
 [1. Aim of the CO<sub>2</sub>MPAS model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#1-aim-of-the-co2mpas-model)     
 [2. Downloading and installing the software.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software)   
 [3. My first CO<sub>2</sub>MPAS run.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#3-my-first-co2mpas-run)     
+  1. Getting the demo files.  
+  2. Running the model.
+  
 [4. Exploring the output of the model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model)   
   1. The output file.  
   2. The summary file.  
@@ -58,14 +61,19 @@ To download CO<sub>2</sub>MPAS an install it in your computer follow the followi
 * It is possible now to use CO<sub>2</sub>MPAS utilities from the Windows Start-Menu.  
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/win-co2mpas.png)
      
-Linux users with a Python-3 installation with the scientific Python libraries updated to the correspondent _All-in-One_ versions ([list of libraries](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/All-in-One_Python_lib_version.txt)), can install the CO<sub>2</sub>MPAS package through the command console (_pip install co2mpas_).   
+Linux users with a Python-3 installation with the scientific Python libraries updated to the correspondent _All-in-One_ versions ([list of libraries](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Python_libraries_version)), can install the CO<sub>2</sub>MPAS package through the command console (_pip install co2mpas_).   
    
 ## 3. My first CO<sub>2</sub>MPAS run.        
+### 3.1 Getting  the demo files.  
 The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file.  
+  
 To get familiar with this input file it is advisable to first use the demo files that are provided with CO<sub>2</sub>MPAS. In order to create the demo files click on the Windows Start-Menu --> All Programs --> CO2MPAS --> New CO2MPAS demos --> when the pop-up menu appears, select the folder that will contain the demo files --> The demo files (.xlsx) have been created in the designated folder.
 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/CreateDemos.gif)
 
+
+## 4. Exploring the output of the model.  
+## 5. Introducing a new vehicle.  
 Here follows an overview of the contents of the CO2MPAS input file.  
 - The ```Outline``` tab Welcome to the CO2MPAS declaration file.
 
@@ -86,8 +94,6 @@ The model requires the ratio of each gear to run. The data have to be provided i
 
 The T1_map tab is required. The T1 map (array of speed, torque, and power) of the tested vehicle has be provided here as a way to establish the full load curve.
 
-## 4. Exploring the output of the model.  
-## 5. Introducing a new vehicle.  
 By default, CO<sub>2</sub>MPAS model makes use of the theoretical WLTP and NEDC cycles. It is possible however overwrite the theoretical cycles with driven ones by using the ad-hoc tabs in the CO<sub>2</sub>MPAS input file.   
   
 The prediction.WLTP tab can be fed with times, velocities and gearshifting as measured during the WLTP test.  
