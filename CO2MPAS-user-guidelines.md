@@ -121,7 +121,17 @@ In a default CO2MPAS run from the console (co2mpas batch input_folder -O output_
 ## 9. Updating CO<sub>2</sub>MPAS.  
 ## 10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
 ## 11. How to assess CO<sub>2</sub>MPAS results
+This section provides instructions on CO<sub>2</sub>MPAS usage so that one can be confident that the tool is used as it is originally planed and with all its potential.  
 
+- make sure that the version is the correct one and the code is coming from the original source.
+- the CO2MPAS input file has _all the data and only the data_ required for its use.
+- check that the installed libraries of python are the ones distributed with the All-in-One and not updates have been manually done.
+- download your version of the official co2mpas and run the output file (it also works as an input).
+- check that electric currents for alternator are: a. not greater than zero (with the exception of engine start events), b. zero (+-0.3A) when the engine is switched off
+- check that all necessary input data have been provided as should. this covers also time series (velocity, engine rpm, engine load, alternator current, battery current etc)
+- Check that no NEDC input data (time, velocity, gears) are provided without being necessary. Such data should be provided only in cases where the vehicle cannot perform the full NEDC (speed limiter) or in case alternative gearshiftings are allowed (eg starting directly from second gear).
+- Check that the expected Start Stop function actually occurs at the same second or after the second that has been declared in the input (eg if declared 30sec first engine stop in the measurement data should occur at time>=30)
+- In case of automatic vehicles check that predicted engine RPMs during UDC and EUDC plateaus are not lower than those actually measured. If lower than those actually measured repeat the simulation with the input variable ("fuel saving A/T strategy") set to 0 and compared which of the two RPM predictions returns the lowest error compared to the measured RPM signal.
 
 ## 12. Glossary of terms used in CO<sub>2</sub>MPAS.  
 * NEDC
