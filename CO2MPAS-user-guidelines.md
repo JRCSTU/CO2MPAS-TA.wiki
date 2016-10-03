@@ -76,6 +76,9 @@ To run CO<sub>2</sub>MPAS using the demo files as input simply use the click "Ru
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/win-co2mpas.png) 	
   
 ## 4. Exploring the output of the model.  
+
+Note that differences in the output of CO2MPAS between 2 identical runs (same computer, same input file, same flags) may occur due to the rounding of decimals > 12th position.    
+
 ## 5. Introducing a new vehicle.  
 Here follows an overview of the contents of the CO2MPAS input file.  
 - The ```Outline``` tab Welcome to the CO2MPAS declaration file.
