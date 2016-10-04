@@ -82,7 +82,11 @@ Follow these steps to run CO<sub>2</sub>MPAS using the demo files as input:
 - the outputs of the model are generated in the co2mpas_ALLINONE-64bit-vx.x.x folder.  
    
 ## 4. Exploring the output of the model.  
+CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional summary file that contains a set of results from each input file. is built in such a way that the nomenclature of the output and summar files is as follows: 
+- date-input
+- date-summary
 
+### 4.1 The output file
 Note that differences in the output of CO2MPAS between 2 identical runs (same computer, same input file, same flags) may occur due to the rounding of decimals > 12th position.    
 
 ## 5. Introducing a new vehicle.  
@@ -143,7 +147,7 @@ This section provides instructions on CO<sub>2</sub>MPAS usage so that one can b
 * NEDC
 * WLTP
 * engine_idle_fuel_consumption
-* fuel_type
+* fuel_type: diesel, gasoline, LPG, NG or biomethane, ethanol(E85), biodiesel
 * engine_fuel_lower_heating_value
 * fuel_carbon_content
 * engine_capacity
