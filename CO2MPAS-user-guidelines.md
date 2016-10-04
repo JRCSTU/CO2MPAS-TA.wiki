@@ -3,7 +3,7 @@
 
 ### This page contains user guidelines intended for first users of CO<sub>2</sub>MPAS. It contains the explanations and definitions required to understand how to use the model, understand its needs, and analyse its outputs. These guidelines are particularly written for users without specific IT knowledge.   
   
-### Furthermore, the document contains a [glossary](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#12-glossary-of-terms-used-in-co2mpas) with the definitions of the variables used in CO<sub>2</sub>MPAS.    
+### Furthermore, the document contains a [glossary](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary) with the definitions of the variables used in CO<sub>2</sub>MPAS.    
 
 ***
 
@@ -41,7 +41,7 @@
 [9. Updating CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#9-updating-co2mpas)  
 [10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#10-reporting-bugserrors-asking-questions-to-the-co2mpas-team)  
 [11. How to assess CO<sub>2</sub>MPAS results.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#11-how-to-assess-co2mpas-results)  
-[12. Glossary of terms used in CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#12-glossary-of-terms-used-in-co2mpas)   
+[12. Glossary of terms used in CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary)   
 
 ***
 
@@ -147,68 +147,3 @@ This section provides instructions on CO<sub>2</sub>MPAS usage so that one can b
 - Check that no NEDC input data (time, velocity, gears) are provided without being necessary. Such data should be provided only in cases where the vehicle cannot perform the full NEDC (speed limiter) or in case alternative gearshiftings are allowed (eg starting directly from second gear).
 - Check that the expected Start Stop function actually occurs at the same second or after the second that has been declared in the input (eg if declared 30sec first engine stop in the measurement data should occur at time>=30)
 - In case of automatic vehicles check that predicted engine RPMs during UDC and EUDC plateaus are not lower than those actually measured. If lower than those actually measured repeat the simulation with the input variable ("fuel saving A/T strategy") set to 0 and compared which of the two RPM predictions returns the lowest error compared to the measured RPM signal.
-
-## 12. Glossary of terms used in CO<sub>2</sub>MPAS.  
-* NEDC: New European Driving Cycle
-* WLTP: Worldwide harmonized Light vehicles Test Procedures
-* engine_idle_fuel_consumption: Idle fuel consumption of the vehicle in warm conditions. What is the idling fuel consumption of the vehicle when velocity is 0, Start-stop system is disengaged, and battery SOC is at balance conditions?
-* fuel_type: diesel, gasoline, LPG, NG or biomethane, ethanol(E85), biodiesel
-* engine_fuel_lower_heating_value: Lower heating value of fuel used in the test
-* fuel_carbon_content
-* engine_capacity
-* engine_stroke
-* engine_max_power
-* engine_max_speed_at_max_power
-* engine_max_speed
-* engine_max_torque
-* idle_engine_speed_median
-* engine_idle_fuel_consumption
-* final_drive_ratio
-* r_dynamic
-* gear_box_type
-* start_stop_activation_time
-* alternator_nominal_voltage
-* alternator current: alternator current is considered negative when the current flows from the alternator to the electrical system of the vehicle.
-* battery_capacity
-* battey current: Battery current is assumed positive when charging the battery and negative when battery is depleted.  
-* initial_state_of_charge NEDC
-* initial_temperature NEDC
-* initial_state_of_charge WLTP-H
-* initial_temperature WLTP-H
-* initial_state_of_charge WLTP-L
-* initial_temperature WLTP-L
-* alternator_efficiency
-* velocity_speed_ratios
-* co2_params
-* gear_box_ratios
-* full_load_speeds
-* full_load_torques
-* full_load_powers
-* vehicle_mass
-* f0
-* f1
-* f2
-* target co2_emission_low WLTP
-* target co2_emission_medium WLTP
-* target co2_emission_high WLTP
-* target co2_emission_extra_high WLTP
-* target co2_emission_UDC NEDC
-* target co2_emission_EUDC NEDC
-* target co2_emission_value NEDC
-* n_dyno_axes NEDC
-* n_wheel_drive NEDC
-* engine_is_turbo
-* has_start_stop
-* has_energy_recuperation
-* engine_has_variable_valve_actuation
-* has_thermal_management
-* engine_has_direct_injection
-* has_lean_burn
-* engine_has_cylinder_deactivation
-* has_exhausted_gas_recirculation
-* has_particle_filter
-* has_selective_catalytic_reduction 
-* has_nox_storage_catalyst
-* has_torque_converter
-* repeatability
-* reproducibility: Note that differences in the output of CO2MPAS between 2 identical runs (same computer, same input file, same flags) may occur due to the rounding of decimals > 12th position.
