@@ -18,7 +18,8 @@
 [4. Exploring the output of the model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model)   
   1. The output file.  
   2. The summary file.  
-  
+  3. The declaration file.  
+    
 [5. Introducing a new vehicle.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#5-introducing-a-new-vehicle)   
   1. Creating an empty input file.  
   2. Filling in the template.  
@@ -82,12 +83,16 @@ Follow these steps to run CO<sub>2</sub>MPAS using the demo files as input:
 - the outputs of the model are generated in the co2mpas_ALLINONE-64bit-vx.x.x folder.  
    
 ## 4. Exploring the output of the model.  
-CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional summary file that contains a set of results from each input file. is built in such a way that the nomenclature of the output and summar files is as follows: 
-- date-input
-- date-summary
+CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional summary file that contains a set of results from each input file. CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summar files is as follows: 
+- output file: YYYYMMDD_HHMMSS-inputfilename.xlsx
+- summary file: YYYYMMDD_HHMMSS-summary.xlsx
+- declaration file: YYYYMMDD_HHMMSS-declaration.pdf
 
 ### 4.1 The output file
-Note that differences in the output of CO2MPAS between 2 identical runs (same computer, same input file, same flags) may occur due to the rounding of decimals > 12th position.    
+
+### 4.2 The summary file
+
+### 4.3 The declaration file
 
 ## 5. Introducing a new vehicle.  
 Here follows an overview of the contents of the CO2MPAS input file.  
@@ -205,3 +210,5 @@ This section provides instructions on CO<sub>2</sub>MPAS usage so that one can b
 * has_selective_catalytic_reduction 
 * has_nox_storage_catalyst
 * has_torque_converter
+* repeatability
+* reproducibility: Note that differences in the output of CO2MPAS between 2 identical runs (same computer, same input file, same flags) may occur due to the rounding of decimals > 12th position.
