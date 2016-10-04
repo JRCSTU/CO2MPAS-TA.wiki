@@ -77,12 +77,10 @@ In order to get the demo files click on the Windows Start-Menu --> All Programs 
 Follow these steps to run CO<sub>2</sub>MPAS using the demo files as input:  
 - click "Run CO2MPAS" from the Windows Start-Menu.  
 - select the folder that contains the input files you want to run (the demos in this case). Note that all the Excel files contained in the folder will be run.   
-- select the running options. If nothing is changed, the defaults are overwrite-cache NO, plot-worfflow NO, soft-validation NO, only summary NO. template-output file: none.    
+- it is possible to set different CO<sub>2</sub>MPAS [running options](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-execution-options) from the pop-up menu. For the moment you can just click the "OK" button at the bottom and run CO<sub>2</sub>MPAS with the default running-options (NO out-template, overwrite-cache NO, force NO, only summary NO, plot-workflow NO, soft-validation NO).    
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/batchrunoptions.PNG)
-- click "OK".  
 - the outputs of the model are generated in the CO2MPAS folder.  
    
-
 ## 4. Exploring the output of the model.  
 
 Note that differences in the output of CO2MPAS between 2 identical runs (same computer, same input file, same flags) may occur due to the rounding of decimals > 12th position.    
