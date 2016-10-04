@@ -149,11 +149,11 @@ This section provides instructions on CO<sub>2</sub>MPAS usage so that one can b
 - In case of automatic vehicles check that predicted engine RPMs during UDC and EUDC plateaus are not lower than those actually measured. If lower than those actually measured repeat the simulation with the input variable ("fuel saving A/T strategy") set to 0 and compared which of the two RPM predictions returns the lowest error compared to the measured RPM signal.
 
 ## 12. Glossary of terms used in CO<sub>2</sub>MPAS.  
-* NEDC
-* WLTP
-* engine_idle_fuel_consumption
+* NEDC: New European Driving Cycle
+* WLTP: Worldwide harmonized Light vehicles Test Procedures
+* engine_idle_fuel_consumption: Idle fuel consumption of the vehicle in warm conditions. What is the idling fuel consumption of the vehicle when velocity is 0, Start-stop system is disengaged, and battery SOC is at balance conditions?
 * fuel_type: diesel, gasoline, LPG, NG or biomethane, ethanol(E85), biodiesel
-* engine_fuel_lower_heating_value
+* engine_fuel_lower_heating_value: Lower heating value of fuel used in the test
 * fuel_carbon_content
 * engine_capacity
 * engine_stroke
