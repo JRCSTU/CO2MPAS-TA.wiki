@@ -64,17 +64,16 @@ Linux users with a Python-3 installation with the scientific Python libraries up
    
 ## 3. My first CO<sub>2</sub>MPAS run.        
 The CO<sub>2</sub>MPAS tool can be used either through a [Graphical User Interface](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) or trough a [console](https://en.wikipedia.org/wiki/Command-line_interface).   
-The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI.   
-### 3.1 Getting  the demo files.  
-The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. 
+The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI.     
   
-To get familiar with this input file it is advisable to first use the demo files that are provided with CO<sub>2</sub>MPAS.  
+### 3.1 Getting  the demo files.  
+The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. The CO<sub>2</sub>MPAS tool is accompanied by a set of demo files which are pre-populated Excel files contaning realistic but fictitious data of vehicles.      
 In order to get the demo files click on the Windows Start-Menu --> All Programs --> CO2MPAS --> New CO2MPAS demos --> when the pop-up menu appears, select the folder that will contain the demo files --> The demo files (.xlsx) have been created in the designated folder.
 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/CreateDemos.gif)
 
 ### 3.2 Running the CO<sub>2</sub>MPAS model.  
-To run CO<sub>2</sub>MPAS using the demo files as input simply use the click "Run CO2MPAS" from the Windows Start-Menu.  
+To run CO<sub>2</sub>MPAS using the demo files as input click "Run CO2MPAS" from the Windows Start-Menu --> Select the folder that contains the input files you want to run. Note that all the Excel files contained in the folder will be run.
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/win-co2mpas.png) 	
   
 ## 4. Exploring the output of the model.  
