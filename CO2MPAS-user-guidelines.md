@@ -63,8 +63,10 @@ To download CO<sub>2</sub>MPAS an install it in your computer follow the followi
 Linux users with a Python-3 installation with the scientific Python libraries updated to the correspondent _All-in-One_ versions ([list of libraries](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Python_libraries_version)), can install the CO<sub>2</sub>MPAS package through the command console (_pip install co2mpas_).   
    
 ## 3. My first CO<sub>2</sub>MPAS run.        
+The CO<sub>2</sub>MPAS tool can be used either through a [Graphical User Interface](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) or trough a [console](https://en.wikipedia.org/wiki/Command-line_interface).   
+The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI.   
 ### 3.1 Getting  the demo files.  
-The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file.  
+The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. 
   
 To get familiar with this input file it is advisable to first use the demo files that are provided with CO<sub>2</sub>MPAS.  
 In order to get the demo files click on the Windows Start-Menu --> All Programs --> CO2MPAS --> New CO2MPAS demos --> when the pop-up menu appears, select the folder that will contain the demo files --> The demo files (.xlsx) have been created in the designated folder.
