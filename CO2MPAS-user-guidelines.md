@@ -153,7 +153,7 @@ It is possible to contact the CO<sub>2</sub>MPAS-Team to notify bugs/errors in t
 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/co2mpas/newissueinGH.gif)
   
-Alternatively, you can send an e-mail to the CO<sub>2</sub>MPAS functional mailbox: [CO2MPAS@jrc.ec.europa.eu](@CO2MPAS@jrc.ec.europa.eu)  
+Alternatively, you can send an e-mail to the CO<sub>2</sub>MPAS functional mailbox: [CO2MPAS@jrc.ec.europa.eu](mailto:CO2MPAS@jrc.ec.europa.eu)  
 
 ## 11. How to assess CO<sub>2</sub>MPAS results
 This section provides instructions on CO<sub>2</sub>MPAS usage so that one can be confident that the tool is used as it is originally planed and with all its potential.  
