@@ -122,7 +122,7 @@ The prediction.WLTP tab can be fed with times, velocities and gearshifting as me
 The prediction.NEDC tab can be fed with times, velocities and gearshifting as measured during the NEDC test. This is a utility that can be used to run capped NEDC cycles, NEDC cycles that use a particular gearshifting (starting from 2nd gear) or for class 2 NEDC cycles.  
 
 ## 6. CO<sub>2</sub>MPAS execution options.    
-
+CO<sub>2</sub>MPAS has several execution options. This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
 *     out-template: it is useful to store CO<sub>2</sub>MPAS outputs in a pre-populated Excel file whose path has to be indicated to either the GUI or the console.
 *     plot-workflow: this flag opens the workflow-plot in a browser after the CO<sub>2</sub>MPAS run is finished. The plot is a tool useful to investigate how CO2MPAS works and it enables to access in an easy way to all the intermediate calculations that the model computes for a single run.
 *     overwrite-cache: when CO<sub>2</sub>MPAS runs a file for the 1st time, it creates automatically a cache folder that enables faster simulations the next time the same file is run. This functionality was developed initially for internal validation of large number of input files on slightly different CO<sub>2</sub>MPAS versions. However, for normal CO2MPAS users, the recommendation is to over-write the cache each time the file is run to be sure that changes done in the input file are applied to the run. Therefore set it to yes in the GUI and use --overwrite-cache in the console.
@@ -130,7 +130,7 @@ The prediction.NEDC tab can be fed with times, velocities and gearshifting as me
 *     only-summary: used to get only the summary and not individual vehicle outputs. It is useful when running large number of vehicles to overload the computer with files that are not gonna be checked afterwards since the info of interest is already in the summary.
 *     force: when used (or set to yes in the GUI) it makes CO<sub>2</sub>MPAS to overwrite existing files with the same name. Usually it is not needed since CO2MPAS outputs have the date and our of the simulation launch but it can be useful if it is used combined with out-template.
   
-In a default CO<sub>2</sub>MPAS run from the console (co2mpas batch input_folder -O output_folder) all the flags are set no. Therefore to make the same run from the GUI set them all to **n**.
+In a default CO<sub>2</sub>MPAS run from the console (co2mpas batch input_folder -O output_folder) all the flags are set no. Therefore to make the same run from the GUI set them all to **n**. Note that all the flags can be used in the same run of CO<sub>2</sub>MPAS.  
 
 ## 7. Untangling CO<sub>2</sub>MPAS error messages.  
 Here is a list of the most common errors reported by the CO<sub>2</sub>MPAS software.   
@@ -138,6 +138,10 @@ Here is a list of the most common errors reported by the CO<sub>2</sub>MPAS soft
 - Selection error (%s): '  Models %s need a score.
 
 ## 8. Aligning time series, the datasync tool.  
+The CO<sub>2</sub>MPAS auto-calibrates based on the provided WLTP time series before predicting NEDC. The calibration of the model requires that the time series taken from the dyno and from the OBD are aligned. The time alignment of the time series is essential for an adequate functioning of the CO<sub>2</sub>MPAS model. The model might fail in case the time series are time-shifted and/or with different sampling rates. Even if a CO<sub>2</sub>MPAS run succeeds, the results may not be accurate enough if the signals are misaligned.  
+  
+As an aid tool for CO<sub>2</sub>MPAS, the datasync command-line tool has been provided together with the main program to help synchronizing the time series. This command reads one or more tables from excel-files and synchronizes their columns. The syntax of this utility command is given by typing datasync --help in the command line.   
+  
 ## 9. Updating CO<sub>2</sub>MPAS.  
 The CO<sub>2</sub>MPAS tool is subject to future updates which aim to improve its capabilities and/or correct bugs detected in the code. In the case that an update of CO<sub>2</sub>MPAS is available there are 2 possible scenarios:
 - That CO<sub>2</sub>MPAS is released **with** a new version of the _All-in-One_. In this case, delete the old _All-in-One_ folder from your computer, delete the CO2MPAS shortcut from the Windows Start-Menu, and proceed to a new installation of the updated _All-in-One_ described in [Section 2.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software)  
