@@ -135,8 +135,8 @@ In a default CO<sub>2</sub>MPAS run from the console (co2mpas batch input_folder
 ## 7. Untangling CO<sub>2</sub>MPAS error messages.  
 Here is a list of the most common errors reported by the CO<sub>2</sub>MPAS software.   
 - ValueError('Input error: %s is not a data node' % data_id)
-- Selection error (%s): '  Models %s need a score. \n' \
-- 
+- Selection error (%s): '  Models %s need a score.
+
 ## 8. Aligning time series, the datasync tool.  
 ## 9. Updating CO<sub>2</sub>MPAS.  
 The CO<sub>2</sub>MPAS tool is subject to future updates which aim to improve its capabilities and/or correct bugs detected in the code. In the case that an update of CO<sub>2</sub>MPAS is available there are 2 possible scenarios:
