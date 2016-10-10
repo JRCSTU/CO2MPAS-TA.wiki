@@ -140,9 +140,12 @@ Here is a list of the most common errors reported by the CO<sub>2</sub>MPAS soft
 ## 8. Aligning time series, the datasync tool.  
 ## 9. Updating CO<sub>2</sub>MPAS.  
 The CO<sub>2</sub>MPAS tool is subject to future updates which aim to improve its capabilities and/or correct bugs detected in the code. In the case that an update of CO<sub>2</sub>MPAS is available there are 2 possible scenarios:
-- That CO<sub>2</sub>MPAS is released **with** a new version of the _All-in-One_. In this case, delete the old _All-in-One_ folder from your computer, delete the CO2MPAS shortcut from the Windows Start-Menu, and proceed to a new installation of the updated _All-in-One_ described in [Section 2.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software)
+- That CO<sub>2</sub>MPAS is released **with** a new version of the _All-in-One_. In this case, delete the old _All-in-One_ folder from your computer, delete the CO2MPAS shortcut from the Windows Start-Menu, and proceed to a new installation of the updated _All-in-One_ described in [Section 2.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software)  
+  
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/co2mpas/delete.png)  
-- That CO<sub>2</sub>MPAS is released **without** a new version of the All-in-One. In this case, it is possible to update the version of the model following these steps: i) From the Windows Start-Menu launch the CO2MPAS bash console, ii) Uninstall the software by typying "pip uninstall co2mpas", and typing "y" when the tool asks for confirmation, iii) Install the new CO2MPAS version by typing "pip install co2mpas"
+  
+- That CO<sub>2</sub>MPAS is released **without** a new version of the All-in-One. In this case, it is possible to update the version of the model following these steps: i) From the Windows Start-Menu launch the CO2MPAS bash console, ii) Uninstall the software by typying "pip uninstall co2mpas", and typing "y" when the tool asks for confirmation, iii) Install the new CO2MPAS version by typing "pip install co2mpas"  
+  
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/co2mpas/updateCO2MPAS.gif)
   
 ## 10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
