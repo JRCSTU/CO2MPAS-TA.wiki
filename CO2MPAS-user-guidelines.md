@@ -151,6 +151,8 @@ The CO<sub>2</sub>MPAS tool is subject to future updates which aim to improve it
 ## 10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
 It is possible to contact the CO<sub>2</sub>MPAS-Team to notify bugs/errors in the software or to ask guidance regarging the use of the tool. To raise issues to the development team that could be beneficial for other users to check, you can create an issue in the Github page of CO<sub>2</sub>MPAS. Give as much information as possible regarding the problem faced and, if possible, provide files to the CO<sub>2</sub>MPAS-Team to be able to replicate the problem. Visit https://github.com/JRCSTU/CO2MPAS-TA/issues and creae a new issue. An automatic notification will be sent to the developers and you will receive notifications when an answer is provided. Make sure that your question has not yet been asked before by using the search box.  
 
+<img src="https://github.com/VictorValverde/CO2MPASreporting/blob/co2mpas/newissueinGH.gif" width="688">  
+  
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/co2mpas/newissueinGH.gif)
   
 Alternatively, you can send an e-mail to the CO<sub>2</sub>MPAS functional mailbox: [CO2MPAS@jrc.ec.europa.eu](mailto:CO2MPAS@jrc.ec.europa.eu)  
