@@ -113,13 +113,14 @@ Tabs marked in red are required for the model to run in declaration mode.
 
 - The ```T1_map tab``` is required. The T1 map (array of speed, torque, and power) of the tested vehicle has be provided here as a way to establish the full load curve.
 
-- The ```active_cylinder ratios``` is an optional tab which enables the user to set the adequate 
-
+- The ```active_cylinder ratios``` is an optional. Whenever a vehicle's engine is equipped with cylinder deactivation technology, set the ratios of deactivation of cylinders of the engine in this tab (i.e. a vehicle with 4 cylinders that deactivates 2 cylinders has a ratio of 0.5).
+  
 By default, CO<sub>2</sub>MPAS model makes use of the theoretical WLTP and NEDC cycles. It is possible however overwrite the theoretical cycles with driven ones by using the ad-hoc tabs in the CO<sub>2</sub>MPAS input file.   
   
 The prediction.WLTP tab can be fed with times, velocities and gearshifting as measured during the WLTP test.  
   
 The prediction.NEDC tab can be fed with times, velocities and gearshifting as measured during the NEDC test. This is a utility that can be used to run capped NEDC cycles, NEDC cycles that use a particular gearshifting (starting from 2nd gear) or for class 2 NEDC cycles.  
+
 ## 6. CO<sub>2</sub>MPAS execution options.    
 
 *     out-template: it is useful to store CO2MPAS outputs in a pre-populated Excel file whose path has to be indicated to either the GUI or the console.
