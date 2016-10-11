@@ -50,6 +50,10 @@ CO<sub>2</sub>MPAS is a CO<sub>2</sub> simulator for light-duty vehicles (cars a
   
 Essentially, the CO<sub>2</sub>MPAS model reads data measured during a WLTP test of a given vehicle and predicts the CO<sub>2</sub> emission value that this same vehicle would have on a NEDC test.   
   
+Two main scenarios are forseen in the use of CO<sub>2</sub>MPAS:
+- **WLTP interpolation family**: users provide road laods, mass, WLTP bag results and time series for both WLTP-H and WLTP-L, and road loads, masses, and NEDC declared CO<sub>2</sub> for both NEDC-H and NEDC-H. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H and NEDC-l based on WLTP-L.
+- **Individual vehicle use**: users provide road laods, masses, WLTP bag results and time series for WLTP-H, and road loads, mass, and NEDC declared CO<sub>2</sub> for NEDC-H. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H. 
+  
 ## 2. Downloading and installing the software.  
 CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) programming language. The CO<sub>2</sub>MPAS _All-in-One_ is a utility developed by the CO<sub>2</sub>MPAS-Team to provide users a fully functional Python environment to be able to run the CO<sub>2</sub>MPAS tool. It is important to be aware that CO<sub>2</sub>MPAS results depend on the version of the Python libraries installed in the computer. Therefore slightly different CO<sub>2</sub> predictions may ocurr for different combinations of Python libraries. The _All-in-One_ contains all the Python libraries (updated to their last version at the time of the release) needed to run CO<sub>2</sub>MPAS in computers running Windows or Mac OS. For type-approval declaration purposes it is mandatory to run CO<sub>2</sub>MPAS through the _All-in-One_ utility since this is the only way to guarantee that the CO<sub>2</sub>MPAS results are reproducible (same result when run in different computers) and replicable (same result for different runs in the same computer).
 
