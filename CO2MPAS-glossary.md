@@ -5,6 +5,29 @@
 * **``NEDC``:** New European Driving Cycle
 * **``WLTP``:** Worldwide harmonized Light vehicles Test Procedures
 * **``reproducibility``:** Note that differences in the output of CO2MPAS between 2 identical runs (same computer, same input file, same flags) may occur due to the rounding of decimals > 12th position.
+* **Hash-ID:** A very big number usually expressed in hexadecimal form that can be generated cryptographically from any kind of e-file based exclusively on its contents; even if a single bit of the file changes, its hash-id is guaranteed to be very different.
+* **electronic-file (e-file):** any information stored in electronic form that constitute the input or output of some software application.
+* **Git:** An an open-source version control system use for software development that organizes files in version folders, stored based on their SHA1 hashes.  It is distributed, in the sense that any git installation can communicate and exchange files and versions with any other installation.
+* **Git DB:** The git repository maintained by `dice` command that collects all files and reports generated during the Type Approving process with Co2mpas.  It is created by the TS and must be sent to the TAA.  Any *hash-ids* generated in the mean time are retrieved by this repo.
+  Alternative/related names: **Hash DB, Git repo DB, Git repo, Git db**
+* **IO:** Input/Output; when referring to a software application, we mean the internal interfaces that read and write files and streams of data from devices, databases or other external resources.
+* **OEM:** Original Equipment Manufacturers, i.e. Vehicle manufacturer 
+* **SHA1:** A fast and secure hashing algorithm with 160bit numbers (20 bytes, 40 hex digits), used also by *Git*.
+  Example:
+
+       SHA1(“Hi VECTO”) = 911907f21baea8215a38a10396403bd7cd81bddf
+
+* **Dice:** The CO2MPAS application responsible for producing a sampling flag that defines whether a Vehicle has to undergo a physical testing under NEDC (in addition to NEDC).
+  Alternative/related names: **dice application, sampling application, dice command**
+
+  
+## Reports & exchanged files
+
+* **output summary report:** The excel-sheet conveying possibly confidential information to the TAAs whether a co2mpas for a vehicle was successful, and what was the key results.
+  Alternative/related names: **output summary sheet, summary sheet, output summary report, summary report**
+* **dice report:** The excel-sheet containing non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs, to receive the sampling flag whether to run a real NEDC test.
+  Alternative/related names: **dice email, sampling response, sampling flag**
+
 
 ## Input file version
 * **``fuel_type``:** diesel, gasoline, LPG, NG or biomethane, ethanol(E85), biodiesel
@@ -103,12 +126,3 @@
 
 * **``n_dyno_axes.WLTP-H``:** Number of rotating axis of the dyno, _Default:2_
 * **``n_dyno_axes.WLTP-L``:** Number of rotating axis of the dyno, _Default:2_
-
-## Reports
-
-* **output summary report:** The excel-sheet conveying possibly confidential information to the TAAs whether a co2mpas for a vehicle was successful, and what was the key results.
-  Alternative/related names: **output summary sheet, summary sheet, output summary report, summary report**
-* **dice report:** The excel-sheet containing non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs, to receive the sampling flag whether to run a real NEDC test.
-  Alternative/related names: **dice email, sampling response, sampling flag**
-
-
