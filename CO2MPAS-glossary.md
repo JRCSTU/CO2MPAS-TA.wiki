@@ -104,7 +104,7 @@
 * **``n_dyno_axes.WLTP-H``:** Number of rotating axis of the dyno, _Default:2_
 * **``n_dyno_axes.WLTP-L``:** Number of rotating axis of the dyno, _Default:2_
 
-## Output
+## Reports
 
 * **output summary report:** The excel-sheet conveying possibly confidential information to the TAAs whether a co2mpas for a vehicle was successful, and what was the key results.
   Alternative/related names: **output summary sheet, summary sheet, output summary report, summary report**
