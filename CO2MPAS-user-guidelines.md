@@ -87,17 +87,19 @@ Follow these steps to run CO<sub>2</sub>MPAS using the demo files as input:
 - the outputs of the model are generated in the co2mpas_ALLINONE-64bit-vx.x.x folder.  
    
 ## 4. Exploring the output of the model.  
-CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional summary file that contains a set of results from each input file. CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summar files is as follows: 
-- output file: YYYYMMDD_HHMMSS-inputfilename.xlsx
-- summary file: YYYYMMDD_HHMMSS-summary.xlsx
-- declaration file: YYYYMMDD_HHMMSS-declaration.pdf
+CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional batch summary file that contains a set of results from each input file. From version 1.4.1 CO<sub>2</sub>MPAS also produces the report for sampling (dice report). CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summar files is as follows: 
+- output file: YYYYMMDD_HHMMSS-inputfilename.xlsx   
+- batch summary file: YYYYMMDD_HHMMSS-summary.xlsx
+- dice report: YYYYMMDD_HHMMSS-declaration.xlsx      
 
 ### 4.1 The output file
-
-### 4.2 The summary file
-
-### 4.3 The declaration file
-
+The excel-sheet conveying possibly confidential information to the TAAs whether a co2mpas for a vehicle was successful, and what was the key results.     
+   
+### 4.2 The batch summary file
+  
+### 4.3 The dice report
+The excel-sheet containing non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs, to receive the sampling flag whether to run a real NEDC test. Alternative/related names: dice email, sampling response, sampling flag.   
+   
 ## 5. Introducing a new vehicle.  
 Here follows an overview of the contents of the CO2MPAS input file.  
 - The ```About``` tab Welcome to the CO2MPAS declaration file.
