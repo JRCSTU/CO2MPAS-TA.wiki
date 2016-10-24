@@ -104,18 +104,18 @@
 * **``n_wheel_drive.NEDC-L``:** Specify 2-wheel driving or 4-wheel driving NEDC-L test (_default:2_)
 
 
-## Technologies (as declared by the manufacturer)
+## Technologies   
 
 * **``engine_is_turbo``:** Is the engine equipped with any kind of charging system? _0=No | 1=Yes (default:1)_   
 * **``has_start_stop``:** Does the vehicle has start-stop system? _0=No | 1=Yes (default:1)_
 * **``has_energy_recuperation``:** Does the vehicle have energy recuperation technologies? _0=No | 1=Yes (default:1)_
 * **``has_torque_converter``:** Does the vehicle use torque converter? _(default:0 if gear_box_type=='manual', else 1)_
 * **``fuel_saving_at_strategy``:** Setting this value to _1_ will allow the correlation tool to use a higher gear at constant speed driving than in case of transient conditions. _0=No | 1=Yes (default:1)_
-* **``engine_has_variable_valve_actuation``:** Does the engine feature variable valve actuation? _0=No | 1=Yes_
+* **``engine_has_variable_valve_actuation``:** Does the engine feature variable valve actuation? Variable Valve Actuation (VVA) includes a range of technologies which are used to enable variable valve event timing, duration and/or lift. The term as set includes Valve Timing Control (VTC)—also referred to as Variable Valve Timing (VVT) systems and Variable Valve Lift (VVL) or a combination of these systems (phasing, timing and lift variation). _0=No | 1=Yes_
 * **``has_thermal_management``:** Does the vehicle use technologies for managing engine temperature compared to a standard version? _0=No | 1=Yes_
 * **``engine_has_direct_injection``:** _0 = PFI / 1 = DI_
 * **``has_lean_burn``:** Does the engine use lean burn? _0=No | 1=Yes_
-* **``engine_has_cylinder_deactivation``:** Does the engine feature a cylinder deactivation system? _0=No | 1=Yes_
+* **``engine_has_cylinder_deactivation``:** Does the engine feature a cylinder deactivation system? This technology allows the deactivation of one or more cylinders under specific conditions predefined in CO2MPAS code. The implementation in CO2MPAS allows to use different deactivation ratios. So in the case of an 8-cylinder engine a 50% deactivation (4 cylinders off) or a 25% deactivation ratio (2 cylinders off) are plausible. CO2MPAS selects the optimal ratio at each point from the plausible deactivation ratios provided by the user.. The user cannot alter the deactivation strategy. _0=No | 1=Yes_
 * **``has_exhausted_gas_recirculation``:** Does the vehicle have an external EGR system? _0=No | 1=Yes_
 * **``has_particle_filter``:** Does the vehicle have a particle filter? _0=No | 1=Yes_
 * **``has_selective_catalytic_reduction``:** Does the vehicle have a SCR system? _0=No | 1=Yes_
