@@ -72,6 +72,7 @@ Linux users with a Python-3 installation with the scientific Python libraries up
 ## 3. My first CO<sub>2</sub>MPAS run.        
 The CO<sub>2</sub>MPAS tool can be used either through a [Graphical User Interface](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) or trough a [console](https://en.wikipedia.org/wiki/Command-line_interface).   
 The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI.     
+If you wish To launch the console, simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> Open bash console or Open cmd console.   
   
 ### 3.1 Getting  the demo files.  
 The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. The CO<sub>2</sub>MPAS tool is accompanied by a set of demo files which are pre-populated Excel files contaning realistic but fictitious data of vehicles.      
