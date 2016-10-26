@@ -28,15 +28,17 @@
      3. Gearbox ratios and velocity speed ratios.  
      4. T1 map.  
    
-[6. CO<sub>2</sub>MPAS execution options.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-execution-options)     
+[6. CO<sub>2</sub>MPAS running options.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-running-options)     
+  1. The CO<sub>2</sub>MPAS cache. What is it and how to avoid it.  
+  2. Forcing output.   
+
+[7. CO<sub>2</sub>MPAS model flags.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags)     
   1. Getting only the summary file.  
   2. The schema. What it is and how to by-pass it.    
-  3. The CO<sub>2</sub>MPAS cache. What is it and how to avoid it.  
-  4. The workflow. How to print and explore it.    
-  5. Crafting a personalised output file.    
-  6. Getting additional information regarding the CO<sub>2</sub>MPAS run.   
-     
-[7. Untangling CO<sub>2</sub>MPAS error messages.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-untangling-co2mpas-error-messages)   
+  3. The workflow. How to print and explore it.    
+  4. Crafting a personalised output file.    
+  5. Getting additional information regarding the CO<sub>2</sub>MPAS run.        
+  
 [8. Aligning time series, the datasync tool.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#8-aligning-time-series-the-datasync-tool)  
 [9. Updating CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#9-updating-co2mpas)  
 [10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#10-reporting-bugserrors-asking-questions-to-the-co2mpas-team)  
@@ -127,7 +129,7 @@ The prediction.WLTP tab can be fed with times, velocities and gearshifting as me
   
 The prediction.NEDC tab can be fed with times, velocities and gearshifting as measured during the NEDC test. This is a utility that can be used to run capped NEDC cycles, NEDC cycles that use a particular gearshifting (starting from 2nd gear) or for class 2 NEDC cycles.  
 
-## 6. CO<sub>2</sub>MPAS execution options.    
+## 6. CO<sub>2</sub>MPAS running options.    
 CO<sub>2</sub>MPAS has several execution options. This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
 *     out-template: it is useful to store CO<sub>2</sub>MPAS outputs in a pre-populated Excel file whose path has to be indicated to either the GUI or the console.
 *     plot-workflow: this flag opens the workflow-plot in a browser after the CO<sub>2</sub>MPAS run is finished. The plot is a tool useful to investigate how CO2MPAS works and it enables to access in an easy way to all the intermediate calculations that the model computes for a single run.
@@ -138,10 +140,16 @@ CO<sub>2</sub>MPAS has several execution options. This section provides a descri
   
 In a default CO<sub>2</sub>MPAS run from the console (co2mpas batch input_folder -O output_folder) all the flags are set no. Therefore to make the same run from the GUI set them all to **n**. Note that all the flags can be used in the same run of CO<sub>2</sub>MPAS.  
 
-## 7. Untangling CO<sub>2</sub>MPAS error messages.  
-Here is a list of the most common errors reported by the CO<sub>2</sub>MPAS software.   
-- ValueError('Input error: %s is not a data node' % data_id)
-- Selection error (%s): '  Models %s need a score.
+## 7. CO<sub>2</sub>MPAS model flags.    
+CO<sub>2</sub>MPAS has several execution options. This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
+*     out-template: it is useful to store CO<sub>2</sub>MPAS outputs in a pre-populated Excel file whose path has to be indicated to either the GUI or the console.
+*     plot-workflow: this flag opens the workflow-plot in a browser after the CO<sub>2</sub>MPAS run is finished. The plot is a tool useful to investigate how CO2MPAS works and it enables to access in an easy way to all the intermediate calculations that the model computes for a single run.
+*     overwrite-cache: when CO<sub>2</sub>MPAS runs a file for the 1st time, it creates automatically a cache folder that enables faster simulations the next time the same file is run. This functionality was developed initially for internal validation of large number of input files on slightly different CO<sub>2</sub>MPAS versions. However, for normal CO2MPAS users, the recommendation is to over-write the cache each time the file is run to be sure that changes done in the input file are applied to the run. Therefore set it to yes in the GUI and use --overwrite-cache in the console.
+*     soft-validation: CO<sub>2</sub>MPAS uses a schema to assess the quality of the input file. This schema checks for example not having negative battery capacity and it sets limits for some parameters (for example initial SOC). If you are confident with the input provided, the schema can be by-passed using the --soft-validation flag when launching a simulation i.e >> co2mpas batch input -O output --soft-validation
+*     only-summary: used to get only the summary and not individual vehicle outputs. It is useful when running large number of vehicles to overload the computer with files that are not gonna be checked afterwards since the info of interest is already in the summary.
+*     force: when used (or set to yes in the GUI) it makes CO<sub>2</sub>MPAS to overwrite existing files with the same name. Usually it is not needed since CO2MPAS outputs have the date and our of the simulation launch but it can be useful if it is used combined with out-template.
+  
+In a default CO<sub>2</sub>MPAS run from the console (co2mpas batch input_folder -O output_folder) all the flags are set no. Therefore to make the same run from the GUI set them all to **n**. Note that all the flags can be used in the same run of CO<sub>2</sub>MPAS.  
 
 ## 8. Aligning time series, the datasync tool.  
 The CO<sub>2</sub>MPAS auto-calibrates based on the provided WLTP time series before predicting NEDC. The calibration of the model requires that the time series taken from the dyno and from the OBD are aligned. The time alignment of the time series is essential for an adequate functioning of the CO<sub>2</sub>MPAS model. The model might fail in case the time series are time-shifted and/or with different sampling rates. Even if a CO<sub>2</sub>MPAS run succeeds, the results may not be accurate enough if the signals are misaligned.  
