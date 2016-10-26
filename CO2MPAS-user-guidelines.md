@@ -61,7 +61,7 @@ CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/w
 
 To download CO<sub>2</sub>MPAS an install it in your computer follow the following steps. 
   
-* Download the _All-in-One_ from this [link](https://files.co2mpas.io/LATEST/co2mpas_ALLINONE-64bit-v1.3.0.7z). Note that it is a compressed file weighting 423 MB file.  
+* Download the _All-in-One_ from this [link](https://files.co2mpas.io/LATEST/co2mpas_ALLINONE-64bit-v1.3.0.7z) (right click and Save as). Note that it is a compressed file weighting 423 MB file.  
 * Uncompress the _All-in-One_ file that has a .7z extension with the 7-zip software. This software is similar to winzip and winrar but unlike those, 7-zip avoids out-of-memory errors when expanding long directories. 7-zip software can be downloaded for free from [here](http://portableapps.com/apps/utilities/7-zip_portable).   
 ![](https://co2mpas.io/_images/Co2mpasALLINONE-Extract.gif)    
 * Double-click on the INSTALL.bat file which will add CO<sub>2</sub>MPAS in the Windows Start-Menu.  
