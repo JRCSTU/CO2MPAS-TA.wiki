@@ -83,6 +83,8 @@ In order to get the demo files click on the Windows Start-Menu --> All Programs 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/CreateDemos.gif)
 
 ### 3.2 Running the CO<sub>2</sub>MPAS model.  
+CO<sub>2</sub>MPAS **declaration mode** simulates NEDC CO<sub>2</sub> emissions for type-approval purposes using only the requested inputs established in the legislation by means of the ```ta``` command. Complimentary, CO<sub>2</sub>MPAS **engineering mode** can simulate NEDC CO<sub>2</sub> emissions using an extended set of input parameters by means of the ```batch``` command.  
+      
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/win-co2mpas.png) 	
 Follow these steps to run CO<sub>2</sub>MPAS using the demo files as input:  
 - click "Run CO2MPAS" from the Windows Start-Menu.  
