@@ -51,7 +51,7 @@ CO<sub>2</sub>MPAS is a CO<sub>2</sub> simulator for light-duty vehicles (cars a
 Essentially, the CO<sub>2</sub>MPAS model reads data measured during a WLTP test of a given vehicle and predicts the CO<sub>2</sub> emission value that this same vehicle would have on a NEDC test.   
   
 Two main scenarios are forseen in the use of CO<sub>2</sub>MPAS:
-- **WLTP interpolation family**: users provide road laods, mass, WLTP bag results and time series for both WLTP-H and WLTP-L, and road loads, masses, and NEDC declared CO<sub>2</sub> for both NEDC-H and NEDC-H. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H and NEDC-L based on WLTP-L.
+- **WLTP interpolation family**: users provide road laods, mass, WLTP bag results and time series for both WLTP-H and WLTP-L, and road loads, masses, and NEDC declared CO<sub>2</sub> for both NEDC-H and NEDC-L. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H and NEDC-L based on WLTP-L.
 - **Individual vehicle use**: users provide road laods, masses, WLTP bag results and time series for WLTP-H, and road loads, mass, and NEDC declared CO<sub>2</sub> for NEDC-H. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H. 
   
 ## 2. Downloading and installing the software.  
