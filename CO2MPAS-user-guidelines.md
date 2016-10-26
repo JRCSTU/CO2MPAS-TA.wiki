@@ -46,7 +46,7 @@
 ***
 
 ## 1. Aim of the CO<sub>2</sub>MPAS model.    
-CO<sub>2</sub>MPAS is a CO<sub>2</sub> simulator for light-duty vehicles (cars and vans), specifically developed to back-translate CO<sub>2</sub> emissions [gCO<sub>2</sub>/km] from WLTP cycles into NEDC ones, according to the EU legislation.  
+CO<sub>2</sub>MPAS is a CO<sub>2</sub> simulator for light-duty vehicles (cars and vans), specifically developed to back-translate CO<sub>2</sub> emissions [gCO<sub>2</sub>/km] from WLTP cycles into NEDC ones, according to the [EU legislation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b).  
   
 Essentially, the CO<sub>2</sub>MPAS model reads data measured during a WLTP test of a given vehicle and predicts the CO<sub>2</sub> emission value that this same vehicle would have on a NEDC test.   
   
