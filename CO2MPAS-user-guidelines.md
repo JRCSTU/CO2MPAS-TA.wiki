@@ -108,7 +108,8 @@ The excel-sheet conveying possibly confidential information to the TAAs whether 
 The excel-sheet containing non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs, to receive the sampling flag whether to run a real NEDC test. Alternative/related names: dice email, sampling response, sampling flag.   
    
 ## 5. Introducing a new vehicle.  
-Here follows an overview of the contents of the CO2MPAS input file.  
+Here follows an overview of the contents of the CO2MPAS input file. The section provides information on what inputs are expected to be filled in in the input file for co2mpas to work. Please, be sure to check the glossary for the definitions used in the input file.   
+    
 - The ```About``` tab Welcome to the CO2MPAS declaration file.
 
 All the inputs required to run simulations with the CO2MPAS model are provided through this file.
@@ -121,6 +122,27 @@ Tabs marked in red are required for the model to run in declaration mode.
 - The ```WLTP-H``` and ```WLTP-L``` tabs are intended to be populated with the time series measured during the WLTP-H and WLTP-L tests, respectively. The time series are used to calibrate the CO2MPAS model. At least one of the two tabs has to filled in to enable CO2MPAS model to run. The tabs contain the following time series: time, velocity, gear, engine speed, engine coolant temperature, engine load, engine power, alternator and battery currents. Optionally, the fuel consumption, CO2 emission. Columns must have the same length.
 
 - The ```prediction.WLTP`` is an optional tab. It aims at calculating reference Delta values (WLTP - NEDC emission values) according to WLTP velocity and gear shifting time series as calculated by specific tools. If the tab is left empty, the Delta values are calculated based on the theoretical WLTP velocities and gear shifts.
+- input NEDC gearshifting because vehicles with gearshift indicator are allowed to be driven with the GSI suggested gears (unknown to us). In addition to some other cases vehicle may start from 2nd gear in NEDC (N1s).
+--> @ciuffbi @pavlovicj with whom can we verify this (Celine?)
+--> if this is the case @ciuffbi please update #247 because this is not included in the technical annex
+
+Vehicles which do not attain the acceleration and maximum speed values
+required in the operating cycle shall be operated with the accelerator control
+fully depressed until they once again reach the required operating curve.
+Deviations from the operating cycle shall be recorded in the test report."
+That means their NEDC cycle will have the same length, but different speed profile (in this case driven NEDC, since there is no theoretical).
+
+"If the maximum speed which can be attained in first gear is below 15 km/h,
+the second, third and fourth gears shall be used for the urban cycle (Part One)
+and the second, third, fourth and fifth gears for the extra-urban cycle
+(Part Two). The second, third and fourth gears may also be used for the urban
+cycle (Part One) and the second, third, fourth and fifth gears for the extra-urban
+cycle (Part Two) when the manufacturer's instructions recommend
+starting in second gear on level ground, or when first gear is therein defined
+as a gear reserved for cross-country driving, crawling or towing."
+this input should be provided only in strict cases (GSIs or vehicles starting from 2nd gear).
+
+prediction.WLTP: For capped vehicles we need an additional input the dyno signal of the "WLTP bag phase". 
 
 - The ```gear_box_ratios`` tab is compulssory. The model requires the ratio of each gear to run.
 
