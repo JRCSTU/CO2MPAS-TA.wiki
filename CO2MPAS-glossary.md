@@ -33,7 +33,7 @@
 
 ### Vehicle general characteristics
 
-* ** ``input_version``:** It corresponds to the version of the template file used for CO2MPAS. Different versions of the file have been used throughout the development of the tool. Input from version > 2.2.5 can be used for type approving. 
+* **``input_version``:** It corresponds to the version of the template file used for CO2MPAS. Different versions of the file have been used throughout the development of the tool. Input from version > 2.2.5 can be used for type approving. 
 * **``fuel_type``:** diesel, gasoline, LPG, NG or biomethane, ethanol(E85), biodiesel
 * **``engine_fuel_lower_heating_value``:** Lower heating value of fuel used in the test
 * **``fuel_carbon_content_percentage``:** The amount of carbon produced when a gram of fuel is burned
