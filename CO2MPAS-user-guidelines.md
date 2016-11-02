@@ -18,14 +18,14 @@
 [4. Exploring the output of the model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model)   
   1. The output file.  
   2. The summary file.  
-  3. The declaration file.  
+  3. The dice report.  
     
 [5. Introducing a new vehicle.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#5-introducing-a-new-vehicle)   
   1. Creating an empty input file.  
   2. Filling in the template.  
      1. Inputs tab.  
      2. Vehicle signals: the time series.  
-     3. Gearbox ratios and velocity speed ratios.  
+     3. Gearbox ratios.  
      4. T1 map.  
    
 [6. CO<sub>2</sub>MPAS running options.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-running-options)     
