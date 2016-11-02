@@ -17,7 +17,7 @@
   
 [4. Exploring the output of the model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model)   
   1. The output file.  
-  2. The summary file.  
+  2. The batch summary file.  
   3. The dice report.  
     
 [5. Introducing a new vehicle.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#5-introducing-a-new-vehicle)   
