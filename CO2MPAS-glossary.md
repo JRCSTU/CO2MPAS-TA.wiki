@@ -2,9 +2,9 @@
 
 ## Generic terms
 
-* **``NEDC``:** New European Driving Cycle
-* **``WLTP``:** Worldwide harmonized Light vehicles Test Procedures
-* **``reproducibility``:** Note that differences in the output of CO2MPAS between 2 identical runs (same computer, same input file, same flags) may occur due to the rounding of decimals > 12th position.
+* **NEDC:** New European Driving Cycle
+* **WLTP:** Worldwide harmonized Light vehicles Test Procedures
+* **reproducibility:** Note that differences in the output of CO2MPAS between 2 identical runs (same computer, same input file, same flags) may occur due to the rounding of decimals > 12th position.
 * **Hash-ID:** A very big number usually expressed in hexadecimal form that can be generated cryptographically from any kind of e-file based exclusively on its contents; even if a single bit of the file changes, its hash-id is guaranteed to be very different.
 * **electronic-file (e-file):** any information stored in electronic form that constitute the input or output of some software application.
 * **Git:** An an open-source version control system use for software development that organizes files in version folders, stored based on their SHA1 hashes.  It is distributed, in the sense that any git installation can communicate and exchange files and versions with any other installation.
