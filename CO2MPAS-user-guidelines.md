@@ -25,12 +25,14 @@
   2. Filling in the template.  
      1. Inputs tab.  
      2. Vehicle signals: the time series.  
-     3. Gearbox ratios.  
-     4. T1 map.  
+     3. Active cylinder rations.   
+     4. Gearbox ratios.  
+     5. T1 map.  
    
-[6. CO<sub>2</sub>MPAS running options.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-running-options)     
-  1. The CO<sub>2</sub>MPAS cache. What is it and how to avoid it.  
-  2. Forcing output.   
+[6. CO<sub>2</sub>MPAS modes and options.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-modes-and-options)     
+  1. CO<sub>2</sub>MPAS running modes: type approval and engineering.   
+  2. The CO<sub>2</sub>MPAS cache. What is it and how to avoid it.  
+  3. Forcing output.   
 
 [7. CO<sub>2</sub>MPAS model flags.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags)     
   1. Getting only the summary file.  
@@ -156,7 +158,36 @@ The prediction.WLTP tab can be fed with times, velocities and gearshifting as me
   
 The prediction.NEDC tab can be fed with times, velocities and gearshifting as measured during the NEDC test. This is a utility that can be used to run capped NEDC cycles, NEDC cycles that use a particular gearshifting (starting from 2nd gear) or for class 2 NEDC cycles.  
 
-## 6. CO<sub>2</sub>MPAS running options.    
+## 6. CO<sub>2</sub>MPAS modes and options: type approval and engineering.    
+From Rally release, CO<sub>2</sub>MPAS model has two main modes of operation. Each mode is accompanied by an ad-hoc launching command. For type approval use `co2mpas ta`; for engineering purposes, use `co2mpas batch`.
+
+ta
+==
+The user can insert just the input and the output folder.
+CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in type approval mode which means that the program reads just the [required declaration inputs]() (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input will raise a warning and will not produce any result.
+
+batch
+====
+With this the user has full control of the entire tool.
+Simulate vehicle in scientific mode. By default reads just the declaration inputs and skip the extra inputs. Thus, it will produce always a result. Note that to read all inputs the flag `engineering_mode` have to be set to True.
+
+This command accepts the following special option to control the process:
+
++ `--modelconf=<yaml-file>`: path to a model-configuration file (YAML format). This allows to override all model defaults.
++ `--variation, -D=<key=value>`: input variations (e.g., `-D fuel_type=diesel`,  `-D prediction.nedc_h.f0=100`). 
++ `--overwrite-cache`: overwrite the cached input file.
+
+In particular it is possible to override some model flag (-D flag.xxx, example -D flag.engineering_mode=True):
+ 
++ `-D flag.engineering_mode=<bool>`: Use all data and not only the declaration data.
++ `-D flag.soft_validation=<bool>`: Soft validation (just schema).
++ `-D flag.run_base=<bool>`: Enable/disable the `run_base` model.
++ `-D flag.run_plan=<bool>`: Enable/disable the `run_plan` model.
++ `-D flag.use_selector=<bool>`: Enable/disable the selection of the best model.
++ `-D flag.only_summary=<bool>`: Do not save vehicle outputs, just the summary.
++ `-D flag.plot_workflow=<bool>`: Open workflow-plot in browser, after run finished.
++ `-D flag.output_template=<xlsx-file>`: Clone the given excel-file and appends results into it. By default, results are appended into an empty excel-file. Use `output_template=-` to use  input-file as template.
+
 CO<sub>2</sub>MPAS has several execution options. This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
 *     ```overwrite-cache```: when CO<sub>2</sub>MPAS runs a file for the 1st time, it creates automatically a cache folder that enables faster simulations the next time the same file is run. This functionality was developed initially for internal validation of large number of input files on slightly different CO<sub>2</sub>MPAS versions. However, for normal CO2MPAS users, the recommendation is to over-write the cache each time the file is run to be sure that changes done in the input file are applied to the run. Therefore set it to yes in the GUI and use --overwrite-cache in the console.
 *     ```force```: when used (or set to yes in the GUI) it makes CO<sub>2</sub>MPAS to overwrite existing files with the same name. Usually it is not needed since CO2MPAS outputs have the date and hour of the simulation launch.
