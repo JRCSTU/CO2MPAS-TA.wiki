@@ -159,50 +159,37 @@ The prediction.WLTP tab can be fed with times, velocities and gearshifting as me
 The prediction.NEDC tab can be fed with times, velocities and gearshifting as measured during the NEDC test. This is a utility that can be used to run capped NEDC cycles, NEDC cycles that use a particular gearshifting (starting from 2nd gear) or for class 2 NEDC cycles.  
 
 ## 6. CO<sub>2</sub>MPAS modes and options.    
+
+### 6.1 CO<sub>2</sub>MPAS running modes: type approval and engineering..  
 From Rally release, CO<sub>2</sub>MPAS model has two main modes of operation. Each mode is accompanied by an ad-hoc launching command. For type approval use `co2mpas ta`; for engineering purposes, use `co2mpas batch`.
 
-### ta
-==
-The user can insert just the input and the output folder.
-CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in type approval mode which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input will raise a warning and will not produce any result.
+### type approval: ```ta```
+===
+CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in type approval mode which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input it will raise a warning and it will not produce any result. The type approval command is the CO<sub>2</sub>MPAS running mode that is fully aligned to the [WLTP-NEDC correlation Regulation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b)  
+The user can insert just the input and the output folder.   
 
-batch
+### engineering: ```batch```
 ====
-With this the user has full control of the entire tool.
-Simulate vehicle in scientific mode. By default reads just the declaration inputs and skip the extra inputs. Thus, it will produce always a result. Note that to read all inputs the flag `engineering_mode` have to be set to True.
-
-This command accepts the following special option to control the process:
-
-+ `--modelconf=<yaml-file>`: path to a model-configuration file (YAML format). This allows to override all model defaults.
-+ `--variation, -D=<key=value>`: input variations (e.g., `-D fuel_type=diesel`,  `-D prediction.nedc_h.f0=100`). 
-+ `--overwrite-cache`: overwrite the cached input file.
-
-In particular it is possible to override some model flag (-D flag.xxx, example -D flag.engineering_mode=True):
- 
-+ `-D flag.engineering_mode=<bool>`: Use all data and not only the declaration data.
-+ `-D flag.soft_validation=<bool>`: Soft validation (just schema).
-+ `-D flag.run_base=<bool>`: Enable/disable the `run_base` model.
-+ `-D flag.run_plan=<bool>`: Enable/disable the `run_plan` model.
-+ `-D flag.use_selector=<bool>`: Enable/disable the selection of the best model.
-+ `-D flag.only_summary=<bool>`: Do not save vehicle outputs, just the summary.
-+ `-D flag.plot_workflow=<bool>`: Open workflow-plot in browser, after run finished.
-+ `-D flag.output_template=<xlsx-file>`: Clone the given excel-file and appends results into it. By default, results are appended into an empty excel-file. Use `output_template=-` to use  input-file as template.
+The CO<sub>2</sub>MPAS engineering mode provides the user full control of the tool. By using the engineering mode, all the running options and [flags](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags) become available for the user. Also, the user can provide additional inputs beyond the declaration ones and check their effect on the NEDC CO<sub>2</sub> prediction. The CO<sub>2</sub>MPAS model run in engineering mode, is less strict than the type approval mode and therefore it will more likely produce a result/produce error logs that can help understanding why the program is not predicting the NEDC CO<sub>2</sub> emission.   
+In order to use the engineering mode, the flag `engineering_mode` has to be set to True either in the Excel input file, either through the command line (```co2mpas batch "C:/myinputs" -O "C:/myoutputs" -D flag.engineering_mode=True```).   
 
 CO<sub>2</sub>MPAS has several execution options. This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
-*     ```overwrite-cache```: when CO<sub>2</sub>MPAS runs a file for the 1st time, it creates automatically a cache folder that enables faster simulations the next time the same file is run. This functionality was developed initially for internal validation of large number of input files on slightly different CO<sub>2</sub>MPAS versions. However, for normal CO2MPAS users, the recommendation is to over-write the cache each time the file is run to be sure that changes done in the input file are applied to the run. Therefore set it to yes in the GUI and use --overwrite-cache in the console.
-*     ```force```: when used (or set to yes in the GUI) it makes CO<sub>2</sub>MPAS to overwrite existing files with the same name. Usually it is not needed since CO2MPAS outputs have the date and hour of the simulation launch.
-  
+*     ```--overwrite-cache```: when CO<sub>2</sub>MPAS runs a file for the 1st time, it creates automatically a cache folder that enables faster simulations the next time the same file is run. This functionality was developed initially for internal validation of large number of input files on slightly different CO<sub>2</sub>MPAS versions. However, for normal CO2MPAS users, the recommendation is to over-write the cache each time the file is run to be sure that changes done in the input file are applied to the run. Therefore set it to yes in the GUI and use --overwrite-cache in the console.
+*     ```--force```: when used (or set to yes in the GUI) it makes CO<sub>2</sub>MPAS to overwrite existing files with the same name. Usually it is not needed since CO2MPAS outputs have the date and hour of the simulation launch.
+      
 In a default CO<sub>2</sub>MPAS run from the console (co2mpas batch input_folder -O output_folder) all the flags are set no. Therefore to make the same run from the GUI set them all to **n**. Note that all the flags can be used in the same run of CO<sub>2</sub>MPAS.  
 
 ## 7. CO<sub>2</sub>MPAS model flags.    
-CO<sub>2</sub>MPAS has several model flags that modulate the execution behaviour of the model. In order to make use  of the flags through the command console use the following commands: co2mpas batch input -O output -D flag.engineering_mode=True -D flag.soft_validation=True -D flag.out_template=D:\my_pre-populated_files\file1.xlsx -D flag.plot_workflow=True -D flag.only_summary=True
-This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
-*     ```engineering_mode```: CO<sub>2</sub>MPAS uses a schema to assess the quality of the input file. This schema checks for example not having negative battery capacity and it sets limits for some parameters (for example initial SOC). If you are confident with the input provided, the schema can be by-passed using the --soft-validation flag 
-*     ```out_template```: it is useful to store CO<sub>2</sub>MPAS outputs in a pre-populated Excel file whose path has to be indicated.
-*     ```plot_workflow```: this flag opens the workflow-plot in a browser after the CO<sub>2</sub>MPAS run is finished. The plot is a tool useful to investigate how CO2MPAS works and it enables to access in an easy way to all the intermediate calculations that the model computes for a single run.
-*     ```soft_validation```: CO<sub>2</sub>MPAS uses a schema to assess the quality of the input file. This schema checks for example not having negative battery capacity and it sets limits for some parameters (for example initial SOC). If you are confident with the input provided, the schema can be by-passed using the soft_validation flag.  
-*     ```only_summary```: used to get only the summary and not individual vehicle outputs. It is useful when running large number of vehicles to overload the computer with files that are not gonna be checked afterwards since the info of interest is already in the summary.
+CO<sub>2</sub>MPAS has several model flags that modulate the execution behaviour of the model. In order to make use  of the flags set them to TRUE in the excel input file. Alternatively, it is possible to set them to True through the command console use the following commands: ```co2mpas batch input -O output -D flag.engineering_mode=True -D flag.soft_validation=True -D flag.out_template=D:\my_pre-populated_files\file1.xlsx -D flag.plot_workflow=True -D flag.only_summary=True```   
   
+This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
+*     ```-D flag.engineering_mode=True```: CO<sub>2</sub>MPAS in engineering_mode allows full control of the tool. It also makes use of all the input data and not only the declaration inputs. 
+*     ```-D flag.out_template```: it is useful to store CO<sub>2</sub>MPAS outputs in a pre-populated Excel file whose path has to be indicated.
+*     ```-D flag.plot_workflow=True```: this flag opens the workflow-plot in a browser after the CO<sub>2</sub>MPAS run is finished. The plot is a tool useful to investigate how CO2MPAS works and it enables to access in an easy way to all the intermediate calculations that the model computes for a single run.
+*     ```-D flag.soft_validation=True```: CO<sub>2</sub>MPAS uses a schema to assess the quality of the input file. This schema checks for example not having negative battery capacity and it sets limits for some parameters (for example initial SOC). If you are confident with the input provided, the schema can be by-passed using the soft_validation flag.  
+*     ```-D flag.only_summary=True```: used to get only the summary and not individual vehicle outputs. It is useful when running large number of vehicles to overload the computer with files that are not gonna be checked afterwards since the info of interest is already in the summary.
+*     ```-D flag.run_plan=True```: When set to True, CO<sub>2</sub>MPAS is able to run a simulation plan. A simulation plan reads a normal input file with an additional tab named plan. CO<sub>2</sub>MPAS will produce NEDC CO<sub>2</sub> prediction for the original file and for variations of the input file included in the plan (for example setting several NEDC mass values).   
+    
 In a default CO<sub>2</sub>MPAS run from the console (co2mpas batch input_folder -O output_folder) all the flags are set to FALSE. Therefore to make the same run from the GUI set them all to **n**. Note that all the flags can be used in the same run of CO<sub>2</sub>MPAS.  
 
 ## 8. Aligning time series, the datasync tool.  
