@@ -31,8 +31,7 @@
    
 [6. CO<sub>2</sub>MPAS modes and options.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-modes-and-options)     
   1. CO<sub>2</sub>MPAS running modes: type approval and engineering.   
-  2. The CO<sub>2</sub>MPAS cache. What is it and how to avoid it.  
-  3. Forcing output.   
+  2. CO<sub>2</sub>MPAS options: The cache. What is it and how to avoid it. Forcing output.   
 
 [7. CO<sub>2</sub>MPAS model flags.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags)     
   1. Getting only the summary file.  
@@ -173,6 +172,7 @@ The user can insert just the input and the output folder.
 The CO<sub>2</sub>MPAS engineering mode provides the user full control of the tool. By using the engineering mode, all the running options and [flags](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags) become available for the user. Also, the user can provide additional inputs beyond the declaration ones and check their effect on the NEDC CO<sub>2</sub> prediction. The CO<sub>2</sub>MPAS model run in engineering mode, is less strict than the type approval mode and therefore it will more likely produce a result/produce error logs that can help understanding why the program is not predicting the NEDC CO<sub>2</sub> emission.   
 In order to use the engineering mode, the flag `engineering_mode` has to be set to True either in the Excel input file, either through the command line (```co2mpas batch "C:/myinputs" -O "C:/myoutputs" -D flag.engineering_mode=True```).   
 
+### 6.2 CO<sub>2</sub>MPAS options: The cache. What is it and how to avoid it. Forcing output.   
 CO<sub>2</sub>MPAS has several execution options. This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
 *     ```--overwrite-cache```: when CO<sub>2</sub>MPAS runs a file for the 1st time, it creates automatically a cache folder that enables faster simulations the next time the same file is run. This functionality was developed initially for internal validation of large number of input files on slightly different CO<sub>2</sub>MPAS versions. However, for normal CO2MPAS users, the recommendation is to over-write the cache each time the file is run to be sure that changes done in the input file are applied to the run. Therefore set it to yes in the GUI and use --overwrite-cache in the console.
 *     ```--force```: when used (or set to yes in the GUI) it makes CO<sub>2</sub>MPAS to overwrite existing files with the same name. Usually it is not needed since CO2MPAS outputs have the date and hour of the simulation launch.
