@@ -158,13 +158,13 @@ The prediction.WLTP tab can be fed with times, velocities and gearshifting as me
   
 The prediction.NEDC tab can be fed with times, velocities and gearshifting as measured during the NEDC test. This is a utility that can be used to run capped NEDC cycles, NEDC cycles that use a particular gearshifting (starting from 2nd gear) or for class 2 NEDC cycles.  
 
-## 6. CO<sub>2</sub>MPAS modes and options: type approval and engineering.    
+## 6. CO<sub>2</sub>MPAS modes and options.    
 From Rally release, CO<sub>2</sub>MPAS model has two main modes of operation. Each mode is accompanied by an ad-hoc launching command. For type approval use `co2mpas ta`; for engineering purposes, use `co2mpas batch`.
 
-ta
+### ta
 ==
 The user can insert just the input and the output folder.
-CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in type approval mode which means that the program reads just the [required declaration inputs]() (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input will raise a warning and will not produce any result.
+CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in type approval mode which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input will raise a warning and will not produce any result.
 
 batch
 ====
