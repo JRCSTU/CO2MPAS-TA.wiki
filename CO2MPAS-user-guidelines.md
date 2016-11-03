@@ -109,7 +109,7 @@ The excel-sheet conveying possibly confidential information to the TAAs whether 
 The excel-sheet containing non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs, to receive the sampling flag whether to run a real NEDC test. Alternative/related names: dice email, sampling response, sampling flag.   
    
 ## 5. Introducing a new vehicle.  
-Here follows an overview of the contents of the CO2MPAS input file. The section provides information on what inputs are expected to be filled in in the input file for co2mpas to work. Please, be sure to check the glossary for the definitions used in the input file.   
+Here follows an overview of the contents of the CO<sub>2</sub>MPAS input file. The section provides information on the inputs that are expected to be filled in in the input file for CO<sub>2</sub>MPAS to work. Please, be sure to check the [glossary]() for the definitions used in the input file.   
     
 - The ```About``` tab Welcome to the CO2MPAS declaration file.
 
