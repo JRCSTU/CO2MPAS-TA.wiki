@@ -109,54 +109,28 @@ The excel-sheet conveying possibly confidential information to the TAAs whether 
 The excel-sheet containing non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs, to receive the sampling flag whether to run a real NEDC test. Alternative/related names: dice email, sampling response, sampling flag.   
    
 ## 5. Introducing a new vehicle.  
-Here follows an overview of the contents of the CO<sub>2</sub>MPAS input file. The section provides information on the inputs that are expected to be filled in in the input file for CO<sub>2</sub>MPAS to work. Please, be sure to check the [glossary]() for the definitions used in the input file.   
+Here follows an overview of the contents of the CO<sub>2</sub>MPAS input file. The section provides information on the inputs that are expected to be filled in in the input file for CO<sub>2</sub>MPAS to work. Please, be sure to check the [glossary](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary) for the definitions used in the input file.   
     
-- The ```About``` tab Welcome to the CO2MPAS declaration file.
+- The ```About``` tab Welcomes the user to the CO<sub>2</sub>MPAS declaration or engineering file.
 
-All the inputs required to run simulations with the CO2MPAS model are provided through this file.
-Tabs marked in red are required for the model to run in declaration mode.
+All the inputs required to run simulations with the CO<sub>2</sub>MPAS model are provided through the [input type approval Excel file](). Note that the tabs marked in red are required for the model to run in declaration mode. The type approval input file will work with the ```ta``` command if filled in properly. The CO<sub>2</sub>MPAS [input engineering Excel file]() is the same as the type approval one but it also contains the optional flags to be used in engineering mode as drop-down menus. The engineering file is intended to be used only in engineering mode since the flags included in them will prevent its use in type approval mode.   
 
-- The ```Inputs``` tab has to be necessarily filled in to run simulations. This tab contains information regarding the simulated vehicle: characteristics of the engine, fuel, gearbox, tyres, and battery; road loads; CO2 emission targets; drive modes; and further optional installed technologies. Compulsary cells are marked in yellow. Green cells are optional, and they are not used by the model. They are used for reporting purposes.
+- The ```Inputs``` tab has to be necessarily filled in to run simulations. This tab contains information regarding the simulated vehicle: characteristics of the engine, fuel, gearbox, tyres, and battery; road loads; CO2 emission declared; drive modes; and further optional installed technologies. Compulsary cells are marked in yellow. Additionally, the engineering input file contains drop-down menus with the available running-flags for the engineering mode.
 
-- The ```NEDC-H``` and ```NEDC-L``` tabs are optional. These tabs are intended to be populated with the time series measured during the NEDC-H and NEDC-L tests, respectively: time, velocity, gear, engine speed, engine coolant temperature, engine load, engine power, alternator and battery currents, fuel consumption, CO2 emission. These time series are considered as targets by the model. Columns must have the same length.
+- The ```NEDC-H``` and ```NEDC-L``` tabs are optional. These tabs are intended to be populated with the time series measured during the NEDC-H and NEDC-L tests, respectively: time, velocity, gear, and bag phases. These time series are considered as targets by the model. Columns must have the same length.    
+If the NEDC gearshifting is provided it will override the default NEDC gearshifting. This is of use for vehicles with particular gearshifting as vehicles starting from 2nd gear in NEDC (_"If the maximum speed which can be attained in first gear is below 15 km/h, the second, third and fourth gears shall be used for the urban cycle (Part One) and the second, third, fourth and fifth gears for the extra-urban cycle (Part Two). The second, third and fourth gears may also be used for the urban cycle (Part One) and the second, third, fourth and fifth gears for the extra-urban cycle (Part Two) when the manufacturer's instructions recommend starting in second gear on level ground, or when first gear is therein defined as a gear reserved for cross-country driving, crawling or towing."_).    
+For capped vehicles (_"Vehicles which do not attain the acceleration and maximum speed values required in the operating cycle shall be operated with the accelerator control fully depressed until they once again reach the required operating curve."_) gearshifting, bag phases, and velocity profiles can be included in the respective columns.       
+   
+- The ```WLTP-H``` and ```WLTP-L```  tabs are intended to be populated with the time series measured during the WLTP-H and WLTP-L tests, respectively. The time series are used to calibrate the CO<sub>2</sub>MPAS model. At least one of the two tabs has to filled in to enable CO<sub>2</sub>MPAS model to run. The tabs contain the following time series: time, velocity, gear, engine speed, engine coolant temperature, engine load, alternator and battery currents.  Columns must have the same length.
 
-- The ```WLTP-H``` and ```WLTP-L``` tabs are intended to be populated with the time series measured during the WLTP-H and WLTP-L tests, respectively. The time series are used to calibrate the CO2MPAS model. At least one of the two tabs has to filled in to enable CO2MPAS model to run. The tabs contain the following time series: time, velocity, gear, engine speed, engine coolant temperature, engine load, engine power, alternator and battery currents. Optionally, the fuel consumption, CO2 emission. Columns must have the same length.
+- The ```prediction.WLTP`` is an optional tab. It aims at calculating emission with specific velocity profile and/or bag phases and/or gearshifting pattern. If the tab is left empty, emissions are calculated based on the theoretical WLTP velocities and gear shifts. For capped vehicles, the WLTP bag_phases time series has to be provided in the appropiate column.   
 
-- The ```prediction.WLTP`` is an optional tab. It aims at calculating reference Delta values (WLTP - NEDC emission values) according to WLTP velocity and gear shifting time series as calculated by specific tools. If the tab is left empty, the Delta values are calculated based on the theoretical WLTP velocities and gear shifts.
-- input NEDC gearshifting because vehicles with gearshift indicator are allowed to be driven with the GSI suggested gears (unknown to us). In addition to some other cases vehicle may start from 2nd gear in NEDC (N1s).
---> @ciuffbi @pavlovicj with whom can we verify this (Celine?)
---> if this is the case @ciuffbi please update #247 because this is not included in the technical annex
+- The ```gear_box_ratios`` tab is compulsory. The model requires the ratio of each gear to run unless it is a vehicle with a CVT transmission.   
 
-Vehicles which do not attain the acceleration and maximum speed values
-required in the operating cycle shall be operated with the accelerator control
-fully depressed until they once again reach the required operating curve.
-Deviations from the operating cycle shall be recorded in the test report."
-That means their NEDC cycle will have the same length, but different speed profile (in this case driven NEDC, since there is no theoretical).
+- The ```T1_map tab``` is required. The T1 map (array of speed, and power) of the tested vehicle has to be provided as a way to establish the full load curve (the information regarding the max engine power, the engine max speed at max power, and the max torque is taken by CO<sub>2</sub>MPAS from this tab).    
 
-"If the maximum speed which can be attained in first gear is below 15 km/h,
-the second, third and fourth gears shall be used for the urban cycle (Part One)
-and the second, third, fourth and fifth gears for the extra-urban cycle
-(Part Two). The second, third and fourth gears may also be used for the urban
-cycle (Part One) and the second, third, fourth and fifth gears for the extra-urban
-cycle (Part Two) when the manufacturer's instructions recommend
-starting in second gear on level ground, or when first gear is therein defined
-as a gear reserved for cross-country driving, crawling or towing."
-this input should be provided only in strict cases (GSIs or vehicles starting from 2nd gear).
-
-prediction.WLTP: For capped vehicles we need an additional input the dyno signal of the "WLTP bag phase". 
-
-- The ```gear_box_ratios`` tab is compulssory. The model requires the ratio of each gear to run.
-
-- The ```T1_map tab``` is required. The T1 map (array of speed, torque, and power) of the tested vehicle has be provided here as a way to establish the full load curve.
-
-- The ```active_cylinder ratios``` is an optional. Whenever a vehicle's engine is equipped with cylinder deactivation technology, set the ratios of deactivation of cylinders of the engine in this tab (i.e. a vehicle with 4 cylinders that deactivates 2 cylinders has a ratio of 0.5).
+- The ```active_cylinder ratios``` is only required when the vehicle's engine is equipped with cylinder deactivation technology. Set the ratios of deactivation of cylinders of the engine in this tab (i.e. a vehicle with 4 cylinders that deactivates 2 cylinders has a ratio of 0.5).
   
-By default, CO<sub>2</sub>MPAS model makes use of the theoretical WLTP and NEDC cycles. It is possible however overwrite the theoretical cycles with driven ones by using the ad-hoc tabs in the CO<sub>2</sub>MPAS input file.   
-  
-The prediction.WLTP tab can be fed with times, velocities and gearshifting as measured during the WLTP test.  
-  
-The prediction.NEDC tab can be fed with times, velocities and gearshifting as measured during the NEDC test. This is a utility that can be used to run capped NEDC cycles, NEDC cycles that use a particular gearshifting (starting from 2nd gear) or for class 2 NEDC cycles.  
-
 ## 6. CO<sub>2</sub>MPAS modes and options.    
 
 ### 6.1 CO<sub>2</sub>MPAS running modes: type approval and engineering..  
