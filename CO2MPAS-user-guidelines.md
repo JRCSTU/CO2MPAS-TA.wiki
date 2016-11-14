@@ -54,16 +54,16 @@ CO<sub>2</sub>MPAS is a backward-looking longitudinal-dynamics CO<sub>2</sub> an
 Essentially, the CO<sub>2</sub>MPAS model reads data measured during a WLTP test of a given vehicle and predicts the CO<sub>2</sub> emission value that this same vehicle would have on a NEDC test.   
   
 Two main scenarios are forseen in the use of CO<sub>2</sub>MPAS:
-- **WLTP interpolation family**: users provide road laods, mass, WLTP bag results and time series for both WLTP-H and WLTP-L, and road loads, masses, and NEDC declared CO<sub>2</sub> for both NEDC-H and NEDC-L. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H and NEDC-L based on WLTP-L.
-- **Individual vehicle use**: users provide road laods, masses, WLTP bag results and time series for WLTP-H, and road loads, mass, and NEDC declared CO<sub>2</sub> for NEDC-H. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H. 
+- **WLTP interpolation family**: users provide road loads, mass, WLTP bag results and time series for both WLTP-H and WLTP-L, and road loads, masses, and NEDC declared CO<sub>2</sub> for both NEDC-H and NEDC-L. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H and NEDC-L based on WLTP-L.
+- **Individual vehicle use**: users provide road loads, masses, WLTP bag results and time series for WLTP-H, and road loads, mass, and NEDC declared CO<sub>2</sub> for NEDC-H. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H. 
   
 ## 2. Downloading and installing the software.  
-CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) programming language. The CO<sub>2</sub>MPAS _All-in-One_ is a utility developed by the CO<sub>2</sub>MPAS-Team to provide users a fully functional Python environment to be able to run the CO<sub>2</sub>MPAS tool. It is important to be aware that CO<sub>2</sub>MPAS results depend on the version of the Python libraries installed in the computer. Therefore slightly different CO<sub>2</sub> predictions may ocurr for different combinations of Python libraries. The _All-in-One_ contains all the Python libraries (updated to their last version at the time of the release) needed to run CO<sub>2</sub>MPAS in computers running Windows or Mac OS. For type-approval declaration purposes it is mandatory to run CO<sub>2</sub>MPAS through the _All-in-One_ utility since this is the only way to guarantee that the CO<sub>2</sub>MPAS results are reproducible (same result when run in different computers) and replicable (same result for different runs in the same computer).
+CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) programming language. The CO<sub>2</sub>MPAS _All-in-One_ is a utility developed by the CO<sub>2</sub>MPAS-Team to provide users a fully functional Python environment to be able to run the CO<sub>2</sub>MPAS tool. It is important to be aware that CO<sub>2</sub>MPAS results depend on the version of the Python libraries installed in the computer. Therefore slightly different CO<sub>2</sub> predictions may ocurr for different combinations of Python libraries. The _All-in-One_ contains all the Python libraries (updated to their last version at the time of the release) needed to run CO<sub>2</sub>MPAS in computers running Windows. For type-approval declaration purposes it is mandatory to run CO<sub>2</sub>MPAS through the _All-in-One_ utility since this is the only way to guarantee that the CO<sub>2</sub>MPAS results are reproducible (same result when run in different computers) and replicable (same result for different runs in the same computer).
 
 To download CO<sub>2</sub>MPAS an install it in your computer follow the following steps. 
   
-* Download the _All-in-One_ from this [link](https://files.co2mpas.io/LATEST/co2mpas_ALLINONE-64bit-v1.3.0.7z) (right click and Save as). Note that it is a compressed file weighting 423 MB file.  
-* Uncompress the _All-in-One_ file that has a .7z extension with the 7-zip software. This software is similar to winzip and winrar but unlike those, 7-zip avoids out-of-memory errors when expanding long directories. 7-zip software can be downloaded for free from [here](http://portableapps.com/apps/utilities/7-zip_portable).   
+* Download the _All-in-One_ from this [link](https://github.com/JRCSTU/co2mpas/releases/download/v1.4.1b0/co2mpas_ALLINONE-64bit-v1.4.1.7z) (right click and Save as). Note that it is a compressed file weighting 405 MB file.  
+* Uncompress the _All-in-One_ file that has a .7z extension with the 7-zip software. This software is similar to winzip and winrar but unlike those, 7-zip avoids out-of-memory errors when expanding long directories. 7-zip software can be downloaded for free from [here](http://portableapps.com/apps/utilities/7-zip_portable). Note that uncompressing the file can take up to 30 minutes.       
 ![](https://co2mpas.io/_images/Co2mpasALLINONE-Extract.gif)    
 * Double-click on the INSTALL.bat file which will add CO<sub>2</sub>MPAS in the Windows Start-Menu.  
 * It is possible now to use CO<sub>2</sub>MPAS utilities from the Windows Start-Menu.  
@@ -72,21 +72,22 @@ Linux users with a Python-3 installation with the scientific Python libraries up
    
 ## 3. My first CO<sub>2</sub>MPAS run.        
 The CO<sub>2</sub>MPAS tool can be used either through a [Graphical User Interface](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) or trough a [console](https://en.wikipedia.org/wiki/Command-line_interface).   
-The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI.     
-   
-If you wish To launch the console, simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> Open [bash console](https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29) or Open [cmd.exe console](https://en.wikipedia.org/wiki/Cmd.exe) (choose the console in which you feel more confortable).   
+The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI. In order to launch the GUI simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> Open GUI.    
+    
+Advanced users may refer to the [CO<sub>2</sub>MPAS site](https://co2mpas.io/usage.html) for a comprehensive description of the console usage. If you wish To launch the console, simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> Open [bash console](https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29) or Open [cmd.exe console](https://en.wikipedia.org/wiki/Cmd.exe) (choose the console in which you feel more confortable).   
   
 ### 3.1 Getting  the demo files.  
 The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. The CO<sub>2</sub>MPAS tool is accompanied by a set of demo files which are pre-populated Excel files contaning realistic but fictitious data of vehicles.      
     
-In order to get the demo files click on the Windows Start-Menu --> All Programs --> CO2MPAS --> New CO2MPAS demos --> when the pop-up menu appears, select the folder that will contain the demo files --> The demo files (.xlsx) have been created in the designated folder.
+In order to get the demo files click on the "Templates & Samples" tab of the CO<sub>2</sub>MPAS GUI and select the folder that will contain the demo files. --> The demo files (.xlsx) have been created in the designated folder.
 
-![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/CreateDemos.gif)
+![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/generateDEMOS.gif)
 
 ### 3.2 Running the CO<sub>2</sub>MPAS model.  
-CO<sub>2</sub>MPAS **declaration mode** simulates NEDC CO<sub>2</sub> emissions for type-approval purposes using only the requested inputs established in the legislation by means of the ```ta``` command. Complimentary, CO<sub>2</sub>MPAS **engineering mode** can simulate NEDC CO<sub>2</sub> emissions using an extended set of input parameters by means of the ```batch``` command.  
+CO<sub>2</sub>MPAS **Type approval mode** simulates NEDC CO<sub>2</sub> emissions for type-approval purposes using only the requested inputs established in the legislation by means of the RUN TA button in the Simulate tab of the GUI. Complimentary, CO<sub>2</sub>MPAS **engineering mode** can simulate NEDC CO<sub>2</sub> emissions using an extended set of input parameters by means of the RUN button.  
       
-![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/win-co2mpas.png) 	
+![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/main.PNG)
+   
 Follow these steps to run CO<sub>2</sub>MPAS using the demo files as input:  
 - click "Run CO2MPAS" from the Windows Start-Menu.  
 - select the folder that contains the input files you want to run (the demos in this case). Note that all the Excel files contained in the folder will be run.   
