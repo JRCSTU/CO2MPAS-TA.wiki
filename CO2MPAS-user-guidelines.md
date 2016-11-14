@@ -49,7 +49,7 @@
 ***
 
 ## 1. Aim of the CO<sub>2</sub>MPAS model.    
-CO<sub>2</sub>MPAS is backward-looking longitudinal-dynamics CO<sub>2</sub> and fuel-consumption simulator for light-duty M1 & N1 vehicles (cars and vans), specially crafted to calculate CO<sub>2</sub> emissions of a vehicle subject to a NEDC test using the results of a WLTP test, according to the [EU legislation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b).  
+CO<sub>2</sub>MPAS is a backward-looking longitudinal-dynamics CO<sub>2</sub> and fuel-consumption simulator for light-duty M1 & N1 vehicles (cars and vans), specially crafted to calculate CO<sub>2</sub> emissions of a vehicle subject to a NEDC test using the results of a WLTP test, according to the [EU legislation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b).  
   
 Essentially, the CO<sub>2</sub>MPAS model reads data measured during a WLTP test of a given vehicle and predicts the CO<sub>2</sub> emission value that this same vehicle would have on a NEDC test.   
   
