@@ -72,7 +72,7 @@ Linux users with a Python-3 installation with the scientific Python libraries up
    
 ## 3. My first CO<sub>2</sub>MPAS run.        
 The CO<sub>2</sub>MPAS tool can be used either through a [Graphical User Interface](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) or trough a [console](https://en.wikipedia.org/wiki/Command-line_interface).   
-The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI. In order to launch the GUI simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> Open GUI.    
+The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI. In order to launch the GUI simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> Run CO2MPAS.    
     
 Advanced users may refer to the [CO<sub>2</sub>MPAS site](https://co2mpas.io/usage.html) for a comprehensive description of the console usage. If you wish To launch the console, simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> Open [bash console](https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29) or Open [cmd.exe console](https://en.wikipedia.org/wiki/Cmd.exe) (choose the console in which you feel more confortable).   
   
