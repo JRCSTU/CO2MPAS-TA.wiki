@@ -117,8 +117,29 @@ CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an
 
 ### 4.1 The output file
 The output file contains the following set of Excel tabs:   
-- _CO2MPAS SUMMARY OUTPUT REPORT_ in a tab named _output_report_. This Excel tab contains a summary of the output as well as information to the TAAs whether a co2mpas simulation for a vehicle was successful, and what is the deviation regarding the NEDC declared value (on a color code base). This summary may contain confidential data.      
+- _CO2MPAS SUMMARY OUTPUT REPORT_ in a tab named _output_report_. This Excel tab contains contains an indication of the WLTP interpolation family tested (Vehicle ID), the CO<sub>2</sub>MPAS version used, the date and time when CO<sub>2</sub>MPAS was used, and whether CO<sub>2</sub>MPAS  was used in type approval or engineering mode.   
+The second table compares the simulated and declared NEDC average specific CO<sub>2</sub> emissions. For each WLTP interpolation family, the manufacturer shall declare to the approval authority the NEDC CO<sub>2</sub> combined value for vehicle H, and, where applicable, vehicle L. That value should be Ki factor corrected. The NEDC CO<sub>2</sub> reference values for vehicle H and, where applicable, vehicle L simulated by the CO<sub>2</sub>MPAS and Ki factor corrected can be found in second raw. The CO<sub>2</sub>MPAS deviation (%) is shown in the third raw.
+   
+The final NEDC CO<sub>2</sub> value for test vehicle H or L to be used in the type approval certificate shall be the manufacturer declared value, if CO<sub>2</sub>MPAS deviation does not exceed 4 per cent (rounded to the nearest whole number). CO<sub>2</sub>MPAS deviation may be negative without any limitation. If the CO<sub>2</sub>MPAS deviation exceeds the manufacturer declared value by more than 4 per cent, the NEDC CO<sub>2</sub> simulated by the CO<sub>2</sub>MPAS may be used in the type approval certificate for test vehicle H or L, or the manufacturer may request that a physical measurement is performed.    
+The third table in the has information about CO<sub>2</sub> emissions simulated by the CO2MPAS for UDC and EUDC phases of NEDC. These values are not Ki factor corrected and should be used for the purpose of calculations outlined in section 3.3. of Annexes to the correlation regulation.
+
+
+This summary may contain confidential data.      
 - _CO2MPAS DICE REPORT_ in the _dice_report_ Excel tab. This tab contains non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs. The result of the sampling whether to run a real NEDC test or not will be comunicated by email later on. Note that the sampling is not yet fully implemented in the Rally release.     
+   
+The future behaviour of the  Dice is the following.    
+   
+For each WLTP interpolation family following a completed test run of the CO<sub>2</sub>MPAS the type approval authority or the designated technical service shall use the relevant commands in the correlation tool to send the signed dice report to a time-stamp-server and the following functional mailbox:   
+	  EC-CO2-LDV-IMPLEMENTATION@ec.europa.eu
+       
+A time-stamped reply shall be sent in return including a randomly generated integer number in the range 1 to 100. Where the number is in the range of 91 to 100 the vehicle shall be selected for one physical NEDC measurement taking into account the precisions specified in section 3.3. of Annexes to the correlation regulation.
+The test results shall be documented in accordance with Annex VIII to Directive 2007/46/EC. 
+With random number four scenarios are possible.	
+- Scenario 1: In the case that for both vehicles H and L the CO2MPAS deviation did not exceed 4 percent and for both vehicles (L and H) the manufacturer declared value is accepted, the vehicle configuration selected for physical measurement shall be the vehicle L, if the random number is in the range from 91 to 95, and vehicle H, if the random number is in the range from 96 to 100.
+- Scenario 2: For one vehicle configuration CO2MPAS deviation did exceed 4 percent and that vehicle is physically tested. For another configuration CO2MPAS deviation did not exceed 4 percent and for that vehicle the manufacturer declared value is accepted. If the random number received is in the range from 91 to 100 physical measurement should be performed for the vehicle configuration where declared value is accepted and where CO2MPAS deviation did not exceed 4 percent.
+- Scenario 3: For one vehicle configuration CO2MPAS deviation did exceed 4 percent but the vehicle is not physically tested and CO2MPAS result is accepted. For another configuration CO2MPAS deviation did not exceed 4 percent and for that vehicle the manufacturer declared value is accepted. If the random number received is in the range from 91 to 95 vehicle L shall be tested and if the random number received is in the range from 96 to 100 vehicle H shall be tested.
+- Scenario 4: If the CO2MPAS deviation did exceed 4 percent for both vehicle configurations (vehicle H and L) reply from the time-stamped server in terms of generated random number should be neglected.
+
 - The _summary_ tab contains a comprehensive overview of the main model inputs, outputs and scores regarding the functioning of the CO<sub>2</sub>MPAS sumodels.    
 - NEDC and WLTP graph tabs. These tabs contain a graphical overview of the calibration, and prediction of the CO<sub>2</sub>MPAS model for the aforementioned cycles. They aim at understanding the general behaviour of a simulated vehicle for the main temporal series (electric currents, engine power, engine speed, velocity, temperature, fuel consumption).    
 - The following tabs contain all the data that was input the CO<sub>2</sub>MPAS model as well as all the data that was produced during the simulation. This information is explicit for transparency purposes. Note that a CO<sub>2</sub>MPAS output file can be run as input since it contains all the necessary input data.
@@ -169,26 +190,34 @@ Where:
 **nnnn** is a four digit sequence number.   
    
 ## 6. CO<sub>2</sub>MPAS model flags.    
-CO<sub>2</sub>MPAS has several model flags that modulate the execution behaviour of the model. In order to make use  of the flags set them to TRUE in the excel input file. Alternatively, it is possible to set them to True through the command console use the following commands: ```co2mpas batch input -O output -D flag.engineering_mode=True -D flag.soft_validation=True -D flag.out_template=D:\my_pre-populated_files\file1.xlsx -D flag.plot_workflow=True -D flag.only_summary=True```   
+CO<sub>2</sub>MPAS has several model flags that modulate the execution behaviour of the model when run in **engineering mode**. In order to make use of the flags set them to TRUE (green color) in the Advanced section of the GUI or from within the Excel input file. Alternatively, it is possible to set them to True through the command console use the following commands: ```co2mpas batch input -O output -D flag.engineering_mode=True -D flag.soft_validation=True -D flag.out_template=D:\my_pre-populated_files\file1.xlsx -D flag.plot_workflow=True -D flag.only_summary=True```   
   
 This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
 
 *     ```-D flag.engineering_mode=True```: When enabled, the model uses of all available input data (not only the declaration inputs), and is possible to override various model parameters.
-Incompatible with DECLARATION mode (`Run TA` command).
-* ```-D flag.out_template```: A filepath of a pre-populated Excel file to store CO<sub>2</sub>MPAS outputs in.
-  Incompatible with any other flags and options;
+Incompatible with DECLARATION mode (RUN TA button).  
+* ```-D flag.out_template```: A filepath of a pre-populated Excel file to store CO<sub>2</sub>MPAS outputs in. The output of CO2MPAS will clone the given Excel file and will append the results to it.   
 *     ```-D flag.plot_workflow=True```: this flag opens the workflow-plot in a browser after the CO<sub>2</sub>MPAS run is finished. The plot is a tool useful to investigate how CO<sub>2</sub>MPAS works and it enables to access in an easy way to all the intermediate calculations that the model computes for a single run.
 *     ```-D flag.soft_validation=True```: CO<sub>2</sub>MPAS uses a schema to assess the quality of the input file. This schema checks for example not having negative battery capacity and it sets limits for some parameters (for example initial SOC). If you are confident with the input provided, the schema can be by-passed using the soft_validation flag.  
 *     ```-D flag.only_summary=True```: used to get only the summary and not individual vehicle outputs. It is useful when running large number of vehicles to overload the computer with files that are not gonna be checked afterwards since the info of interest is already in the summary.
 *     ```-D flag.run_plan=True```: When set to True, CO<sub>2</sub>MPAS is able to run a simulation plan. A simulation plan reads a normal input file with an additional tab named plan. CO<sub>2</sub>MPAS will produce NEDC CO<sub>2</sub> prediction for the original file and for variations of the input file included in the plan (for example setting several NEDC mass values).   
     
-In a default CO<sub>2</sub>MPAS run from the console (co2mpas batch input_folder -O output_folder) all the flags are set to FALSE. Therefore to make the same run from the GUI set them all to **n**. Note that all the flags can be used in the same run of CO<sub>2</sub>MPAS.  
-
 ## 7. Aligning time series, the datasync tool.  
 The CO<sub>2</sub>MPAS auto-calibrates based on the provided WLTP time series before predicting NEDC. The calibration of the model requires that the time series taken from the dyno and from the OBD are aligned. The time alignment of the time series is essential for an adequate functioning of the CO<sub>2</sub>MPAS model. The model might fail in case the time series are time-shifted and/or with different sampling rates. Even if a CO<sub>2</sub>MPAS run succeeds, the results may not be accurate enough if the signals are misaligned.  
   
-As an aid tool for CO<sub>2</sub>MPAS, the datasync command-line tool has been provided together with the main program to help synchronizing the time series. This command reads one or more tables from excel-files and synchronizes their columns. The syntax of this utility command is given by typing datasync --help in the command line.   
-  
+As an aid tool for CO<sub>2</sub>MPAS, the datasync tool, available from the _Synchornize_ tab of the GUI, has been provided together with the main program to help synchronizing the time series. This command reads one or more tables from excel-files and synchronizes their columns. 
+
+The necessary steps that the user needs to perform in order to synchronize time-series signals are the following:
+- create a datasync template that will contain the reference theoretical speed profile.   
+   
+![](https://github.com/vinci1it2000/co2mpas/blob/534a80a2ca4cfc3d69a41b9db3653ef24b21bebd/doc/_static/Co2mpasALLINONE-Datasync_Template.gif)
+   
+- in the created file, the tab ‘ref’ is now populated with times and velocities of theoretical speed profile. The second and third tabs (‘dyno’ and ‘obd’) need to be populated by the user. In ‘dyno’ and ‘obd’ tabs the user provides always times and velocities signals in order to synchronize other time-series signals from that time series.  
+- after “dyno’ tab and/or ‘obd’ tabs are filled with inputs that need to be synchronized click on the _run sychronization_ button to synchronize and re-sample data.  
+- the synchronized data will appear in the first ‘ref’ tab.     
+    
+![](https://github.com/vinci1it2000/co2mpas/blob/534a80a2ca4cfc3d69a41b9db3653ef24b21bebd/doc/_static/Co2mpasALLINONE-Datasync_Run.gif)  
+   
 ## 8. Updating CO<sub>2</sub>MPAS.  
 The CO<sub>2</sub>MPAS tool is subject to future updates which aim to improve its capabilities and/or correct bugs detected in the code. In the case that an update of CO<sub>2</sub>MPAS is available there are 2 possible scenarios:
 - That CO<sub>2</sub>MPAS is released **with** a new version of the _All-in-One_. In this case, delete the old _All-in-One_ folder from your computer, delete the CO2MPAS shortcut from the Windows Start-Menu, and proceed to a new installation of the updated _All-in-One_ described in [Section 2.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software)  
@@ -210,11 +239,10 @@ Alternatively, you can send an e-mail to the CO<sub>2</sub>MPAS functional mailb
 This section provides instructions on CO<sub>2</sub>MPAS usage so that one can be confident that the tool is used as it is originally planed and with all its potential.  
 
 - make sure that the version is the correct one and the code is coming from the original source.
-- the CO2MPAS input file has _all the data and only the data_ required for its use.
+- the CO<sub>2</sub>MPAS input file has _all the data and only the data_ required for its use.
 - check that the installed libraries of python are the ones distributed with the All-in-One and not updates have been manually done.
-- download your version of the official co2mpas and run the output file (it also works as an input).
 - check that electric currents for alternator are: a. not greater than zero (with the exception of engine start events), b. zero (+-0.3A) when the engine is switched off
-- check that all necessary input data have been provided as should. this covers also time series (velocity, engine rpm, engine load, alternator current, battery current etc)
+- check that all necessary input data have been provided as should. This covers also time series (velocity, engine rpm, engine load, alternator current, battery current, etc.)
 - Check that no NEDC input data (time, velocity, gears) are provided without being necessary. Such data should be provided only in cases where the vehicle cannot perform the full NEDC (speed limiter) or in case alternative gearshiftings are allowed (eg starting directly from second gear).
 - Check that the expected Start Stop function actually occurs at the same second or after the second that has been declared in the input (eg if declared 30sec first engine stop in the measurement data should occur at time>=30)
 - In case of automatic vehicles check that predicted engine RPMs during UDC and EUDC plateaus are not lower than those actually measured. If lower than those actually measured repeat the simulation with the input variable ("fuel saving A/T strategy") set to 0 and compared which of the two RPM predictions returns the lowest error compared to the measured RPM signal.
