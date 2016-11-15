@@ -45,16 +45,16 @@
 ***
 
 ## 1. Aim of the CO<sub>2</sub>MPAS model.    
-CO<sub>2</sub>MPAS is a backward-looking longitudinal-dynamics CO<sub>2</sub> and fuel-consumption simulator for light-duty M1 & N1 vehicles (cars and vans), specially crafted to calculate CO<sub>2</sub> emissions of a vehicle subject to a NEDC test using the results of a WLTP test, according to the [EU legislation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b).  
+CO<sub>2</sub>MPAS is a backward-calculation longitudinal-dynamics CO<sub>2</sub> and fuel-consumption simulator for light-duty M1 & N1 vehicles (cars and vans), specially crafted to calculate CO<sub>2</sub> emissions of a vehicle over the NEDC test by using the results of an official WLTP test, according to the [EU legislation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b).  
   
-Essentially, the CO<sub>2</sub>MPAS model reads data measured during a WLTP test of a given vehicle and predicts the CO<sub>2</sub> emission value that this same vehicle would have on a NEDC test.   
+**The CO<sub>2</sub>MPAS model uses as input data measured during a WLTP test of a given vehicle and predicts the CO<sub>2</sub> emission value that the same vehicle would have on a NEDC test.**   
   
-Two main scenarios are forseen in the use of CO<sub>2</sub>MPAS:
-- **WLTP interpolation family**: users provide road loads, mass, WLTP bag results and time series for both WLTP-H and WLTP-L, and road loads, masses, and NEDC declared CO<sub>2</sub> for both NEDC-H and NEDC-L. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H and NEDC-L based on WLTP-L.
+Two main scenarios are foreseen in the use of CO<sub>2</sub>MPAS:
+- **WLTP interpolation family**: users provide road loads, mass, WLTP bag results and time series for both WLTP-H and WLTP-L, and road loads, masses, and NEDC declared CO<sub>2</sub> for both NEDC-H and NEDC-L. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H and NEDC-L based on WLTP-L test respectively.
 - **Individual vehicle use**: users provide road loads, masses, WLTP bag results and time series for WLTP-H, and road loads, mass, and NEDC declared CO<sub>2</sub> for NEDC-H. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H. 
   
 ## 2. Downloading and installing the software.  
-CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) programming language. The CO<sub>2</sub>MPAS _All-in-One_ is a utility developed by the CO<sub>2</sub>MPAS-Team to provide users a fully functional Python environment to be able to run the CO<sub>2</sub>MPAS tool. It is important to be aware that CO<sub>2</sub>MPAS results depend on the version of the Python libraries installed in the computer. Therefore slightly different CO<sub>2</sub> predictions may ocurr for different combinations of Python libraries. The _All-in-One_ contains all the Python libraries (updated to their last version at the time of the release) needed to run CO<sub>2</sub>MPAS in computers running Windows. For type-approval declaration purposes it is mandatory to run CO<sub>2</sub>MPAS through the _All-in-One_ utility since this is the only way to guarantee that the CO<sub>2</sub>MPAS results are reproducible (same result when run in different computers) and replicable (same result for different runs in the same computer).
+CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) programming language. The CO<sub>2</sub>MPAS _All-in-One_ is a utility developed by the CO<sub>2</sub>MPAS-Team to provide users a fully functional Python environment to be able to run the CO<sub>2</sub>MPAS tool. It is important to be aware that CO<sub>2</sub>MPAS results depend on the version of the Python libraries installed in the computer. Therefore slightly different CO<sub>2</sub> predictions may occur for different combinations of Python libraries. The _All-in-One_ contains all the Python libraries (updated to their last version at the time of the release) needed to run CO<sub>2</sub>MPAS in computers running Windows. For type-approval declaration purposes it is mandatory to run CO<sub>2</sub>MPAS through the _All-in-One_ utility since this is the only way to guarantee that the CO<sub>2</sub>MPAS results are reproducible (same result when run in different computers) and replicable (same result for different runs in the same computer).
 
 To download CO<sub>2</sub>MPAS an install it in your computer follow the following steps. 
   
@@ -73,7 +73,7 @@ The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few cl
 Advanced users may refer to the [CO<sub>2</sub>MPAS site](https://co2mpas.io/usage.html) for a comprehensive description of the console usage. If you wish To launch the console, simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> Open [bash console](https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29) or Open [cmd.exe console](https://en.wikipedia.org/wiki/Cmd.exe) (choose the console in which you feel more confortable).   
   
 ### 3.1 Getting  the demo files.  
-The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. The CO<sub>2</sub>MPAS tool is accompanied by a set of demo files which are pre-populated Excel files contaning realistic but fictitious data of vehicles.      
+The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. The CO<sub>2</sub>MPAS tool is accompanied by a set of demo files which are pre-populated Excel files containing realistic but fictitious data of vehicles.      
     
 In order to get the demo files click on the "Templates & Samples" tab of the CO<sub>2</sub>MPAS GUI and select the folder that will contain the demo files. --> The demo files (.xlsx) have been created in the designated folder.
 
