@@ -19,7 +19,6 @@
 [4. Exploring the output of the model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model)   
   1. The output file.  
   2. The batch summary file.  
-  3. The dice report.  
     
 [5. Introducing a new vehicle.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#5-introducing-a-new-vehicle)   
   1. Creating an empty input file.  
@@ -107,23 +106,27 @@ Follow these steps to run CO<sub>2</sub>MPAS on Type-approval mode, using a demo
 - select one of the demo files from the appropriate folder.   
 - select the Output folder.   
 - Click on RUN TA button.
+- You can follow the execution of the model in the _Log messages_ box. For a successful execution the output files will be allocated in the selected Output Folder and the files are also accesible in the _Output Result Files_ box of the GUI.
 
 ![](https://github.com/vinci1it2000/co2mpas/blob/534a80a2ca4cfc3d69a41b9db3653ef24b21bebd/doc/_static/Co2mpasALLINONE-TA_Run.gif)
    
 ## 4. Exploring the output of the model.  
-CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional batch summary file that contains a set of results from each input file. From version 1.4.1 CO<sub>2</sub>MPAS also produces the report for sampling (dice report). CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summar files is as follows: 
+CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional batch summary file that contains a set of results from each input file. From version 1.4.1 CO<sub>2</sub>MPAS produces the report for sampling (dice report) within the output file as a tab named _dice report_. CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summar files is as follows: 
 - output file: YYYYMMDD_HHMMSS-inputfilename.xlsx   
 - batch summary file: YYYYMMDD_HHMMSS-summary.xlsx
-- dice report: YYYYMMDD_HHMMSS-declaration.xlsx      
 
 ### 4.1 The output file
-The excel-sheet conveying possibly confidential information to the TAAs whether a co2mpas for a vehicle was successful, and what was the key results.     
-   
+The output file contains the following set of Excel tabs:   
+- _CO2MPAS SUMMARY OUTPUT REPORT_ in a tab named _output_report_. This Excel tab contains a summary of the output as well as information to the TAAs whether a co2mpas simulation for a vehicle was successful, and what is the deviation regarding the NEDC declared value (on a color code base). This summary may contain confidential data.      
+- _CO2MPAS DICE REPORT_ in the _dice_report_ Excel tab. This tab contains non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs. The result of the sampling whether to run a real NEDC test or not will be comunicated by email later on. Note that the sampling is not yet fully implemented in the Rally release.     
+- The _summary_ tab contains a comprehensive overview of the main model inputs, outputs and scores regarding the functioning of the CO<sub>2</sub>MPAS sumodels.    
+- NEDC and WLTP graph tabs. These tabs contain a graphical overview of the calibration, and prediction of the CO<sub>2</sub>MPAS model for the aforementioned cycles. They aim at understanding the general behaviour of a simulated vehicle for the main temporal series (electric currents, engine power, engine speed, velocity, temperature, fuel consumption).    
+- The following tabs contain all the data that was input the CO<sub>2</sub>MPAS model as well as all the data that was produced during the simulation. This information is explicit for transparency purposes. Note that a CO<sub>2</sub>MPAS output file can be run as input since it contains all the necessary input data.
+- The _proc_info_ Excel tab contains a list of the model version (together with the Python libraries version), as well as the runtime of the execution and the flags that were used. This information is essential to replicate the run if needed in the future to get the same outputs.   
+
 ### 4.2 The batch summary file
-  
-### 4.3 The dice report
-The excel-sheet containing non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs, to receive the sampling flag whether to run a real NEDC test. Alternative/related names: dice email, sampling response, sampling flag.   
-   
+The summary file contains the CO<sub>2</sub> target and prediction values for every phase as well as a list of the model CO<sub>2</sub> parameters, and the information of success/fail flags of CO<sub>2</sub> submodels for all the vehicles that were launched together in the same simulation. It is a light file that can be easily stored for future reference/comparisons.   
+
 ## 5. Introducing a new vehicle.  
 Here follows an overview of the contents of the CO<sub>2</sub>MPAS input file. The section provides information on the inputs that are expected to be filled in in the input file for CO<sub>2</sub>MPAS to work. Please, be sure to check the [glossary](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary) for the definitions used in the input file.   
     
