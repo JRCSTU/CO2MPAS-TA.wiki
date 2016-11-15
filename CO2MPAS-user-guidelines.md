@@ -88,7 +88,7 @@ CO<sub>2</sub>MPAS **Type approval mode** simulates NEDC CO<sub>2</sub> emission
       
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/main.PNG)
    
-Follow these steps to run CO<sub>2</sub>MPAS on Type-approval mode, using the demo files as input:  
+Follow these steps to run CO<sub>2</sub>MPAS on Type-approval mode, using a demo file as input:  
 - click "Run CO2MPAS" from the Windows Start-Menu.  
 - select the folder that contains the input files you want to run (the demos in this case). Note that all the Excel files contained in the folder will be run.   
 - it is possible to set different CO<sub>2</sub>MPAS [running options](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-execution-options) from the pop-up menu. For the moment you can just click the "OK" button at the bottom and run CO<sub>2</sub>MPAS with the default running-options (overwrite-cache NO, force NO).    
