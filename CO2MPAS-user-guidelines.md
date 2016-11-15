@@ -30,7 +30,7 @@
      4. Gearbox ratios.  
      5. T1 map.  
    
-[6. CO<sub>2</sub>MPAS model flags.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags)     
+[6. CO<sub>2</sub>MPAS model flags.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-model-flags)     
   1. Getting only the summary file.  
   2. The schema. What it is and how to by-pass it.    
   3. The workflow. How to print and explore it.    
