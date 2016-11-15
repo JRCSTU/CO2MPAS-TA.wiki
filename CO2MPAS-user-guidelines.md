@@ -131,7 +131,22 @@ For capped vehicles (_"Vehicles which do not attain the acceleration and maximum
 - The ```T1_map tab``` is required. The T1 map (array of speed, and power) of the tested vehicle has to be provided as a way to establish the full load curve (the information regarding the max engine power, the engine max speed at max power, and the max torque is taken by CO<sub>2</sub>MPAS from this tab).    
 
 - The ```active_cylinder ratios``` is only required when the vehicle's engine is equipped with cylinder deactivation technology. Set the ratios of deactivation of cylinders of the engine in this tab (i.e. a vehicle with 4 cylinders that deactivates 2 cylinders has a ratio of 0.5).
-  
+
+### 5.1 Vehicle Family ID.  
+  FT-TA-WMI-yyyy-nnnn
+
+Where:
+? FT is an identifier of the family type:
+o IP = Interpolation family as defined in paragraph 5.6.
+o RL = Road load family as defined in paragraph 5.7.
+o RM = Road load matrix family as defined in paragraph 5.8.
+
+o PR = Periodically regenerating systems (Ki) family as defined in paragraph 5.9.
+
+? TA is the distinguishing number of the authority responsible for the family approval as defined in section 1 of point 1 of Annex VII of Directive (EC) 2007/46
+? WMI (world manufacturer identifier) is a code that identifies the manufacturer in a unique manner and is defined in ISO 3780:2009. For a single manufacturers several WMI codes may be used.
+? yyyy is the year when the test for the family were concluded
+? nnnn is a four digit sequence number 
 ## 6. CO<sub>2</sub>MPAS modes and options.    
 
 ### 6.1 CO<sub>2</sub>MPAS running modes: type approval and engineering..  
