@@ -125,7 +125,8 @@ The third table in the has information about CO<sub>2</sub> emissions simulated 
 
 
 This summary may contain confidential data.      
-- _CO2MPAS DICE REPORT_ in the _dice_report_ Excel tab. This tab contains non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs. The result of the sampling whether to run a real NEDC test or not will be comunicated by email later on. Note that the sampling is not yet fully implemented in the Rally release.     
+- _CO2MPAS DICE REPORT_ in the _dice_report_ Excel tab.   
+This tab contains non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs. The result of the sampling whether to run a real NEDC test or not will be comunicated by email later on. Note that the sampling is not yet fully implemented in the Rally release.     
    
 The future behaviour of the  Dice is the following.    
    
@@ -139,7 +140,7 @@ With random number four scenarios are possible.
 - Scenario 2: For one vehicle configuration CO2MPAS deviation did exceed 4 percent and that vehicle is physically tested. For another configuration CO2MPAS deviation did not exceed 4 percent and for that vehicle the manufacturer declared value is accepted. If the random number received is in the range from 91 to 100 physical measurement should be performed for the vehicle configuration where declared value is accepted and where CO2MPAS deviation did not exceed 4 percent.
 - Scenario 3: For one vehicle configuration CO2MPAS deviation did exceed 4 percent but the vehicle is not physically tested and CO2MPAS result is accepted. For another configuration CO2MPAS deviation did not exceed 4 percent and for that vehicle the manufacturer declared value is accepted. If the random number received is in the range from 91 to 95 vehicle L shall be tested and if the random number received is in the range from 96 to 100 vehicle H shall be tested.
 - Scenario 4: If the CO2MPAS deviation did exceed 4 percent for both vehicle configurations (vehicle H and L) reply from the time-stamped server in terms of generated random number should be neglected.
-
+    
 - The _summary_ tab contains a comprehensive overview of the main model inputs, outputs and scores regarding the functioning of the CO<sub>2</sub>MPAS sumodels.    
 - NEDC and WLTP graph tabs. These tabs contain a graphical overview of the calibration, and prediction of the CO<sub>2</sub>MPAS model for the aforementioned cycles. They aim at understanding the general behaviour of a simulated vehicle for the main temporal series (electric currents, engine power, engine speed, velocity, temperature, fuel consumption).    
 - The following tabs contain all the data that was input the CO<sub>2</sub>MPAS model as well as all the data that was produced during the simulation. This information is explicit for transparency purposes. Note that a CO<sub>2</sub>MPAS output file can be run as input since it contains all the necessary input data.
