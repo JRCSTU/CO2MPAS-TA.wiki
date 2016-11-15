@@ -13,7 +13,8 @@
 [2. Downloading and installing the software.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software)   
 [3. My first CO<sub>2</sub>MPAS run.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#3-my-first-co2mpas-run)     
   1. Getting the demo files.  
-  2. Running the CO<sub>2</sub>MPAS model.
+  2. CO<sub>2</sub>MPAS running modes: type approval and engineering.  
+  3. Running the CO<sub>2</sub>MPAS model.
   
 [4. Exploring the output of the model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model)   
   1. The output file.  
@@ -29,22 +30,18 @@
      4. Gearbox ratios.  
      5. T1 map.  
    
-[6. CO<sub>2</sub>MPAS modes and options.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-modes-and-options)     
-  1. CO<sub>2</sub>MPAS running modes: type approval and engineering.   
-  2. CO<sub>2</sub>MPAS options: The cache. What is it and how to avoid it. Forcing output.   
-
-[7. CO<sub>2</sub>MPAS model flags.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags)     
+[6. CO<sub>2</sub>MPAS model flags.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags)     
   1. Getting only the summary file.  
   2. The schema. What it is and how to by-pass it.    
   3. The workflow. How to print and explore it.    
   4. Crafting a personalised output file.    
   5. Getting additional information regarding the CO<sub>2</sub>MPAS run.        
   
-[8. Aligning time series, the datasync tool.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#8-aligning-time-series-the-datasync-tool)  
-[9. Updating CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#9-updating-co2mpas)  
-[10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#10-reporting-bugserrors-asking-questions-to-the-co2mpas-team)  
-[11. How to assess CO<sub>2</sub>MPAS results.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#11-how-to-assess-co2mpas-results)  
-[12. Glossary of terms used in CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary)   
+[7. Aligning time series, the datasync tool.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#8-aligning-time-series-the-datasync-tool)  
+[8. Updating CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#9-updating-co2mpas)  
+[9. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#10-reporting-bugserrors-asking-questions-to-the-co2mpas-team)  
+[10. How to assess CO<sub>2</sub>MPAS results.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#11-how-to-assess-co2mpas-results)  
+[11. Glossary of terms used in CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary)   
 
 ***
 
@@ -82,6 +79,20 @@ The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. 
 In order to get the demo files click on the "Templates & Samples" tab of the CO<sub>2</sub>MPAS GUI and select the folder that will contain the demo files. --> The demo files (.xlsx) have been created in the designated folder.
 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/generateDEMOS.gif)
+
+### 3.2 CO<sub>2</sub>MPAS running modes: type approval and engineering.  
+From Rally release, CO<sub>2</sub>MPAS model has two main modes of operation. Each mode is accompanied by an ad-hoc Run button and launching console command. For type approval use RUN TA button (`co2mpas ta` in the console); for engineering purposes, use the RUN button (`co2mpas batch` in the console).
+
+### type approval: ```ta```
+===
+CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in type approval mode which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input it will raise a warning and it will not produce any result. The type approval command is the CO<sub>2</sub>MPAS running mode that is fully aligned to the [WLTP-NEDC correlation Regulation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b)  
+The user can insert just the input and the output folder.   
+
+### engineering: ```batch```
+====
+The CO<sub>2</sub>MPAS engineering mode provides the user full control of the tool. By using the engineering mode, all the running options and [flags](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags) become available for the user. Also, the user can provide additional inputs beyond the declaration ones and check their effect on the NEDC CO<sub>2</sub> prediction. The CO<sub>2</sub>MPAS model run in engineering mode, is less strict than the type approval mode and therefore it will more likely produce a result/produce error logs that can help understanding why the program is not predicting the NEDC CO<sub>2</sub> emission.   
+In order to use the engineering mode, the flag `engineering_mode` has to be set to True either in the Excel input file, either through the command line (```co2mpas batch "C:/myinputs" -O "C:/myoutputs" -D flag.engineering_mode=True```).   
+
 
 ### 3.2 Running the CO<sub>2</sub>MPAS model.  
 CO<sub>2</sub>MPAS **Type approval mode** simulates NEDC CO<sub>2</sub> emissions for type-approval purposes using only the requested inputs established in the legislation by means of the RUN TA button in the Simulate tab of the GUI. Complimentary, CO<sub>2</sub>MPAS **engineering mode** can simulate NEDC CO<sub>2</sub> emissions using an extended set of input parameters by means of the RUN button.  
@@ -147,29 +158,8 @@ o PR = Periodically regenerating systems (Ki) family as defined in paragraph 5.9
 ? WMI (world manufacturer identifier) is a code that identifies the manufacturer in a unique manner and is defined in ISO 3780:2009. For a single manufacturers several WMI codes may be used.
 ? yyyy is the year when the test for the family were concluded
 ? nnnn is a four digit sequence number 
-## 6. CO<sub>2</sub>MPAS modes and options.    
-
-### 6.1 CO<sub>2</sub>MPAS running modes: type approval and engineering..  
-From Rally release, CO<sub>2</sub>MPAS model has two main modes of operation. Each mode is accompanied by an ad-hoc launching command. For type approval use `co2mpas ta`; for engineering purposes, use `co2mpas batch`.
-
-### type approval: ```ta```
-===
-CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in type approval mode which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input it will raise a warning and it will not produce any result. The type approval command is the CO<sub>2</sub>MPAS running mode that is fully aligned to the [WLTP-NEDC correlation Regulation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b)  
-The user can insert just the input and the output folder.   
-
-### engineering: ```batch```
-====
-The CO<sub>2</sub>MPAS engineering mode provides the user full control of the tool. By using the engineering mode, all the running options and [flags](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags) become available for the user. Also, the user can provide additional inputs beyond the declaration ones and check their effect on the NEDC CO<sub>2</sub> prediction. The CO<sub>2</sub>MPAS model run in engineering mode, is less strict than the type approval mode and therefore it will more likely produce a result/produce error logs that can help understanding why the program is not predicting the NEDC CO<sub>2</sub> emission.   
-In order to use the engineering mode, the flag `engineering_mode` has to be set to True either in the Excel input file, either through the command line (```co2mpas batch "C:/myinputs" -O "C:/myoutputs" -D flag.engineering_mode=True```).   
-
-### 6.2 CO<sub>2</sub>MPAS options: The cache. What is it and how to avoid it. Forcing output.   
-CO<sub>2</sub>MPAS has several execution options. This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
-*     ```--overwrite-cache```: when CO<sub>2</sub>MPAS runs a file for the 1st time, it creates automatically a cache folder that enables faster simulations the next time the same file is run. This functionality was developed initially for internal validation of large number of input files on slightly different CO<sub>2</sub>MPAS versions. However, for normal CO2MPAS users, the recommendation is to over-write the cache each time the file is run to be sure that changes done in the input file are applied to the run. Therefore set it to yes in the GUI and use --overwrite-cache in the console.
-*     ```--force```: when used (or set to yes in the GUI) it makes CO<sub>2</sub>MPAS to overwrite existing files with the same name. Usually it is not needed since CO2MPAS outputs have the date and hour of the simulation launch.
-      
-Note that the options can be used simultaneously in the same run of CO<sub>2</sub>MPAS.  
-
-## 7. CO<sub>2</sub>MPAS model flags.    
+   
+## 6. CO<sub>2</sub>MPAS model flags.    
 CO<sub>2</sub>MPAS has several model flags that modulate the execution behaviour of the model. In order to make use  of the flags set them to TRUE in the excel input file. Alternatively, it is possible to set them to True through the command console use the following commands: ```co2mpas batch input -O output -D flag.engineering_mode=True -D flag.soft_validation=True -D flag.out_template=D:\my_pre-populated_files\file1.xlsx -D flag.plot_workflow=True -D flag.only_summary=True```   
   
 This section provides a description of all the options available within CO<sub>2</sub>MPAS:  
@@ -185,12 +175,12 @@ Incompatible with DECLARATION mode (`Run TA` command).
     
 In a default CO<sub>2</sub>MPAS run from the console (co2mpas batch input_folder -O output_folder) all the flags are set to FALSE. Therefore to make the same run from the GUI set them all to **n**. Note that all the flags can be used in the same run of CO<sub>2</sub>MPAS.  
 
-## 8. Aligning time series, the datasync tool.  
+## 7. Aligning time series, the datasync tool.  
 The CO<sub>2</sub>MPAS auto-calibrates based on the provided WLTP time series before predicting NEDC. The calibration of the model requires that the time series taken from the dyno and from the OBD are aligned. The time alignment of the time series is essential for an adequate functioning of the CO<sub>2</sub>MPAS model. The model might fail in case the time series are time-shifted and/or with different sampling rates. Even if a CO<sub>2</sub>MPAS run succeeds, the results may not be accurate enough if the signals are misaligned.  
   
 As an aid tool for CO<sub>2</sub>MPAS, the datasync command-line tool has been provided together with the main program to help synchronizing the time series. This command reads one or more tables from excel-files and synchronizes their columns. The syntax of this utility command is given by typing datasync --help in the command line.   
   
-## 9. Updating CO<sub>2</sub>MPAS.  
+## 8. Updating CO<sub>2</sub>MPAS.  
 The CO<sub>2</sub>MPAS tool is subject to future updates which aim to improve its capabilities and/or correct bugs detected in the code. In the case that an update of CO<sub>2</sub>MPAS is available there are 2 possible scenarios:
 - That CO<sub>2</sub>MPAS is released **with** a new version of the _All-in-One_. In this case, delete the old _All-in-One_ folder from your computer, delete the CO2MPAS shortcut from the Windows Start-Menu, and proceed to a new installation of the updated _All-in-One_ described in [Section 2.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software)  
   
@@ -200,14 +190,14 @@ The CO<sub>2</sub>MPAS tool is subject to future updates which aim to improve it
   
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/co2mpas/updateCO2MPAS2.gif)
   
-## 10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
+## 9. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
 It is possible to contact the CO<sub>2</sub>MPAS-Team to notify bugs/errors in the software or to ask guidance regarging the use of the tool. To raise issues to the development team that could be beneficial for other users to check, you can create an issue in the Github page of CO<sub>2</sub>MPAS. Give as much information as possible regarding the problem faced and, if possible, provide files to the CO<sub>2</sub>MPAS-Team to be able to replicate the problem. Visit https://github.com/JRCSTU/CO2MPAS-TA/issues and creae a new issue. An automatic notification will be sent to the developers and you will receive notifications when an answer is provided. Make sure that your question has not yet been asked before by using the search box.  
   
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/co2mpas/newissueinGH.gif)
   
 Alternatively, you can send an e-mail to the CO<sub>2</sub>MPAS functional mailbox: [CO2MPAS@jrc.ec.europa.eu](mailto:CO2MPAS@jrc.ec.europa.eu)  
 
-## 11. How to assess CO<sub>2</sub>MPAS results
+## 10. How to assess CO<sub>2</sub>MPAS results
 This section provides instructions on CO<sub>2</sub>MPAS usage so that one can be confident that the tool is used as it is originally planed and with all its potential.  
 
 - make sure that the version is the correct one and the code is coming from the original source.
