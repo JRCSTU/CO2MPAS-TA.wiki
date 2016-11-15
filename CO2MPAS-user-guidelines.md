@@ -62,7 +62,7 @@ CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/w
 
 To download CO<sub>2</sub>MPAS an install it in your computer follow the following steps. 
   
-* Download the _All-in-One_ from this [link](https://github.com/JRCSTU/co2mpas/releases/download/v1.4.1b0/co2mpas_ALLINONE-64bit-v1.4.1.7z) (right click and Save as). Note that it is a compressed file weighting 405 MB file.  
+* Download the _All-in-One_ from this [link](https://github.com/JRCSTU/co2mpas/releases/download/v1.4.1b1/co2mpas_ALLINONE-64bit-v1.4.1b1.7z) (right click and Save as). Note that it is a compressed file weighting 409 MB file.  
 * Uncompress the _All-in-One_ file that has a .7z extension with the 7-zip software. This software is similar to winzip and winrar but unlike those, 7-zip avoids out-of-memory errors when expanding long directories. 7-zip software can be downloaded for free from [here](http://portableapps.com/apps/utilities/7-zip_portable). Note that uncompressing the file can take up to 30 minutes.       
 ![](https://co2mpas.io/_images/Co2mpasALLINONE-Extract.gif)    
 * Double-click on the INSTALL.bat file which will add CO<sub>2</sub>MPAS in the Windows Start-Menu.  
@@ -88,7 +88,7 @@ CO<sub>2</sub>MPAS **Type approval mode** simulates NEDC CO<sub>2</sub> emission
       
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/main.PNG)
    
-Follow these steps to run CO<sub>2</sub>MPAS using the demo files as input:  
+Follow these steps to run CO<sub>2</sub>MPAS on Type-approval mode, using the demo files as input:  
 - click "Run CO2MPAS" from the Windows Start-Menu.  
 - select the folder that contains the input files you want to run (the demos in this case). Note that all the Excel files contained in the folder will be run.   
 - it is possible to set different CO<sub>2</sub>MPAS [running options](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-execution-options) from the pop-up menu. For the moment you can just click the "OK" button at the bottom and run CO<sub>2</sub>MPAS with the default running-options (overwrite-cache NO, force NO).    
