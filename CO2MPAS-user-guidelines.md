@@ -100,14 +100,15 @@ To launch a simulation from the GUI on declaration mode, once the input file/fol
 In order to use the engineering mode from the command line, the flag `engineering_mode` has to be set to True either in the Excel input file, either through the command line (```co2mpas batch "C:/myinputs" -O "C:/myoutputs" -D flag.engineering_mode=True```).   
 
 
-### 3.2 Running the CO<sub>2</sub>MPAS model.  
+### 3.3 Running the CO<sub>2</sub>MPAS model.  
   
 Follow these steps to run CO<sub>2</sub>MPAS on Type-approval mode, using a demo file as input:  
 - click "Run CO2MPAS" from the Windows Start-Menu.  
-- select the folder that contains the input files you want to run (the demos in this case). Note that all the Excel files contained in the folder will be run.   
-- it is possible to set different CO<sub>2</sub>MPAS [running options](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-execution-options) from the pop-up menu. For the moment you can just click the "OK" button at the bottom and run CO<sub>2</sub>MPAS with the default running-options (overwrite-cache NO, force NO).    
-![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/Runningoptions.PNG)
-- the outputs of the model are generated in the co2mpas_ALLINONE-64bit-vx.x.x folder.  
+- select one of the demo files from the appropriate folder.   
+- select the Output folder.   
+- Click on RUN TA button.
+
+![](https://github.com/vinci1it2000/co2mpas/blob/534a80a2ca4cfc3d69a41b9db3653ef24b21bebd/doc/_static/Co2mpasALLINONE-TA_Run.gif)
    
 ## 4. Exploring the output of the model.  
 CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional batch summary file that contains a set of results from each input file. From version 1.4.1 CO<sub>2</sub>MPAS also produces the report for sampling (dice report). CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summar files is as follows: 
