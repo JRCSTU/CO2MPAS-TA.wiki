@@ -36,9 +36,9 @@
 * gears
 * has_energy_recuperation
 * has_exhausted_gas_recirculation 
-* has_gear_box_thermal_management **under validation, optional use for Rally release**
-* engine_has_cylinder_deactivation **under validation, optional use for Rally release**
-* has_selective_catalytic_reduction **under validation, optional use for Rally release**
+* has_gear_box_thermal_management  **/under validation, optional use for Rally release**
+* engine_has_cylinder_deactivation **/under validation, optional use for Rally release**
+* has_selective_catalytic_reduction **/under validation, optional use for Rally release**
 * has_lean_burn
 * has_start_stop
 * has_torque_converter
