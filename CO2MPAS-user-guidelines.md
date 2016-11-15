@@ -28,7 +28,7 @@
      3. Active cylinder rations.   
      4. Gearbox ratios.  
      5. T1 map.  
-   
+
 [6. CO<sub>2</sub>MPAS model flags.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-model-flags)     
   1. Getting only the summary file.  
   2. The schema. What it is and how to by-pass it.    
@@ -132,12 +132,13 @@ Here follows an overview of the contents of the CO<sub>2</sub>MPAS input file. T
     
 - The ```About``` tab Welcomes the user to the CO<sub>2</sub>MPAS declaration or engineering file.
 
-All the inputs required to run simulations with the CO<sub>2</sub>MPAS model are provided through the [input type approval Excel file](). Note that the tabs marked in red are required for the model to run in declaration mode. The type approval input file will work with the ```ta``` command if filled in properly. The CO<sub>2</sub>MPAS [input engineering Excel file]() is the same as the type approval one but it also contains the optional flags to be used in engineering mode as drop-down menus. The engineering file is intended to be used only in engineering mode since the flags included in them will prevent its use in type approval mode.   
+All the inputs required to run simulations with the CO<sub>2</sub>MPAS model are provided through the input type approval Excel file. Note that the tabs marked in red are required for the model to run in declaration mode. The type approval input file will work if filled in properly. The CO<sub>2</sub>MPAS input engineering Excel file is the same as the type approval one but it also contains the optional flags to be used in engineering mode as drop-down menus. The engineering file is intended to be used only in engineering mode since the flags included in them will prevent its use in type approval mode.   
 
 - The ```Inputs``` tab has to be necessarily filled in to run simulations. This tab contains information regarding the simulated vehicle: characteristics of the engine, fuel, gearbox, tyres, and battery; road loads; CO2 emission declared; drive modes; and further optional installed technologies. Compulsary cells are marked in yellow. Additionally, the engineering input file contains drop-down menus with the available running-flags for the engineering mode.
 
 - The ```NEDC-H``` and ```NEDC-L``` tabs are optional. These tabs are intended to be populated with the time series measured during the NEDC-H and NEDC-L tests, respectively: time, velocity, gear, and bag phases. These time series are considered as targets by the model. Columns must have the same length.    
-If the NEDC gearshifting is provided it will override the default NEDC gearshifting. This is of use for vehicles with particular gearshifting as vehicles starting from 2nd gear in NEDC (_"If the maximum speed which can be attained in first gear is below 15 km/h, the second, third and fourth gears shall be used for the urban cycle (Part One) and the second, third, fourth and fifth gears for the extra-urban cycle (Part Two). The second, third and fourth gears may also be used for the urban cycle (Part One) and the second, third, fourth and fifth gears for the extra-urban cycle (Part Two) when the manufacturer's instructions recommend starting in second gear on level ground, or when first gear is therein defined as a gear reserved for cross-country driving, crawling or towing."_).    
+    
+If the NEDC gearshifting is provided it will override the default NEDC gearshifting. This is of use for vehicles with particular gearshifting as vehicles starting from 2nd gear in NEDC (_"If the maximum speed which can be attained in first gear is below 15 km/h, the second, third and fourth gears shall be used for the urban cycle (Part One) and the second, third, fourth and fifth gears for the extra-urban cycle (Part Two). The second, third and fourth gears may also be used for the urban cycle (Part One) and the second, third, fourth and fifth gears for the extra-urban cycle (Part Two) when the manufacturer's instructions recommend starting in second gear on level ground, or when first gear is therein defined as a gear reserved for cross-country driving, crawling or towing."_).      
 For capped vehicles (_"Vehicles which do not attain the acceleration and maximum speed values required in the operating cycle shall be operated with the accelerator control fully depressed until they once again reach the required operating curve."_) gearshifting, bag phases, and velocity profiles can be included in the respective columns.       
    
 - The ```WLTP-H``` and ```WLTP-L```  tabs are intended to be populated with the time series measured during the WLTP-H and WLTP-L tests, respectively. The time series are used to calibrate the CO<sub>2</sub>MPAS model. At least one of the two tabs has to filled in to enable CO<sub>2</sub>MPAS model to run. The tabs contain the following time series: time, velocity, gear, engine speed, engine coolant temperature, engine load, alternator and battery currents.  Columns must have the same length.
@@ -151,20 +152,21 @@ For capped vehicles (_"Vehicles which do not attain the acceleration and maximum
 - The ```active_cylinder ratios``` is only required when the vehicle's engine is equipped with cylinder deactivation technology. Set the ratios of deactivation of cylinders of the engine in this tab (i.e. a vehicle with 4 cylinders that deactivates 2 cylinders has a ratio of 0.5).
 
 ### 5.1 Vehicle Family ID.  
-  FT-TA-WMI-yyyy-nnnn
-
+Note that in the ```Inputs``` tab the Vehicle Family ID corresponds to an individual code for each vehicle that is simulated with CO<sub>2</sub>MPAS model. This ID will be allocated in the _output_report_ and in the _dice_report_.   
+    
+The ID has the following structure: **FT-TA-WMI-yyyy-nnnn**
+   
 Where:
-? FT is an identifier of the family type:
-o IP = Interpolation family as defined in paragraph 5.6.
-o RL = Road load family as defined in paragraph 5.7.
-o RM = Road load matrix family as defined in paragraph 5.8.
+**FT** is an identifier of the family type:
+- IP = Interpolation family as defined in paragraph 5.6.
+- RL = Road load family as defined in paragraph 5.7.
+- RM = Road load matrix family as defined in paragraph 5.8.
+- PR = Periodically regenerating systems (Ki) family as defined in paragraph 5.9.
 
-o PR = Periodically regenerating systems (Ki) family as defined in paragraph 5.9.
-
-? TA is the distinguishing number of the authority responsible for the family approval as defined in section 1 of point 1 of Annex VII of Directive (EC) 2007/46
-? WMI (world manufacturer identifier) is a code that identifies the manufacturer in a unique manner and is defined in ISO 3780:2009. For a single manufacturers several WMI codes may be used.
-? yyyy is the year when the test for the family were concluded
-? nnnn is a four digit sequence number 
+**TA** is the distinguishing number of the authority responsible for the family approval as defined in section 1 of point 1 of Annex VII of Directive (EC) 2007/46.   
+**WMI** (world manufacturer identifier) is a code that identifies the manufacturer in a unique manner and is defined in ISO 3780:2009. For a single manufacturers several WMI codes may be used.    
+**yyyy** is the year when the test for the family were concluded.   
+**nnnn** is a four digit sequence number.   
    
 ## 6. CO<sub>2</sub>MPAS model flags.    
 CO<sub>2</sub>MPAS has several model flags that modulate the execution behaviour of the model. In order to make use  of the flags set them to TRUE in the excel input file. Alternatively, it is possible to set them to True through the command console use the following commands: ```co2mpas batch input -O output -D flag.engineering_mode=True -D flag.soft_validation=True -D flag.out_template=D:\my_pre-populated_files\file1.xlsx -D flag.plot_workflow=True -D flag.only_summary=True```   
