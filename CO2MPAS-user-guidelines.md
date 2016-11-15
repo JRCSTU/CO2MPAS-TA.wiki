@@ -83,6 +83,8 @@ In order to get the demo files click on the "Templates & Samples" tab of the CO<
 ### 3.2 CO<sub>2</sub>MPAS running modes: type approval and engineering.  
 From Rally release, CO<sub>2</sub>MPAS model has two main modes of operation. Each mode is accompanied by an ad-hoc Run button and launching console command. For type approval use RUN TA button (`co2mpas ta` in the console); for engineering purposes, use the RUN button (`co2mpas batch` in the console).
 
+![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/main.PNG)
+
 ### type approval: ```ta```
 ===
 CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in type approval mode which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input it will raise a warning and it will not produce any result. The type approval command is the CO<sub>2</sub>MPAS running mode that is fully aligned to the [WLTP-NEDC correlation Regulation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b)  
@@ -97,7 +99,7 @@ In order to use the engineering mode, the flag `engineering_mode` has to be set 
 ### 3.2 Running the CO<sub>2</sub>MPAS model.  
 CO<sub>2</sub>MPAS **Type approval mode** simulates NEDC CO<sub>2</sub> emissions for type-approval purposes using only the requested inputs established in the legislation by means of the RUN TA button in the Simulate tab of the GUI. Complimentary, CO<sub>2</sub>MPAS **engineering mode** can simulate NEDC CO<sub>2</sub> emissions using an extended set of input parameters by means of the RUN button.  
       
-![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/main.PNG)
+
    
 Follow these steps to run CO<sub>2</sub>MPAS on Type-approval mode, using a demo file as input:  
 - click "Run CO2MPAS" from the Windows Start-Menu.  
