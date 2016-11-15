@@ -8,10 +8,10 @@
 * **Hash-ID:** A very big number usually expressed in hexadecimal form that can be generated cryptographically from any kind of e-file based exclusively on its contents; even if a single bit of the file changes, its hash-id is guaranteed to be very different.
 * **electronic-file (e-file):** any information stored in electronic form that constitute the input or output of some software application.
 * **Git:** An an open-source version control system use for software development that organizes files in version folders, stored based on their SHA1 hashes.  It is distributed, in the sense that any git installation can communicate and exchange files and versions with any other installation.
-* **Git DB:** The git repository maintained by `dice` command that collects all files and reports generated during the Type Approving process with Co2mpas.  It is created by the TS and must be sent to the TAA.  Any *hash-ids* generated in the mean time are retrieved by this repo.
+* **Git DB:** The git repository maintained by `dice` command that collects all files and reports generated during the Type Approving process with CO2MPAS.  It is created by the TS and must be sent to the TAA.  Any *hash-ids* generated in the mean time are retrieved by this repo.
   Alternative/related names: **Hash DB, Git repo DB, Git repo, Git db**
 * **IO:** Input/Output; when referring to a software application, we mean the internal interfaces that read and write files and streams of data from devices, databases or other external resources.
-* **OEM:** Original Equipment Manufacturers, i.e. Vehicle manufacturer 
+* **OEM:** Original Equipment Manufacturers, eg. Vehicle manufacturer 
 * **SHA1:** A fast and secure hashing algorithm with 160bit numbers (20 bytes, 40 hex digits), used also by *Git*.
   Example:
 
@@ -23,7 +23,7 @@
   
 ## Reports & exchanged files
 
-* **output summary report:** The excel-sheet conveying possibly confidential information to the TAAs whether a co2mpas for a vehicle was successful, and what was the key results.
+* **output summary report:** The excel-sheet conveying possibly confidential information to the TAAs whether a CO2MPAS for a vehicle was successful, and what was the key results.
   Alternative/related names: **output summary sheet, summary sheet, output summary report, summary report**
 * **dice report:** The excel-sheet containing non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs, to receive the sampling flag whether to run a real NEDC test.
   Alternative/related names: **dice email, sampling response, sampling flag**
@@ -107,10 +107,11 @@
 * **``has_torque_converter``:** Does the vehicle use torque converter? _(default:0 if gear_box_type=='manual', else 1)_
 * **``fuel_saving_at_strategy``:** Setting this value to _1_ will allow the correlation tool to use a higher gear at constant speed driving than in case of transient conditions. _0=No | 1=Yes (default:1)_
 * **``engine_has_variable_valve_actuation``:** Does the engine feature variable valve actuation? Variable Valve Actuation (VVA) includes a range of technologies which are used to enable variable valve event timing, duration and/or lift. The term as set includes Valve Timing Control (VTC)—also referred to as Variable Valve Timing (VVT) systems and Variable Valve Lift (VVL) or a combination of these systems (phasing, timing and lift variation). _0=No | 1=Yes_
-* **``engine_has_cylinder_deactivation``:** Does the engine feature a cylinder deactivation system? This technology allows the deactivation of one or more cylinders under specific conditions predefined in CO2MPAS code. The implementation in CO2MPAS allows to use different deactivation ratios. So in the case of an 8-cylinder engine a 50% deactivation (4 cylinders off) or a 25% deactivation ratio (2 cylinders off) are plausible. CO2MPAS selects the optimal ratio at each point from the plausible deactivation ratios provided by the user.. The user cannot alter the deactivation strategy. _0=No | 1=Yes_
+* **``engine_has_cylinder_deactivation``:** Does the engine feature a cylinder deactivation system? This technology allows the deactivation of one or more cylinders under specific conditions predefined in CO2MPAS code. The implementation in CO2MPAS allows to use different deactivation ratios. So in the case of an 8-cylinder engine a 50% deactivation (4 cylinders off) or a 25% deactivation ratio (2 cylinders off) are plausible. CO2MPAS selects the optimal ratio at each point from the plausible deactivation ratios provided by the user. The user cannot alter the deactivation strategy. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for **Rally** release the specific input is considered to be optional. _0=No | 1=Yes_
 * **``has_lean_burn``:** 0 = No | 1 = Yes - Relevant only for positive ignition engines (gasoline engines). It refers to the burning of fuel with an excess of air in an internal combustion engine (default: 0)_
-* **``has_gear_box_thermal_management``:**  The specific technology option applies only to vehicles in which the temperature of the gearbox is regulated from the vehicle's cooling circuit using a heat-exchanger, heating storage system or other methods for directing engine waste-heat to the gearbox. Gearbox mounting and other passive systems (encapsulation) should not be considered. Default:0.  
-* **``has_exhausted_gas_recirculation``:** 0 = No | 1 = Yes -  Is the vehicle equipped with exhaust gas recirculation?  EGR recirculates a portion of an engine's exhaust gas back to the engine cylinders to reduce NOx emissions (default: 1 for diesel vehicles, 0 for gasolines)_
+* **``has_gear_box_thermal_management``:**  The specific technology option applies only to vehicles in which the temperature of the gearbox is regulated from the vehicle's cooling circuit using a heat-exchanger, heating storage system or other methods for directing engine waste-heat to the gearbox. Gearbox mounting and other passive systems (encapsulation) should not be considered. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for Rally release the specific input is considered to be optional. Default:0.  
+* **``has_exhausted_gas_recirculation``:** 0 = No | 1 = Yes -  Is the vehicle equipped with external (High or Low pressure or combination of the two) exhaust gas recirculation?  EGR recirculates a portion of an engine's exhaust gas back to the engine cylinders to reduce NOx emissions (default: 1 for diesel vehicles, 0 for gasolines). The technology does not concern internal (in-cylinder) EGR_
+* **``has_selective_catalytic_reduction ``:** 0 = No | 1 = Yes -  Is the vehicle equipped with an Selective Catalytic Reduction system? The technology is relevant only for compression ignition engines. SCR uses urea to reduce NOx emissions. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for **Rally** release the specific input is considered to be optional. (default: 0 for diesel vehicles)_
 
 ### Dyno - Vehicle configuration
 
