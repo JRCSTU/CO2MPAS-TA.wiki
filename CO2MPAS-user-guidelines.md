@@ -81,26 +81,27 @@ In order to get the demo files click on the "Templates & Samples" tab of the CO<
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/generateDEMOS.gif)
 
 ### 3.2 CO<sub>2</sub>MPAS running modes: type approval and engineering.  
-From Rally release, CO<sub>2</sub>MPAS model has two main modes of operation. Each mode is accompanied by an ad-hoc Run button and launching console command. For type approval use RUN TA button (`co2mpas ta` in the console); for engineering purposes, use the RUN button (`co2mpas batch` in the console).
+From Rally release (CO<sub>2</sub>MPAS v1.4.1), the model has two main modes of operation. Each mode is accompanied by an ad-hoc Run button and a launching console command.   
+For type approval use RUN TA button (`co2mpas ta` in the console); for engineering purposes, use the RUN button (`co2mpas batch` in the console).
 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/main.PNG)
 
 ### type approval: ```ta```
 ===
-CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in type approval mode which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input it will raise a warning and it will not produce any result. The type approval command is the CO<sub>2</sub>MPAS running mode that is fully aligned to the [WLTP-NEDC correlation Regulation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b)  
-The user can insert just the input and the output folder.   
+CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in **type approval mode** which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input it will raise a warning and it will not produce any result. The type approval command is the CO<sub>2</sub>MPAS running mode that is fully aligned to the [WLTP-NEDC correlation Regulation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b)  
 
 ### engineering: ```batch```
 ====
-The CO<sub>2</sub>MPAS engineering mode provides the user full control of the tool. By using the engineering mode, all the running options and [flags](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#7-co2mpas-model-flags) become available for the user. Also, the user can provide additional inputs beyond the declaration ones and check their effect on the NEDC CO<sub>2</sub> prediction. The CO<sub>2</sub>MPAS model run in engineering mode, is less strict than the type approval mode and therefore it will more likely produce a result/produce error logs that can help understanding why the program is not predicting the NEDC CO<sub>2</sub> emission.   
-In order to use the engineering mode, the flag `engineering_mode` has to be set to True either in the Excel input file, either through the command line (```co2mpas batch "C:/myinputs" -O "C:/myoutputs" -D flag.engineering_mode=True```).   
+The CO<sub>2</sub>MPAS **engineering mode** provides the user full control of the tool. By using the engineering mode, all the running [flags](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-model-flags) become available for the user. Also, the user can provide additional inputs beyond the declaration ones and check their effect on the NEDC CO<sub>2</sub> prediction. The CO<sub>2</sub>MPAS model run in engineering mode, is less strict than the type approval mode and therefore it will more likely produce a result/produce error logs that can help understanding why the program is not predicting the NEDC CO<sub>2</sub> emission.   
+To launch a simulation from the GUI on declaration mode, once the input file/folder and the output folder have been indicated, click on the _Advanced_ button and a new menu will appear. Make sure to click on the Engineering Mode button until it gets colored in green (Green sets the flag to True, Red color sets the flag to False, default color does not set any flag).
+
+![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/runBatchmode.gif)
+
+In order to use the engineering mode from the command line, the flag `engineering_mode` has to be set to True either in the Excel input file, either through the command line (```co2mpas batch "C:/myinputs" -O "C:/myoutputs" -D flag.engineering_mode=True```).   
 
 
 ### 3.2 Running the CO<sub>2</sub>MPAS model.  
-CO<sub>2</sub>MPAS **Type approval mode** simulates NEDC CO<sub>2</sub> emissions for type-approval purposes using only the requested inputs established in the legislation by means of the RUN TA button in the Simulate tab of the GUI. Complimentary, CO<sub>2</sub>MPAS **engineering mode** can simulate NEDC CO<sub>2</sub> emissions using an extended set of input parameters by means of the RUN button.  
-      
-
-   
+  
 Follow these steps to run CO<sub>2</sub>MPAS on Type-approval mode, using a demo file as input:  
 - click "Run CO2MPAS" from the Windows Start-Menu.  
 - select the folder that contains the input files you want to run (the demos in this case). Note that all the Excel files contained in the folder will be run.   
