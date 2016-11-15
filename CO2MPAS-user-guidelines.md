@@ -1,4 +1,4 @@
-![](https://github.com/VictorValverde/CO2MPASreporting/blob/master/compas2.jpg)
+![](https://files.co2mpas.io/CO2MPAS-1.4.1/co2mpas-doc-1.4.1b0-1-g3491b1e/_images/CO2MPAS_banner.svg)
 ***
 
 ### This page contains user guidelines intended for first users of CO<sub>2</sub>MPAS. It contains the explanations and definitions required to understand how to use the model, understand its needs, and analyse its outputs. These guidelines are particularly written for users without specific IT knowledge.   
