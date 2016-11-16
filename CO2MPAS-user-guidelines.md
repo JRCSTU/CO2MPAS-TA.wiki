@@ -113,13 +113,14 @@ Follow these steps to run CO<sub>2</sub>MPAS on Type-approval mode, using a demo
 ![](https://github.com/vinci1it2000/co2mpas/blob/534a80a2ca4cfc3d69a41b9db3653ef24b21bebd/doc/_static/Co2mpasALLINONE-TA_Run.gif)
    
 ## 4. Exploring the output of the model.  
-CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional batch summary file that contains a set of results from each input file. From version 1.4.1 CO<sub>2</sub>MPAS produces the report for sampling (dice report) within the output file as a tab named _dice report_. CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summar files is as follows: 
+CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional batch summary file that contains a set of results from each input file. From version 1.4.1 CO<sub>2</sub>MPAS produces the report for sampling (dice report) within the output file as a tab named _dice report_. CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summary files is as follows: 
 - output file: YYYYMMDD_HHMMSS-inputfilename.xlsx   
 - batch summary file: YYYYMMDD_HHMMSS-summary.xlsx
 
 ### 4.1 The output file
 The output file contains the following set of Excel tabs:   
-- _CO2MPAS SUMMARY OUTPUT REPORT_ in a tab named _output_report_. This Excel tab contains contains an indication of the WLTP interpolation family tested (Vehicle ID), the CO<sub>2</sub>MPAS version used, the date and time when CO<sub>2</sub>MPAS was used, and whether CO<sub>2</sub>MPAS  was used in type approval or engineering mode.   
+#### CO2MPAS SUMMARY OUTPUT REPORT (_output_report_ tab).
+This Excel tab contains contains an indication of the WLTP interpolation family tested (Vehicle ID), the CO<sub>2</sub>MPAS version used, the date and time when CO<sub>2</sub>MPAS was used, and whether CO<sub>2</sub>MPAS  was used in type approval or engineering mode.   
 The second table compares the simulated and declared NEDC average specific CO<sub>2</sub> emissions. For each WLTP interpolation family, the manufacturer shall declare to the approval authority the NEDC CO<sub>2</sub> combined value for vehicle H, and, where applicable, vehicle L. That value should be Ki factor corrected. The NEDC CO<sub>2</sub> reference values for vehicle H and, where applicable, vehicle L simulated by the CO<sub>2</sub>MPAS and Ki factor corrected can be found in second raw. The CO<sub>2</sub>MPAS deviation (%) is shown in the third raw.
    
 The final NEDC CO<sub>2</sub> value for test vehicle H or L to be used in the type approval certificate shall be the manufacturer declared value, if CO<sub>2</sub>MPAS deviation does not exceed 4 per cent (rounded to the nearest whole number). CO<sub>2</sub>MPAS deviation may be negative without any limitation. If the CO<sub>2</sub>MPAS deviation exceeds the manufacturer declared value by more than 4 per cent, the NEDC CO<sub>2</sub> simulated by the CO<sub>2</sub>MPAS may be used in the type approval certificate for test vehicle H or L, or the manufacturer may request that a physical measurement is performed.    
@@ -127,7 +128,8 @@ The third table in the has information about CO<sub>2</sub> emissions simulated 
 
 
 This summary may contain confidential data.      
-- _CO2MPAS DICE REPORT_ in the _dice_report_ Excel tab.   
+
+#### CO2MPAS DICE REPORT (_dice_report_ tab)   
 This tab contains non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs. The result of the sampling whether to run a real NEDC test or not will be comunicated by email later on. Note that the sampling is not yet fully implemented in the Rally release.     
    
 The future behaviour of the  Dice is the following.    
@@ -143,10 +145,14 @@ With random number four scenarios are possible.
 - Scenario 3: For one vehicle configuration CO2MPAS deviation did exceed 4 percent but the vehicle is not physically tested and CO2MPAS result is accepted. For another configuration CO2MPAS deviation did not exceed 4 percent and for that vehicle the manufacturer declared value is accepted. If the random number received is in the range from 91 to 95 vehicle L shall be tested and if the random number received is in the range from 96 to 100 vehicle H shall be tested.
 - Scenario 4: If the CO2MPAS deviation did exceed 4 percent for both vehicle configurations (vehicle H and L) reply from the time-stamped server in terms of generated random number should be neglected.
     
-- The _summary_ tab contains a comprehensive overview of the main model inputs, outputs and scores regarding the functioning of the CO<sub>2</sub>MPAS sumodels.    
-- NEDC and WLTP graph tabs. These tabs contain a graphical overview of the calibration, and prediction of the CO<sub>2</sub>MPAS model for the aforementioned cycles. They aim at understanding the general behaviour of a simulated vehicle for the main temporal series (electric currents, engine power, engine speed, velocity, temperature, fuel consumption).    
-- The following tabs contain all the data that was input the CO<sub>2</sub>MPAS model as well as all the data that was produced during the simulation. This information is explicit for transparency purposes. Note that a CO<sub>2</sub>MPAS output file can be run as input since it contains all the necessary input data.
-- The _proc_info_ Excel tab contains a list of the model version (together with the Python libraries version), as well as the runtime of the execution and the flags that were used. This information is essential to replicate the run if needed in the future to get the same outputs.   
+#### SUMMARY (_summary_ tab)
+It contains a comprehensive overview of the main model inputs, outputs and scores regarding the functioning of the CO<sub>2</sub>MPAS sumodels.    
+#### NEDC and WLTP graph tabs.
+These tabs contain a graphical overview of the calibration, and prediction of the CO<sub>2</sub>MPAS model for the aforementioned cycles. They aim at understanding the general behaviour of a simulated vehicle for the main temporal series (electric currents, engine power, engine speed, velocity, temperature, fuel consumption).    
+#### MODEL OUPUT TABS.
+The following tabs contain all the data that was input the CO<sub>2</sub>MPAS model as well as all the data that was produced during the simulation. This information is explicit for transparency purposes. Note that a CO<sub>2</sub>MPAS output file can be run as input since it contains all the necessary input data.
+#### PROCESS INFORMATION
+The _proc_info_ Excel tab contains a list of the model version (together with the Python libraries version), as well as the runtime of the execution and the flags that were used. This information is essential to replicate the run if needed in the future to get the same outputs.   
 
 ### 4.2 The batch summary file
 The summary file contains the CO<sub>2</sub> target and prediction values for every phase as well as a list of the model CO<sub>2</sub> parameters, and the information of success/fail flags of CO<sub>2</sub> submodels for all the vehicles that were launched together in the same simulation. It is a light file that can be easily stored for future reference/comparisons.   
