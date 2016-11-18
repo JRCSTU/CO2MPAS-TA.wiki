@@ -28,6 +28,7 @@
      3. Active cylinder rations.   
      4. Gearbox ratios.  
      5. T1 map.  
+     6. Technologies
 
 [6. CO<sub>2</sub>MPAS model flags.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-model-flags)     
   1. Getting only the summary file.  
