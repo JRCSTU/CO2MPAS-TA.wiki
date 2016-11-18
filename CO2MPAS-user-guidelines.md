@@ -134,9 +134,8 @@ This tab contains non-confidential information to be communicated with a timesta
    
 The future behaviour of the  Dice is the following.    
    
-For each WLTP interpolation family following a completed test run of the CO<sub>2</sub>MPAS the type approval authority or the designated technical service shall use the relevant commands in the correlation tool to send the signed dice report to a time-stamp-server and the following functional mailbox:   
-	  EC-CO2-LDV-IMPLEMENTATION@ec.europa.eu
-       
+For each WLTP interpolation family following a completed test run of the CO<sub>2</sub>MPAS the type approval authority or the designated technical service shall use the relevant commands in the correlation tool to send the signed dice report to a time-stamp-server and then to a functional mailbox in DG CLIMA.
+
 A time-stamped reply shall be sent in return including a randomly generated integer number in the range 1 to 100. Where the number is in the range of 91 to 100 the vehicle shall be selected for one physical NEDC measurement taking into account the precisions specified in section 3.3. of Annexes to the correlation regulation.
 The test results shall be documented in accordance with Annex VIII to Directive 2007/46/EC. 
 With random number four scenarios are possible.	
