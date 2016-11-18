@@ -180,6 +180,19 @@ For capped vehicles (_"Vehicles which do not attain the acceleration and maximum
 
 - The ```active_cylinder ratios``` is only required when the vehicle's engine is equipped with cylinder deactivation technology. Set the ratios of deactivation of cylinders of the engine in this tab (i.e. a vehicle with 4 cylinders that deactivates 2 cylinders has a ratio of 0.5).
 
+#### Technologies:
+Since *v1.4.1("Rally")*, it is possible to declare a series of **technologies** for the vehicle, though some are marked as "untested" due to the lack of sufficient experimental data for their validation: 
+    
+|                                        	| petrol   	| diesel   	|
+|---------------------------------------:	|:---------:|:---------:|
+|      *Variable Valve Actuation (VVA):* 	| X        	|          	|
+|                           *Lean Burn:* 	| X        	|          	|
+|               *Cylinder Deactivation:* 	| optional 	| optional 	|
+|     *Exhaust Gas Re-circulation (EGR):* 	| optional 	| X        	|
+| *Selective Catalytic Reduction (SCR):* 	|          	| optional 	|
+|          *Gearbox Thermal Management:* 	| optional 	| optional 	|
+    
+
 ### 5.1 Vehicle Family ID.  
 Note that in the ```Inputs``` tab the Vehicle Family ID corresponds to an individual code for each vehicle that is simulated with CO<sub>2</sub>MPAS model. This ID will be allocated in the _output_report_ and in the _dice_report_.   
     
