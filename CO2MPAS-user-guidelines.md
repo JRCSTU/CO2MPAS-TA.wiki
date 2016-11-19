@@ -164,7 +164,7 @@ Here follows an overview of the contents of the CO<sub>2</sub>MPAS input file. T
 
 All the inputs required to run simulations with the CO<sub>2</sub>MPAS model are provided through the input type approval Excel file. Note that the tabs marked in red are required for the model to run in declaration mode. The type approval input file will work if filled in properly. The CO<sub>2</sub>MPAS input engineering Excel file is the same as the type approval one but it also contains the optional flags to be used in engineering mode as drop-down menus. The engineering file is intended to be used only in engineering mode since the flags included in them will prevent its use in type approval mode.   
 
-- The ```Inputs``` tab has to be necessarily filled in to run simulations. This tab contains information regarding the simulated vehicle: characteristics of the engine, fuel, gearbox, tyres, and battery; road loads; CO2 emission declared; drive modes; and further optional installed technologies. Compulsary cells are marked in yellow. Additionally, the engineering input file contains drop-down menus with the available running-flags for the engineering mode.
+- The ```Inputs``` tab has to be necessarily filled in to run simulations. This tab contains information regarding the simulated vehicle: characteristics of the engine, fuel, gearbox, tyres, and battery; road loads; CO2 emission declared; drive modes; and further optional installed technologies. Compulsory cells are marked in yellow. Additionally, the engineering input file contains drop-down menus with the available running-flags for the engineering mode.
 
 - The ```NEDC-H``` and ```NEDC-L``` tabs are optional. These tabs are intended to be populated with the time series measured during the NEDC-H and NEDC-L tests, respectively: time, velocity, gear, and bag phases. These time series are considered as targets by the model. Columns must have the same length.    
     
@@ -186,12 +186,12 @@ Since *v1.4.1("Rally")*, it is possible to declare a series of **technologies** 
     
 |                                        	| petrol   	| diesel   	|
 |---------------------------------------:	|:---------:|:---------:|
-|      *Variable Valve Actuation (VVA):* 	| X        	|          	|
-|                           *Lean Burn:* 	| X        	|          	|
-|               *Cylinder Deactivation:* 	| optional 	| optional 	|
-|     *Exhaust Gas Re-circulation (EGR):* 	| optional 	| X        	|
-| *Selective Catalytic Reduction (SCR):* 	|          	| optional 	|
-|          *Gearbox Thermal Management:* 	| optional 	| optional 	|
+|      *Variable Valve Actuation (VVA):* 	| Declare if present        	|     Not enabled     	|
+|                           *Lean Burn:* 	| Declare if present       	|  Not relevant        	|
+|               *Cylinder Deactivation:* 	| Declaration Optional in V1.4.X (not validated)        |Declaration Optional in V1.4.X (not validated)        |
+|     *Exhaust Gas Re-circulation (EGR):* 	| Declaration Optional in V1.4.X (not validated) | Declare if present 	|
+| *Selective Catalytic Reduction (SCR):* 	|    Not Enabled      	| Declaration Optional in V1.4.X (not validated)|
+|          *Gearbox Thermal Management:* 	| Declaration Optional in V1.4.X (not validated) 	|Declaration Optional in V1.4.X (not validated)        |
     
 
 ### 5.1 Vehicle Family ID.  
@@ -268,3 +268,8 @@ This section provides instructions on CO<sub>2</sub>MPAS usage so that one can b
 - Check that no NEDC input data (time, velocity, gears) are provided without being necessary. Such data should be provided only in cases where the vehicle cannot perform the full NEDC (speed limiter) or in case alternative gearshiftings are allowed (eg starting directly from second gear).
 - Check that the expected Start Stop function actually occurs at the same second or after the second that has been declared in the input (eg if declared 30sec first engine stop in the measurement data should occur at time>=30)
 - In case of automatic vehicles check that predicted engine RPMs during UDC and EUDC plateaus are not lower than those actually measured. If lower than those actually measured repeat the simulation with the input variable ("fuel saving A/T strategy") set to 0 and compared which of the two RPM predictions returns the lowest error compared to the measured RPM signal.
+***
+
+***
+
+***
