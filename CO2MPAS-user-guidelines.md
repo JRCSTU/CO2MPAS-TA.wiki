@@ -184,7 +184,7 @@ For capped vehicles (_"Vehicles which do not attain the acceleration and maximum
 #### Technologies:
 Since *v1.4.1("Rally")*, it is possible to declare a series of **technologies** for the vehicle, though some are marked as "untested" due to the lack of sufficient experimental data for their validation: 
     
-|                                        	| petrol   	| diesel   	|
+|                                        	| positive ignition   	| compression ignition   	|
 |---------------------------------------:	|:---------:|:---------:|
 |      *Variable Valve Actuation (VVA):* 	| Declare if present        	|     Not enabled     	|
 |                           *Lean Burn:* 	| Declare if present       	|  Not relevant        	|
