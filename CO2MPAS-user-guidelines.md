@@ -260,7 +260,7 @@ Alternatively, you can send an e-mail to the CO<sub>2</sub>MPAS functional mailb
 ## 10. How to assess/evaluate CO<sub>2</sub>MPAS results & accuracy
 This section provides instructions on CO<sub>2</sub>MPAS usage so that one can be confident that the tool is used as it is originally planed and with all its potential. 
 
-- make sure that the version is the correct one and the code is coming from the original source.
+- make sure that the versions of CO<sub>2</sub>MPAS tool and input file are the most recent one and that the code is coming from the original source.
 - check that the installed libraries of python are the ones distributed with the All-in-One and not updates have been manually done.
 - the CO<sub>2</sub>MPAS input file has _all the data and only the data_ required for its use.
 - check that all necessary input data have been provided as should. This covers also time series (velocity, engine rpm, engine load, alternator current, battery current, etc.)
