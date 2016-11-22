@@ -266,6 +266,8 @@ This section provides instructions on CO<sub>2</sub>MPAS usage so that one can b
 - check that all necessary input data have been provided as should. This covers also time series (velocity, engine rpm, engine load, alternator current, battery current, etc.)
 - **all input time series must originate from the same measurement (or simulation)**. Mixing time series between different measurements (eg RPMs from test A with engine temperatures from test B) will most likely lead to failures in the calibration of certain submodels and eventually to inaccurate results. CO<sub>2</sub>MPAS calibration is based on a series of methods that correlate the instantaneous performance of different modules. **Mixing up of input from different sources should be strictly avoided in case of official (Type Approval related) runs**.
 - check that all necessary time series input data are properly aligned (OBD data against dyno data and data measured by other loggers). Misalignments of more than 1 second are known to produce inaccuracies particularly in the case of vehicles with automatic transmissions.
+- **WLTP test masses in CO2MPAS input file (```vehicle_mass WLTP-H``` and ```vehicle_mass WLTP-L```) correspond to the masses used in the dyno during the test and not the theoretical ones.**   
+- engine idle fuel consumption cannot be 0 even for vehicles equipped with Start/Stop technology.  
 - check that electric currents for alternator are: 
       a. not greater than zero (with the exception of engine start events), 
       b. zero (+-0.3A) when the engine is switched off
