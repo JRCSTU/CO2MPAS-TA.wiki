@@ -260,20 +260,34 @@ Alternatively, you can send an e-mail to the CO<sub>2</sub>MPAS functional mailb
 ## 10. How to assess/evaluate CO<sub>2</sub>MPAS results & accuracy
 This section provides instructions on CO<sub>2</sub>MPAS usage so that one can be confident that the tool is used as it is originally planed and with all its potential. 
 
-- make sure that the versions of CO<sub>2</sub>MPAS tool and input file are the most recent ones and that the code is coming from the original [source](https://github.com/JRCSTU/CO2MPAS-TA/releases/download/v1.4.1/co2mpas_ALLINONE-64bit-v1.4.1.7z).
-- check that the [installed libraries of python](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Python_libraries_version) are the ones distributed with the All-in-One and not updates have been manually done. --> open the console, pip list, and compare to the official list.
-- the CO<sub>2</sub>MPAS input file has _[only the data](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs)_ required for its use.
-- check that all necessary input data have been provided as should. This covers also time series (velocity, engine rpm, engine load, alternator current, battery current, etc.)
-- **all input time series must originate from the same measurement (or simulation)**. Mixing time series between different measurements (eg RPMs from test A with engine temperatures from test B) will most likely lead to failures in the calibration of certain submodels and eventually to inaccurate results. CO<sub>2</sub>MPAS calibration is based on a series of methods that correlate the instantaneous performance of different modules. **Mixing up of input from different sources should be strictly avoided in case of official (Type Approval related) runs**.
-- check that all necessary time series input data are properly aligned (OBD data against dyno data and data measured by other loggers). Misalignments of more than 1 second are known to produce inaccuracies particularly in the case of vehicles with automatic transmissions.
-- **WLTP test masses in CO2MPAS input file (```vehicle_mass WLTP-H``` and ```vehicle_mass WLTP-L```) correspond to the masses used in the dyno during the test and not the theoretical ones.**   
-- engine idle fuel consumption cannot be 0 even for vehicles equipped with Start/Stop technology.  
-- check that electric currents for alternator are: 
+- Make sure that the versions of CO<sub>2</sub>MPAS tool and input file are the most recent ones and that the code is coming from the original [source](https://github.com/JRCSTU/CO2MPAS-TA/releases/download/v1.4.1/co2mpas_ALLINONE-64bit-v1.4.1.7z).
+
+- Check that the [installed libraries of python](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Python_libraries_version) are the ones distributed with the All-in-One and not updates have been manually done. --> open the console, pip list, and compare to the official list.
+
+- The CO<sub>2</sub>MPAS input file has _[only the data](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs)_ required for its use.
+
+- Check that all necessary input data have been provided as should. This covers also time series (velocity, engine rpm, engine load, alternator current, battery current, etc.). The CO2MPAS dice report provides indications on the  behaviour of the model and potential issues with the input data.
+
+- **All input time series must originate from the same measurement (or simulation)**. Mixing time series between different measurements (eg RPMs from test A with engine temperatures from test B) will most likely lead to failures in the calibration of certain submodels and eventually to inaccurate results. CO<sub>2</sub>MPAS calibration is based on a series of methods that correlate the instantaneous performance of different modules. **Mixing up of input from different sources should be strictly avoided in case of official (Type Approval related) runs**.
+
+- Check that all necessary time series input data are properly aligned (OBD data against dyno data and data measured by other data-loggers). Misalignments of more than 1 second are known to produce inaccuracies particularly in the case of vehicles with automatic transmissions.
+
+- **WLTP test masses in CO2MPAS input file (```vehicle_mass WLTP-H``` and ```vehicle_mass WLTP-L```) correspond to the masses applied on dyno during the test and not to the WLTP theoretical ones.** For NEDC vehicle inertia (eg. variable _vehicle_mass NEDC-H_  ) the corresponding inertia class should be used as input.
+
+- Engine idle fuel consumption cannot be 0 even for vehicles equipped with Start/Stop technology. The idle engine fuel consumption corresponds to the idle fuel consumption of the vehicle (engine coupled with clutch/torque converter and gearbox) at warm conditions (eg. after one WLTP cycle) when the battery state of charge is at balance conditions and the engine start-stop function is disactivated.   
+
+- Check that the electric currents of the **alternator** are: 
       a. not greater than zero (with the exception of engine start events), 
       b. zero (+-0.3A) when the engine is switched off
-- Check that no NEDC input data (time, velocity, gears) are provided without being necessary. Such data should be provided only in cases where the vehicle cannot perform the full NEDC (speed limiter) or in case alternative gearshiftings are allowed (eg starting directly from second gear).
-- Check that the expected Start Stop function actually occurs at the same second or after the second that has been declared in the input (eg if declared 30sec first engine stop in the measurement data should occur at time>=30)
-- In case of automatic vehicles check that predicted engine RPMs during UDC and EUDC plateaus are not lower than those actually measured. If lower than those actually measured repeat the simulation with the input variable ("fuel saving A/T strategy") set to 0 and compared which of the two RPM predictions returns the lowest error compared to the measured RPM signal.
+      c. aligned approprately with the rest of the signals (eg. current is zeroed at the second an engine stop event takes place)
+
+- Check that no **NEDC** input data (time, velocity, gears) are provided without being necessary. Such data should be provided only in cases where the vehicle cannot perform the full official NEDC (speed limiter) or in case alternative gearshiftings are allowed (eg starting directly from second gear). 
+
+- Check that the first Start Stop event during WLTP occurs as expected. For example if the Start Stop activation time is set to 50sec in the input file and in WLTP the engine is still switched on during idling phases after 50sec, this will most likely cause errors in the calibration of the model.
+
+- In case of automatic vehicles check that predicted engine RPMs during UDC and EUDC plateaus are not lower than those actually measured. If lower than those actually measured repeat the simulation with the input variable ("fuel saving A/T strategy") set to 0 and compare which of the two RPM predictions returns the lowest error (as reported in the dice report) compared to the measured RPM signal.
+
+- A series of [technology options](https://github.com/JRCSTU/CO2MPAS-TA/releases) are enabled in CO<sub>2</sub>MPAS. Some of them are at the moment -Nov. 2016- not fully validated due to the lack of necessary test data. They can be used for improving CO<sub>2</sub>MPAS accuracy. It is advisable that simulations are run both with and without these technologies and that the configuration that gives the best accuracy is used. In cases of random-testing however it should be verified that the configuration that has been actually used led to more accurate CO<sub>2</sub>MPAS results and not to lower CO<sub>2</sub> values.   
 ***
 
 ***
