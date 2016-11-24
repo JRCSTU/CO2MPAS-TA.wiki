@@ -1,0 +1,12 @@
+24-November 2016 CO2MPAS Workshop 
+========================================
+
+- `Overview of NEDC/WLTP correlation process <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20161124_Correlation_process.ppt>`_
+
+- `Steps before using CO2MPAS / Evaluation of CO2MPAS results <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20161124_Correlation_procedure.pdf>`_
+
+- `CO2MPAS model description <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20161124_CO2MPAS_MODEL_DESCRIPTION.pdf>`_
+
+- `CO2MPAS dice workflow <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20161124_Dice_workflow.pptx>`_
+
+- `CO2MPAS users contact channels <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20162411_user_communication.pptx>`_
