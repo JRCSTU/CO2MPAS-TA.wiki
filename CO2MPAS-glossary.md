@@ -20,6 +20,18 @@
 * **Dice:** The CO2MPAS application responsible for producing a sampling flag that defines whether a Vehicle has to undergo a physical testing under NEDC (in addition to NEDC).
   Alternative/related names: **dice application, sampling application, dice command**
 
+* ** Dice email: the actual email sent to be timestamped := Dice Report + HASH #1 (roughly derived from Input + Output files).
+* ** Dice stamp: the response email from timestamp-server, from which the OK/SAMPLE Decision-flag is derived := Dice email + Signature (random)
+* ** Decision flag: the OK/SAMPLE flag derived from the Dice stamp's signature - it is an abstract entity, not stored anywhere per se.
+* ** Dice decision: A new file stored in the TAA files as received from timestamps server:= Dice stamp + derived Decision-flag
+* ** "Input file" for "engineering-mode" sent to "normal/batch Run" command.
+* ** "Input file" in "Declaration Mode" sent to the "Run Type Approve" command.
+- Dice Report: a sheet in the Output file containing non-confidential results of the simulation communicate to supervision bodies through a timestamp server.
+
+* ** Output Report: a sheet in the Output file that contains they key results of the simulation.
+- TAA Report: A "printed" PDF file sent to TAA to generate the Certificate
+        (we have to work on that) := Output Report + Dice Decision + Hash #2  (rouhgly unequivocally associated with all files above)
+
   
 ## Reports & exchanged files
 
