@@ -6,5 +6,6 @@
 * `wiki <https://github.com/JRCSTU/CO2MPAS-TA/wiki/>`_
 
   * [[Usage Guidelines|CO2MPAS-user-guidelines]]
-  * [[Presentations|Presentations-from-CO2MPAS-meetings]]
   * [[Glossary|CO2MPAS-glossary]]
+  * [[Presentations|Presentations-from-CO2MPAS-meetings]]
+  * `Validation Reports <http://jrcstu.github.io/co2mpas/>`_
