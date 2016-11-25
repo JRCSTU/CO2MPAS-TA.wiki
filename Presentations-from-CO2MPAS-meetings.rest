@@ -15,7 +15,7 @@
 
 "Homework" sample files
 -------------------------
-(*) To download these ``.txt`` files on your computer, click on the "Raw" button on the file-header, to the left, and then "Save as..." the whole page.
+(*) To download these ``.txt`` files on your computer, click on the "Raw" button on the file-header, to the right, and then "Save as..." the whole page.
 
 - `Vehicle1 characteristics <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_characteristics.txt>`_
  
