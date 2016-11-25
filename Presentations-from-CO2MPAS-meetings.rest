@@ -13,12 +13,4 @@
 
 - `CO2MPAS users contact channels <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20162411_user_communication.pptx>`_
 
-"Homework" sample files
--------------------------
-(*) To download these ``.txt`` files on your computer, click on the "Raw" button on the file-header, to the right, and then "Save as..." the whole page.
-
-- `Vehicle1 characteristics <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_characteristics.txt>`_
- 
-- `Vehicle1 WLTP-H dyno time series <>`_
-
-- `Vehicle1 WLTP-H OBD time series <>`_
+In the Demos page of the wiki you can find input and output CO2MPAS files to get practice on filling-in the input file, and checking problems, syncronizing, etc.
