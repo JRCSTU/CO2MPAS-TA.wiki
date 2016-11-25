@@ -13,4 +13,4 @@
 
 - `CO2MPAS users contact channels <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20162411_user_communication.pptx>`_
 
-In the Demos page of the wiki you can find input and output CO2MPAS files to get practice on filling-in the input file, and checking problems, syncronizing, etc.
+In the [[Demos]] page of the wiki you can find input and output CO2MPAS files to get practice on filling-in the input file, and checking problems, syncronizing, etc.
