@@ -10,3 +10,7 @@
 - `CO2MPAS dice workflow <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20161124_Dice_workflow.pptx>`_
 
 - `CO2MPAS users contact channels <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20162411_user_communication.pptx>`_
+
+- `Vehicle1 characteristics <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_characteristics.txt>`_
+ 
+- `Vehicle1 WLTP-H time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_WLTP-H_ts.csv>`_
