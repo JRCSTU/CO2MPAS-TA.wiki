@@ -9,5 +9,5 @@
   * [[Usage Guidelines|CO2MPAS-user-guidelines]]
   * [[Glossary|CO2MPAS-glossary]]
   * [[Presentations|Presentations-from-CO2MPAS-meetings]]
-  * [[HOWTO assess CO2MPAS results? |CO2MPAS-user-guidelines#10-how-to-assessevaluate-co2mpas-results--accuracy]]
+  * [[HOWTO to assess CO2MPAS results? |CO2MPAS-user-guidelines#10-how-to-assessevaluate-co2mpas-results--accuracy]]
   * [[Known Limitations|CO2MPAS-known-limitations]]
