@@ -3,9 +3,11 @@
 * `downloads <http://github.com/JRCSTU/CO2MPAS-TA/releases/>`_
 * `docs <http://docs.co2mpas.io/>`_
 * `pypi-repo <https://pypi.org/project/co2mpas/>`_
+* `Validation Reports <http://jrcstu.github.io/co2mpas/>`_
 * `wiki <https://github.com/JRCSTU/CO2MPAS-TA/wiki/>`_
 
   * [[Usage Guidelines|CO2MPAS-user-guidelines]]
   * [[Glossary|CO2MPAS-glossary]]
   * [[Presentations|Presentations-from-CO2MPAS-meetings]]
-  * `Validation Reports <http://jrcstu.github.io/co2mpas/>`_
+  * [[HOWTO assess CO2MPAS results? |CO2MPAS-user-guidelines#10-how-to-assessevaluate-co2mpas-results--accuracy]]
+  * [[Known Limitations|CO2MPAS-known-limitations]]
