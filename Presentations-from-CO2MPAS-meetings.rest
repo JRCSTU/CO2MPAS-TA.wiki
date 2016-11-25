@@ -13,6 +13,8 @@
 
 "Homework" sample files
 -------------------------
+(*) Click on the "Raw" button on the file-header, to the left, and then "Save as..." the page.
+
 - `Vehicle1 characteristics <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_characteristics.txt>`_
  
 - `Vehicle1 WLTP-H dyno time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_WLTP-H_ts.csv>`_
