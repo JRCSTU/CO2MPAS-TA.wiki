@@ -65,9 +65,9 @@
 * **``calibration.initial_temperature.WLTP-L``:** Initial temperature of the test cell during WLTP-L test. It is used to calibrate the thermal model. _Default value = 23 C_
 * **``alternator_efficiency``:** Average alternator efficiency as declared by the manufacturer, if not provided equal to _default value=0.67_
 * **``gear_box_ratios``:** Gear box ratios [_ratio gear 1, ratio gear 2, ..._]
-* **``full_load_speeds``:** T1 max speed.
-* **``full_load_powers``:** T1 max power.
-
+* **``full_load_speeds``:** T1 max speed. Input the engine speed [rpm] array used by the OEM to calculate the gearshifting in WLTP.   
+* **``full_load_powers``:** T1 max power. Input the engine power [kW] array used by the OEM to calculate the gearshifting in WLTP.  
+  
 ### Road loads
 
 * **``vehicle_mass.WLTP-H``:** Dyno applied mass [kg]
