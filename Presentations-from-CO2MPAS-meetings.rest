@@ -3,14 +3,14 @@
 24-November 2016 CO2MPAS Workshop 
 ========================================
 
-- `Overview of NEDC/WLTP correlation process <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20161124_Correlation_process.ppt>`_
+- `Overview of NEDC/WLTP correlation process <https://http://jrcstu.github.io/co2mpas/Presentations/Presentations/20161124_Correlation_process.pdf>`_
 
-- `Steps before using CO2MPAS / Evaluation of CO2MPAS results <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20161124_Correlation_procedure.pdf>`_
+- `Steps before using CO2MPAS / Evaluation of CO2MPAS results <https://jrcstu.github.io/co2mpas/Presentations/20161124_Correlation_procedure.pdf>`_
 
-- `CO2MPAS model description <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20161124_CO2MPAS_MODEL_DESCRIPTION.pdf>`_
+- `CO2MPAS model description <https://jrcstu.github.io/co2mpas/Presentations/20161124_CO2MPAS_MODEL_DESCRIPTION.pdf>`_
 
-- `CO2MPAS dice workflow <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20161124_Dice_workflow.pptx>`_
+- `CO2MPAS dice workflow <https://jrcstu.github.io/co2mpas/Presentations/20161124_Dice_workflow_simple.7-noAnim.pdf>`_
 
-- `CO2MPAS users contact channels <https://github.com/JRCSTU/jrcstu.github.io/raw/master/co2mpas/Presentations/20162411_user_communication.pptx>`_
+- `CO2MPAS users contact channels <https://jrcstu.github.io/co2mpas/Presentations/20162411_user_communication.pdf>`_
 
 In the [[Demos]] page of the wiki you can find input and output CO2MPAS files to get practice on filling-in the input file, and checking problems, syncronizing, etc.
