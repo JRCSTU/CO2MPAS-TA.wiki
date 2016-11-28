@@ -1,3 +1,5 @@
+(as of v1.4.1, "Rally" release)
+
 ## Model sensitivity.
 The sensitivity of CO2MPAS to moderately differing input time-series has been tested and found within expected ranges when a single measured WLTP cycle is given as input on each run - if both WLTP H & L cycles are given, even small changes in those paired time-series may force the model-selector <http://co2mpas.io/explanation.html#model-selection> to choose different combinations of calibrated model, thus arriving in significantly different fuel-consumption figures between the runs.
 
