@@ -3,7 +3,7 @@ Glossary of terms used in CO\ :sub:`2`\ MPAS.
 
 Generic terms
 --------------
-.. glossary::
+glossary::
     Nadc
 
 * **NEDC:** New European Driving Cycle
