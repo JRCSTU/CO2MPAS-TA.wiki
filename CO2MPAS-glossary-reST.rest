@@ -22,17 +22,15 @@ Generic terms
 * **Dice:** The CO\ :sub:`2`\ MPAS application responsible for producing a sampling flag that defines whether a Vehicle has to undergo a physical testing under NEDC (in addition to NEDC).
   Alternative/related names: **dice application, sampling application, dice command**
 
-* ** Dice email: the actual email sent to be timestamped := Dice Report + HASH #1 (roughly derived from Input + Output files).
-* ** Dice stamp: the response email from timestamp-server, from which the OK/SAMPLE Decision-flag is derived := Dice email + Signature (random)
-* ** Decision flag: the OK/SAMPLE flag derived from the Dice stamp's signature - it is an abstract entity, not stored anywhere per se.
-* ** Dice decision: A new file stored in the TAA files as received from timestamps server:= Dice stamp + derived Decision-flag
-* ** "Input file" for "engineering-mode" sent to "normal/batch Run" command.
-* ** "Input file" in "Declaration Mode" sent to the "Run Type Approve" command.
-- Dice Report: a sheet in the Output file containing non-confidential results of the simulation communicate to supervision bodies through a timestamp server.
-
-* ** Output Report: a sheet in the Output file that contains they key results of the simulation.
-- TAA Report: A "printed" PDF file sent to TAA to generate the Certificate
-        (we have to work on that) := Output Report + Dice Decision + Hash #2  (rouhgly unequivocally associated with all files above)
+* **Dice email**: the actual email sent to be timestamped := Dice Report + HASH #1 (roughly derived from Input + Output files).
+* **Dice stamp**: the response email from timestamp-server, from which the OK/SAMPLE Decision-flag is derived := Dice email + Signature (random)
+* **Decision flag**: the OK/SAMPLE flag derived from the Dice stamp's signature - it is an abstract entity, not stored anywhere per se.
+* **Dice decision**: A new file stored in the TAA files as received from timestamps server:= Dice stamp + derived Decision-flag
+* **"Input file"** for "engineering-mode" sent to "normal/batch Run" command.
+* **"Input file"** in "Declaration Mode" sent to the "Run Type Approve" command.
+* **"Dice Report"**: a sheet in the Output file containing non-confidential results of the simulation communicate to supervision bodies through a timestamp server.
+* **Output Report**: a sheet in the Output file that contains they key results of the simulation.
+* **TAA Report**: A "printed" PDF file sent to TAA to generate the Certificate:= Output Report + Dice Decision + Hash #2  (rouhgly unequivocally associated with all files above)
 
   
 Reports & exchanged files
@@ -46,8 +44,8 @@ Reports & exchanged files
 
 Input file terminology  
 ----------------------------
-### Vehicle general characteristics
-
+Vehicle general characteristics
+''''''''''''''''''''''''''''''''''
 * **``input_version``:** It corresponds to the version of the template file used for CO\ :sub:`2`\ MPAS not to the CO\ :sub:`2`\ MPAS version of the code. Different versions of the file have been used throughout the development of the tool. Input from version > 2.2.5 can be used for type approving. 
 * **``fuel_type``:** diesel, gasoline, LPG, NG or biomethane, ethanol(E85), biodiesel
 * **``engine_fuel_lower_heating_value``:** Lower heating value of fuel used in the test
@@ -71,8 +69,8 @@ Input file terminology
 * **``full_load_speeds``:** T1 max speed. Input the engine speed [rpm] array used by the OEM to calculate the gearshifting in WLTP.   
 * **``full_load_powers``:** T1 max power. Input the engine power [kW] array used by the OEM to calculate the gearshifting in WLTP.  
   
-### Road loads
-
+Road loads
+''''''''''''
 * **``vehicle_mass.WLTP-H``:** Dyno applied mass [kg]
 * **``f0.WLTP-H``:** F0 road load coefficient WLTP-H. Rolling resistance force [N], when angle_slope==0
 * **``f1.WLTP-H``:** F1 road load coefficient WLTP-H. Defined by Dyno procedure [N/(km/h)].
@@ -91,8 +89,8 @@ Input file terminology
 * **``f2.NEDC-L``:** F2 road load coefficient NEDC-L. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
 
 
-### Targets
-
+Targets
+''''''''''''''''''''''''''''''''''
 * **``co2_emissions_low.WLTP-H``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements. 
 * **``co2_emissions_medium.WLTP-H``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
 * **``co2_emissions_high.WLTP-H``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
@@ -106,16 +104,16 @@ Input file terminology
 * **``ki_factor``:** For vehicles without periodically regenerating systems this values is equal to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
 * **``ta_certificate_number``:** Type aproving body certificate number. This number is printed in the output file of CO\ :sub:`2`\ MPAS
 
-### Drive mode
-
+Drive mode
+''''''''''''''''''''''''''''''''''
 * **``n_wheel_drive.WLTP-H``:** Specify 2-wheel driving or 4-wheel driving WLTP-H test (_default:2_)
 * **``n_wheel_drive.WLTP-L``:** Specify 2-wheel driving or 4-wheel driving WLTP-L test (_default:2_)
 * **``n_wheel_drive.NEDC-H``:** Specify 2-wheel driving or 4-wheel driving NEDC-H test (_default:2_)
 * **``n_wheel_drive.NEDC-L``:** Specify 2-wheel driving or 4-wheel driving NEDC-L test (_default:2_)
 
 
-### Technologies   
-
+Technologies   
+''''''''''''''''''''''''''''''''''
 * **``engine_is_turbo``:** Is the engine equipped with any kind of charging system? _0=No | 1=Yes (default:1)_   
 * **``has_start_stop``:** Does the vehicle has start-stop system? _0=No | 1=Yes (default:1)_
 * **``has_energy_recuperation``:** Does the vehicle have energy recuperation technologies? _0=No | 1=Yes (default:1)_
@@ -128,7 +126,7 @@ Input file terminology
 * **``has_exhausted_gas_recirculation``:** 0 = No | 1 = Yes -  Is the vehicle equipped with external (High or Low pressure or combination of the two) exhaust gas recirculation?  EGR recirculates a portion of an engine's exhaust gas back to the engine cylinders to reduce NOx emissions (default: 1 for diesel vehicles, 0 for gasolines). The technology does not concern internal (in-cylinder) EGR_
 * **``has_selective_catalytic_reduction ``:** 0 = No | 1 = Yes -  Is the vehicle equipped with an Selective Catalytic Reduction system? The technology is relevant only for compression ignition engines. SCR uses urea to reduce NOx emissions. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for **Rally** release the specific input is considered to be optional. (default: 0 for diesel vehicles)_
 
-### Dyno - Vehicle configuration
-
+Dyno - Vehicle configuration
+''''''''''''''''''''''''''''''''''
 * **``n_dyno_axes.WLTP-H``:** Number of rotating axis of the dyno, _Default:2_
 * **``n_dyno_axes.WLTP-L``:** Number of rotating axis of the dyno, _Default:2_
