@@ -308,11 +308,12 @@ Technologies
 ``````````````
 `fuel_type` * **``has_exhausted_gas_recirculation``:** 0 = No | 1 = Yes -  Is the vehicle equipped with external (High or Low pressure or combination of the two) exhaust gas recirculation?  EGR recirculates a portion of an engine's exhaust gas back to the engine cylinders to reduce NOx emissions (default: 1 for diesel vehicles, 0 for gasolines). The technology does not concern internal (in-cylinder) EGR_
 
-**fuel type**
+**has_selective_catalytic_reduction**
 ``````````````
-`fuel_type` * **``has_selective_catalytic_reduction ``:** 0 = No | 1 = Yes -  Is the vehicle equipped with an Selective Catalytic Reduction system? The technology is relevant only for compression ignition engines. SCR uses urea to reduce NOx emissions. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for **Rally** release the specific input is considered to be optional. (default: 0 for diesel vehicles)_
+On compression ignition vehicles, the Selective Catalytic Reduction (SCR) system uses urea to reduce NO\ :sub:`x`\  emissions. Therefore this technology is only applicable for compression ignition engines. If the vehicle is equipped with SCR set ``has_selective_catalytic_reduction`` to 1 (True), otherwise, set it to 0 (False). The default value is 0.
+Note that **as of November 2016 this specific technology is in validation phase** due to lack of sufficient data to support its appropriate implementation in the code. For **Rally** release, this specific input is considered to be optional.
 
-Dyno - Vehicle configuration
+Dyno configuration
 ''''''''''''''''''''''''''''''''''
 **n_dyno_axes.WLTP-H**
 ``````````````
