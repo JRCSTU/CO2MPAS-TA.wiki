@@ -288,7 +288,7 @@ Set ``has_energy_recuperation`` to 1 if the vehicle is equipped with any kind of
 
 **has_torque_converter**
 ``````````````
-On automatic transmission vehicles, set ``has_torque_converter`` to 1 if the vehicle is equipped with this technology. For manual transmission vehicles and for automatics without torque converter, set ``has_torque_converter`` to 0. The default is 0.
+Set ``has_torque_converter`` to 1 if the vehicle is equipped with this technology otherwise, set ``has_torque_converter`` to 0. For manual transmission vehicles the default is 0. For automatic tranmission vehicles, the default is 1. For vehicles with continuously variable transmission, the default is 0.
 
 **fuel_saving_at_strategy**
 ``````````````
@@ -296,11 +296,11 @@ Setting ``fuel_saving_at_strategy`` to 1 will allow CO\ :sub:`2`\ MPAS to use a 
 
 **has_periodically_regenerating_systems**
 ``````````````
-If the vehicle is equipped with periodically regenerating systems, set ``has_periodically_regenerating_systems`` to 1. Otherwise, set it to 0. The default is 0.
+If the vehicle is equipped with periodically regenerating systems (anti-pollution devices such as catalytic converter or particulate trap) that require a periodical regeneration process in less than 4 000 km of normal vehicle operation, set ``has_periodically_regenerating_systems`` to 1. Otherwise, set it to 0. The default is 0.
 
 **ki_factor**
 ``````````````
-For vehicles without periodically regenerating systems ``ki_factor`` is set to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
+For vehicles without [periodically regenerating systems]() ``ki_factor`` is set to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
 
 **engine_has_variable_valve_actuation**
 ``````````````
