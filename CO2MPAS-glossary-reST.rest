@@ -252,37 +252,34 @@ Targets
 
 Drive mode
 ''''''''''''''''''''''''''''''''''
-**fuel type**
+**n_wheel_drive.NEDC-H**
 ``````````````
-`fuel_type` * **``n_wheel_drive.WLTP-H``:** Specify 2-wheel driving or 4-wheel driving WLTP-H test (_default:2_)
-* **``n_wheel_drive.WLTP-L``:** Specify 2-wheel driving or 4-wheel driving WLTP-L test (_default:2_)
+``n_wheel_drive.NEDC-H`` Specify 2-wheel driving or 4-wheel driving NEDC-L test (default:2)
 
-**fuel type**
+**n_wheel_drive.NEDC-L**
 ``````````````
-`fuel_type` * **``n_wheel_drive.NEDC-H``:** Specify 2-wheel driving or 4-wheel driving NEDC-H test (_default:2_)
-
-**fuel type**
-``````````````
-`fuel_type` * **``n_wheel_drive.NEDC-L``:** Specify 2-wheel driving or 4-wheel driving NEDC-L test (_default:2_)
+``n_wheel_drive.NEDC-L`` Specify 2-wheel driving or 4-wheel driving NEDC-L test (default:2)
 
 
-Technologies   
-''''''''''''''''''''''''''''''''''
+Vehicle technologies   
+''''''''''''''''''''''''
+The CO\ :sub:`2`\ MPAS model calculates the NEDC CO\ :sub:`2`\  emission prediction considering the presence/absence of a set of technologies in the vehicle. For the following CO\ :sub:`2`\ MPAS inputs, 0 corresponds to the absence of the technology whereas 1 is when the vehicle is equipped with the technology. If no input is provided, the CO\ :sub:`2`\ MPAS model will use the default value.
+
 **engine_is_turbo**
 ``````````````
-If the engine is equipped with any kind of charging system set ``engine_is_turbo`` to 1 (True). If the engine is natural aspiration system set ``engine_is_turbo`` to 0. The default value is 1.   
+If the engine is equipped with any kind of forced induction system set like a turbocharger or supercharger, then set ``engine_is_turbo`` to 1. Alternatively, if the air intake of the engine relies on natural aspiration then set ``engine_is_turbo`` to 0. The default value is 1.   
 
 **has_start_stop**
 ``````````````
-``has_start_stop`` Does the vehicle has start-stop system? 0=No | 1=Yes (default:1)
+The start-stop (S-S) system shuts down the engine of the vehicle during idling to reduce fuel consumption and it restarts it again when the footbrake/clutch is pressed. If the vehicle has a S-S system, set ``has_start_stop`` to 1. If the vehicle is not equipped with this technology, set it to 0. The default is 1.
 
 **has_energy_recuperation**
 ``````````````
-``has_energy_recuperation`` Does the vehicle have energy recuperation technologies? 0=No | 1=Yes (default:1)
+Set ``has_energy_recuperation`` to 1 if the vehicle is equipped with any kind of brake energy recuperation technology / regenerative breaks. Otherwise, set it to 0. The default is 1.
 
 **has_torque_converter**
 ``````````````
-``has_torque_converter`` Does the vehicle use torque converter? (default:0 if gear_box_type=='manual', else 1)
+If the vehicle is equiped ``has_torque_converter`` Does the vehicle use torque converter? (default:0 if gear_box_type=='manual', else 1)
 
 **fuel_saving_at_strategy**
 ``````````````
