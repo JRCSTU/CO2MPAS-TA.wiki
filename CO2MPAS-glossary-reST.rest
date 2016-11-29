@@ -204,47 +204,43 @@ Targets
 ''''''''''''
 **co2_emissions_low.WLTP-H**
 ``````````````
-``co2_emissions_low.WLTP-H``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements. 
+``co2_emissions_low.WLTP-H`` Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements. 
 
 **co2_emissions_medium.WLTP-H**
 ``````````````
-``co2_emissions_medium.WLTP-H``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
+``co2_emissions_medium.WLTP-H`` Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
 
 **co2_emissions_high.WLTP-H**
 ``````````````
-``co2_emissions_high.WLTP-H``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
+``co2_emissions_high.WLTP-H`` Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
 
 **co2_emissions_extra_high.WLTP-H**
 ``````````````
-``co2_emissions_extra_high.WLTP-H``:** Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
+``co2_emissions_extra_high.WLTP-H`` Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
 
 **co2_emissions_low.WLTP-L**
 ``````````````
-``co2_emissions_low.WLTP-L``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+``co2_emissions_low.WLTP-L`` Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
 
 **co2_emissions_medium.WLTP-L**
 ``````````````
-``co2_emissions_medium.WLTP-L``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+``co2_emissions_medium.WLTP-L`` Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
 
 **co2_emissions_high.WLTP-L**
 ``````````````
-``co2_emissions_high.WLTP-L``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+``co2_emissions_high.WLTP-L`` Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
 
 **co2_emissions_extra_high.WLTP-L**
 ``````````````
-``co2_emissions_extra_high.WLTP-L``:** Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+``co2_emissions_extra_high.WLTP-L`` Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
 
 **target declared_co2_emission_value.NEDC-H**
 ``````````````
-``target declared_co2_emission_value.NEDC-H``:** Declared value for NEDC vehicle H [gCO\ :sub:`2`\ M/km]. Value should be Ki factor corrected.
+``target declared_co2_emission_value.NEDC-H`` Declared value for NEDC vehicle H [gCO\ :sub:`2`\ M/km]. Value should be Ki factor corrected.
 
 **target declared_co2_emission_value.NEDC-L**
 ``````````````
-``target declared_co2_emission_value.NEDC-L``:** Declared value for NEDC vehicle L [gCO\ :sub:`2`\ /km]. Value should be Ki factor corrected.
-
-**fuel type**
-``````````````
-`fuel_type` * **``ki_factor``:** For vehicles without periodically regenerating systems this values is equal to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
+``target declared_co2_emission_value.NEDC-L`` Declared value for NEDC vehicle L [gCO\ :sub:`2`\ /km]. Value should be Ki factor corrected.
 
 **fuel type**
 ``````````````
@@ -300,7 +296,9 @@ If the vehicle is equipped with periodically regenerating systems (anti-pollutio
 
 **ki_factor**
 ``````````````
-For vehicles without [periodically regenerating systems]() ``ki_factor`` is set to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
+For vehicles without `periodically regenerating systems <https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary-reST#has_periodically_regenerating_systems>`_ ``ki_factor`` is set to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
+
+
 
 **engine_has_variable_valve_actuation**
 ``````````````
