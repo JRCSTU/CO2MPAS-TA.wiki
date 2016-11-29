@@ -3,7 +3,7 @@
 24-November 2016 CO2MPAS Workshop 
 ========================================
 
-- `Overview of NEDC/WLTP correlation process < jrcstu.github.io/co2mpas/Presentations/20161124_Correlation_process.pdf >`_
+- `Overview of NEDC/WLTP correlation process <jrcstu.github.io/co2mpas/Presentations/20161124_Correlation_process.pdf>`_
 
 - `Steps before using CO2MPAS / Evaluation of CO2MPAS results <https://jrcstu.github.io/co2mpas/Presentations/20161124_Correlation_procedure.pdf>`_
 
