@@ -1,14 +1,5 @@
 Glossary of terms used in CO\ :sub:`2`\ MPAS.  
 =============================================
-
-NEDC
-   New European Driving Cycle.
-
-source directory
-  The directory which, including its subdirectories, contains all
-  source files for one Sphinx project.
-
-
 Generic terms
 --------------
 * **NEDC:** New European Driving Cycle
@@ -53,8 +44,14 @@ Input file terminology
 ----------------------------
 Vehicle general characteristics
 ''''''''''''''''''''''''''''''''''
-* **``input_version``:** It corresponds to the version of the template file used for CO\ :sub:`2`\ MPAS not to the CO\ :sub:`2`\ MPAS version of the code. Different versions of the file have been used throughout the development of the tool. Input from version > 2.2.5 can be used for type approving. 
-* **``fuel_type``:** diesel, gasoline, LPG, NG or biomethane, ethanol(E85), biodiesel
+input version
+``````````````
+The `input_version` corresponds to the version of the template file used for CO\ :sub:`2`\ MPAS not to the CO\ :sub:`2`\ MPAS version of the code. Different versions of the file have been used throughout the development of the tool. Input from version > 2.2.5 can be used for type approving. 
+
+fuel type
+``````````````
+`fuel_type` is used to indicate the type of fuel used by the vehicle during the test. The user must select one among the following options: diesel, gasoline, LPG, NG or biomethane, ethanol(E85), or biodiesel. 
+
 * **``engine_fuel_lower_heating_value``:** Lower heating value of fuel used in the test
 * **``fuel_carbon_content_percentage``:** The amount of carbon produced when a gram of fuel is burned
 * **``ignition_type``:** Positive ignition or compression ignition
