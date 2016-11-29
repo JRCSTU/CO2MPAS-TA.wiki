@@ -44,93 +44,280 @@ Input file terminology
 ----------------------------
 Vehicle general characteristics
 ''''''''''''''''''''''''''''''''''
-input version
+**input_version**
 ``````````````
 The `input_version` corresponds to the version of the template file used for CO\ :sub:`2`\ MPAS not to the CO\ :sub:`2`\ MPAS version of the code. Different versions of the file have been used throughout the development of the tool. Input from version > 2.2.5 can be used for type approving. 
 
-fuel type
+**fuel type**
 ``````````````
 `fuel_type` is used to indicate the type of fuel used by the vehicle during the test. The user must select one among the following options: diesel, gasoline, LPG, NG or biomethane, ethanol(E85), or biodiesel. 
 
-* **``engine_fuel_lower_heating_value``:** Lower heating value of fuel used in the test
+**engine fuel lower heating value**
+``````````````
+`engine_fuel_lower_heating_value` Lower heating value of fuel used in the test
+
+**fuel type**
+``````````````
+`fuel_type` 
 * **``fuel_carbon_content_percentage``:** The amount of carbon produced when a gram of fuel is burned
-* **``ignition_type``:** Positive ignition or compression ignition
-* **``engine_capacity``:** The total volume of all the cylinders in cubic meters
-* **``engine_stroke``:**  A stroke refers to the full travel of the piston along the cylinder, in either direction  
-* **``idle_engine_speed_median``:** Idle engine speed [RPM] at warm conditions.
-* **``engine_idle_fuel_consumption``:** Idle fuel consumption of the vehicle in warm conditions. What is the idling fuel consumption of the vehicle when velocity is 0, Start-stop system is disengaged, and battery SOC is at balance conditions?
-* **``final_drive_ratio``:** Final drive ratio, if included in the gearbox ratios put 1. If a car has two different final drive ratios please set this variable to 1 and provide the total ratios in gear_box_ratios tab.
-* **``tyre_code``:** Tyre code of the tyres used in the WLTP test (_e.g.,P195/55R16 85H_)
-* **``gear_box_type``:** Gearbox type: _automatic/manual/CVT_
-* **``start_stop_activation_time``:** Start/stop activation time elapsed from test start, how many seconds after the NEDC test the _S/S_ system is expected to be enabled.
-* **``alternator_nomimal_voltage``:** Alternator nomimal voltage.
-* **``alternator_nomimal_power``:** Alternator maximum power.
-* **``battery_capacity``:** Battery capacity.
-* **``calibration.initial_temperature.WLTP-H``:** Initial temperature of the test cell during WLTP-H test. It is used to calibrate the thermal model. _Default value = 23 C_
-* **``calibration.initial_temperature.WLTP-L``:** Initial temperature of the test cell during WLTP-L test. It is used to calibrate the thermal model. _Default value = 23 C_
-* **``alternator_efficiency``:** Average alternator efficiency as declared by the manufacturer, if not provided equal to _default value=0.67_
-* **``gear_box_ratios``:** Gear box ratios [_ratio gear 1, ratio gear 2, ..._]
-* **``full_load_speeds``:** T1 max speed. Input the engine speed [rpm] array used by the OEM to calculate the gearshifting in WLTP.   
-* **``full_load_powers``:** T1 max power. Input the engine power [kW] array used by the OEM to calculate the gearshifting in WLTP.  
+
+**fuel type**
+``````````````
+`fuel_type` * **``ignition_type``:** Positive ignition or compression ignition
+
+**fuel type**
+``````````````
+`fuel_type` * **``engine_capacity``:** The total volume of all the cylinders in cubic meters
+
+**fuel type**
+``````````````
+`fuel_type` * **``engine_stroke``:**  A stroke refers to the full travel of the piston along the cylinder, in either direction  
+
+**fuel type**
+``````````````
+`fuel_type` * **``idle_engine_speed_median``:** Idle engine speed [RPM] at warm conditions.
+
+**fuel type**
+``````````````
+`fuel_type` * **``engine_idle_fuel_consumption``:** Idle fuel consumption of the vehicle in warm conditions. What is the idling fuel consumption of the vehicle when velocity is 0, Start-stop system is disengaged, and battery SOC is at balance conditions?
+
+**fuel type**
+``````````````
+`fuel_type` * **``final_drive_ratio``:** Final drive ratio, if included in the gearbox ratios put 1. If a car has two different final drive ratios please set this variable to 1 and provide the total ratios in gear_box_ratios tab.
+
+**fuel type**
+``````````````
+`fuel_type` * **``tyre_code``:** Tyre code of the tyres used in the WLTP test (_e.g.,P195/55R16 85H_)
+
+**fuel type**
+``````````````
+`fuel_type` * **``gear_box_type``:** Gearbox type: _automatic/manual/CVT_
+
+**fuel type**
+``````````````
+`fuel_type` * **``start_stop_activation_time``:** Start/stop activation time elapsed from test start, how many seconds after the NEDC test the _S/S_ system is expected to be enabled.
+
+**fuel type**
+``````````````
+`fuel_type` * **``alternator_nomimal_voltage``:** Alternator nomimal voltage.
+
+**fuel type**
+``````````````
+`fuel_type` * **``alternator_nomimal_power``:** Alternator maximum power.
+
+**fuel type**
+``````````````
+`fuel_type` * **``battery_capacity``:** Battery capacity.
+
+**fuel type**
+``````````````
+`fuel_type` * **``calibration.initial_temperature.WLTP-H``:** Initial temperature of the test cell during WLTP-H test. It is used to calibrate the thermal model. _Default value = 23 C_
+
+**fuel type**
+``````````````
+`fuel_type` * **``calibration.initial_temperature.WLTP-L``:** Initial temperature of the test cell during WLTP-L test. It is used to calibrate the thermal model. _Default value = 23 C_
+
+**fuel type**
+``````````````
+`fuel_type` * **``alternator_efficiency``:** Average alternator efficiency as declared by the manufacturer, if not provided equal to _default value=0.67_
+
+**fuel type**
+``````````````
+`fuel_type` * **``gear_box_ratios``:** Gear box ratios [_ratio gear 1, ratio gear 2, ..._]
+
+**fuel type**
+``````````````
+`fuel_type` * **``full_load_speeds``:** T1 max speed. Input the engine speed [rpm] array used by the OEM to calculate the gearshifting in WLTP.   
+
+**fuel type**
+``````````````
+`fuel_type` * **``full_load_powers``:** T1 max power. Input the engine power [kW] array used by the OEM to calculate the gearshifting in WLTP.  
   
 Road loads
 ''''''''''''
-* **``vehicle_mass.WLTP-H``:** Dyno applied mass [kg]
-* **``f0.WLTP-H``:** F0 road load coefficient WLTP-H. Rolling resistance force [N], when angle_slope==0
-* **``f1.WLTP-H``:** F1 road load coefficient WLTP-H. Defined by Dyno procedure [N/(km/h)].
-* **``f2.WLTP-H``:** F2 road load coefficient WLTP-H. As used in the Dyno and defined by respective guidelines [N/(km/h) \exp(2)].
-* **``vehicle_mass.WLTP-L``:** Dyno applied mass [kg]
-* **``f0.WLTP-L``:** F0 road load coefficient WLTP-L. Rolling resistance force [N], when angle_slope==0
-* **``f1.WLTP-L``:** F1 road load coefficient WLTP-L. Defined by Dyno procedure [N/(km/h)].
-* **``f2.WLTP-L``:** F2 road load coefficient WLTP-L. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
-* **``vehicle_mass.NEDC-H``:** Dyno applied mass [kg].
-* **``f0.NEDC-H``:** F0 road load coefficient NEDC-H. Rolling resistance force [N], when angle_slope==0
-* **``f1.NEDC-H``:** F1 road load coefficient NEDC-H. Defined by Dyno procedure [N/(km/h)].
-* **``f2.NEDC-H``:** F2 road load coefficient NEDC-H. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
-* **``vehicle_mass.NEDC-L``:** Dyno applied mass [kg]
-* **``f0.NEDC-L``:** F0 road load coefficient NEDC-L. Rolling resistance force [N], when angle_slope==0
-* **``f1.NEDC-L``:** F1 road load coefficient NEDC-L. Defined by Dyno procedure [N/(km/h)].
-* **``f2.NEDC-L``:** F2 road load coefficient NEDC-L. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
+**fuel type**
+``````````````
+`fuel_type` * **``vehicle_mass.WLTP-H``:** Dyno applied mass [kg]
+
+**fuel type**
+``````````````
+`fuel_type` * **``f0.WLTP-H``:** F0 road load coefficient WLTP-H. Rolling resistance force [N], when angle_slope==0
+
+**fuel type**
+``````````````
+`fuel_type` * **``f1.WLTP-H``:** F1 road load coefficient WLTP-H. Defined by Dyno procedure [N/(km/h)].
+
+**fuel type**
+``````````````
+`fuel_type` * **``f2.WLTP-H``:** F2 road load coefficient WLTP-H. As used in the Dyno and defined by respective guidelines [N/(km/h) \exp(2)].
+
+**fuel type**
+``````````````
+`fuel_type` * **``vehicle_mass.WLTP-L``:** Dyno applied mass [kg]
+
+**fuel type**
+``````````````
+`fuel_type` * **``f0.WLTP-L``:** F0 road load coefficient WLTP-L. Rolling resistance force [N], when angle_slope==0
+
+**fuel type**
+``````````````
+`fuel_type` * **``f1.WLTP-L``:** F1 road load coefficient WLTP-L. Defined by Dyno procedure [N/(km/h)].
+
+**fuel type**
+``````````````
+`fuel_type` * **``f2.WLTP-L``:** F2 road load coefficient WLTP-L. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
+
+**fuel type**
+``````````````
+`fuel_type` * **``vehicle_mass.NEDC-H``:** Dyno applied mass [kg].
+
+**fuel type**
+``````````````
+`fuel_type` * **``f0.NEDC-H``:** F0 road load coefficient NEDC-H. Rolling resistance force [N], when angle_slope==0
+
+**fuel type**
+``````````````
+`fuel_type` * **``f1.NEDC-H``:** F1 road load coefficient NEDC-H. Defined by Dyno procedure [N/(km/h)].
+
+**fuel type**
+``````````````
+`fuel_type` * **``f2.NEDC-H``:** F2 road load coefficient NEDC-H. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
+
+**fuel type**
+``````````````
+`fuel_type` * **``vehicle_mass.NEDC-L``:** Dyno applied mass [kg]
+
+**fuel type**
+``````````````
+`fuel_type` * **``f0.NEDC-L``:** F0 road load coefficient NEDC-L. Rolling resistance force [N], when angle_slope==0
+
+**fuel type**
+``````````````
+`fuel_type` * **``f1.NEDC-L``:** F1 road load coefficient NEDC-L. Defined by Dyno procedure [N/(km/h)].
+
+**fuel type**
+``````````````
+`fuel_type` * **``f2.NEDC-L``:** F2 road load coefficient NEDC-L. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
 
 
 Targets
 ''''''''''''''''''''''''''''''''''
-* **``co2_emissions_low.WLTP-H``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements. 
-* **``co2_emissions_medium.WLTP-H``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
-* **``co2_emissions_high.WLTP-H``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
-* **``co2_emissions_extra_high.WLTP-H``:** Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
-* **``co2_emissions_low.WLTP-L``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
-* **``co2_emissions_medium.WLTP-L``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
-* **``co2_emissions_high.WLTP-L``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
-* **``co2_emissions_extra_high.WLTP-L``:** Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
-* **``target declared_co2_emission_value.NEDC-H``:** Declared value for NEDC vehicle H [gCO\ :sub:`2`\ M/km]. Value should be Ki factor corrected.
-* **``target declared_co2_emission_value.NEDC-L``:** Declared value for NEDC vehicle L [gCO\ :sub:`2`\ /km]. Value should be Ki factor corrected.
-* **``ki_factor``:** For vehicles without periodically regenerating systems this values is equal to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
-* **``ta_certificate_number``:** Type aproving body certificate number. This number is printed in the output file of CO\ :sub:`2`\ MPAS
+**fuel type**
+``````````````
+`fuel_type` * **``co2_emissions_low.WLTP-H``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements. 
+
+**fuel type**
+``````````````
+`fuel_type` * **``co2_emissions_medium.WLTP-H``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
+
+**fuel type**
+``````````````
+`fuel_type` * **``co2_emissions_high.WLTP-H``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
+
+**fuel type**
+``````````````
+`fuel_type` * **``co2_emissions_extra_high.WLTP-H``:** Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
+
+**fuel type**
+``````````````
+`fuel_type` * **``co2_emissions_low.WLTP-L``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+
+**fuel type**
+``````````````
+`fuel_type` * **``co2_emissions_medium.WLTP-L``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+
+**fuel type**
+``````````````
+`fuel_type` * **``co2_emissions_high.WLTP-L``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+
+**fuel type**
+``````````````
+`fuel_type` * **``co2_emissions_extra_high.WLTP-L``:** Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+
+**fuel type**
+``````````````
+`fuel_type` * **``target declared_co2_emission_value.NEDC-H``:** Declared value for NEDC vehicle H [gCO\ :sub:`2`\ M/km]. Value should be Ki factor corrected.
+
+**fuel type**
+``````````````
+`fuel_type` * **``target declared_co2_emission_value.NEDC-L``:** Declared value for NEDC vehicle L [gCO\ :sub:`2`\ /km]. Value should be Ki factor corrected.
+
+**fuel type**
+``````````````
+`fuel_type` * **``ki_factor``:** For vehicles without periodically regenerating systems this values is equal to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
+
+**fuel type**
+``````````````
+`fuel_type` * **``ta_certificate_number``:** Type aproving body certificate number. This number is printed in the output file of CO\ :sub:`2`\ MPAS
 
 Drive mode
 ''''''''''''''''''''''''''''''''''
-* **``n_wheel_drive.WLTP-H``:** Specify 2-wheel driving or 4-wheel driving WLTP-H test (_default:2_)
+**fuel type**
+``````````````
+`fuel_type` * **``n_wheel_drive.WLTP-H``:** Specify 2-wheel driving or 4-wheel driving WLTP-H test (_default:2_)
 * **``n_wheel_drive.WLTP-L``:** Specify 2-wheel driving or 4-wheel driving WLTP-L test (_default:2_)
-* **``n_wheel_drive.NEDC-H``:** Specify 2-wheel driving or 4-wheel driving NEDC-H test (_default:2_)
-* **``n_wheel_drive.NEDC-L``:** Specify 2-wheel driving or 4-wheel driving NEDC-L test (_default:2_)
+
+**fuel type**
+``````````````
+`fuel_type` * **``n_wheel_drive.NEDC-H``:** Specify 2-wheel driving or 4-wheel driving NEDC-H test (_default:2_)
+
+**fuel type**
+``````````````
+`fuel_type` * **``n_wheel_drive.NEDC-L``:** Specify 2-wheel driving or 4-wheel driving NEDC-L test (_default:2_)
 
 
 Technologies   
 ''''''''''''''''''''''''''''''''''
-* **``engine_is_turbo``:** Is the engine equipped with any kind of charging system? _0=No | 1=Yes (default:1)_   
-* **``has_start_stop``:** Does the vehicle has start-stop system? _0=No | 1=Yes (default:1)_
-* **``has_energy_recuperation``:** Does the vehicle have energy recuperation technologies? _0=No | 1=Yes (default:1)_
-* **``has_torque_converter``:** Does the vehicle use torque converter? _(default:0 if gear_box_type=='manual', else 1)_
-* **``fuel_saving_at_strategy``:** Setting this value to _1_ will allow the correlation tool to use a higher gear at constant speed driving than in case of transient conditions. _0=No | 1=Yes (default:1)_
-* **``engine_has_variable_valve_actuation``:** Does the engine feature variable valve actuation? Variable Valve Actuation (VVA) includes a range of technologies which are used to enable variable valve event timing, duration and/or lift. The term as set includes Valve Timing Control (VTC)—also referred to as Variable Valve Timing (VVT) systems and Variable Valve Lift (VVL) or a combination of these systems (phasing, timing and lift variation). _0=No | 1=Yes_
-* **``engine_has_cylinder_deactivation``:** Does the engine feature a cylinder deactivation system? This technology allows the deactivation of one or more cylinders under specific conditions predefined in the CO\ :sub:`2`\ MPAS code. The implementation in CO\ :sub:`2`\ MPAS allows to use different deactivation ratios. So in the case of an 8-cylinder engine a 50% deactivation (4 cylinders off) or a 25% deactivation ratio (2 cylinders off) are plausible. CO\ :sub:`2`\ MPAS selects the optimal ratio at each point from the plausible deactivation ratios provided by the user. The user cannot alter the deactivation strategy. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for **Rally** release the specific input is considered to be optional. _0=No | 1=Yes_
-* **``has_lean_burn``:** 0 = No | 1 = Yes - Relevant only for positive ignition engines (gasoline engines). It refers to the burning of fuel with an excess of air in an internal combustion engine (default: 0)_
-* **``has_gear_box_thermal_management``:**  The specific technology option applies only to vehicles in which the temperature of the gearbox is regulated from the vehicle's cooling circuit using a heat-exchanger, heating storage system or other methods for directing engine waste-heat to the gearbox. Gearbox mounting and other passive systems (encapsulation) should not be considered. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for Rally release the specific input is considered to be optional. Default:0.  
-* **``has_exhausted_gas_recirculation``:** 0 = No | 1 = Yes -  Is the vehicle equipped with external (High or Low pressure or combination of the two) exhaust gas recirculation?  EGR recirculates a portion of an engine's exhaust gas back to the engine cylinders to reduce NOx emissions (default: 1 for diesel vehicles, 0 for gasolines). The technology does not concern internal (in-cylinder) EGR_
-* **``has_selective_catalytic_reduction ``:** 0 = No | 1 = Yes -  Is the vehicle equipped with an Selective Catalytic Reduction system? The technology is relevant only for compression ignition engines. SCR uses urea to reduce NOx emissions. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for **Rally** release the specific input is considered to be optional. (default: 0 for diesel vehicles)_
+**fuel type**
+``````````````
+`fuel_type` * **``engine_is_turbo``:** Is the engine equipped with any kind of charging system? _0=No | 1=Yes (default:1)_   
+
+**fuel type**
+``````````````
+`fuel_type` * **``has_start_stop``:** Does the vehicle has start-stop system? _0=No | 1=Yes (default:1)_
+
+**fuel type**
+``````````````
+`fuel_type` * **``has_energy_recuperation``:** Does the vehicle have energy recuperation technologies? _0=No | 1=Yes (default:1)_
+
+**fuel type**
+``````````````
+`fuel_type` * **``has_torque_converter``:** Does the vehicle use torque converter? _(default:0 if gear_box_type=='manual', else 1)_
+
+**fuel type**
+``````````````
+`fuel_type` * **``fuel_saving_at_strategy``:** Setting this value to _1_ will allow the correlation tool to use a higher gear at constant speed driving than in case of transient conditions. _0=No | 1=Yes (default:1)_
+
+**fuel type**
+``````````````
+`fuel_type` * **``engine_has_variable_valve_actuation``:** Does the engine feature variable valve actuation? Variable Valve Actuation (VVA) includes a range of technologies which are used to enable variable valve event timing, duration and/or lift. The term as set includes Valve Timing Control (VTC)—also referred to as Variable Valve Timing (VVT) systems and Variable Valve Lift (VVL) or a combination of these systems (phasing, timing and lift variation). _0=No | 1=Yes_
+
+**fuel type**
+``````````````
+`fuel_type` * **``engine_has_cylinder_deactivation``:** Does the engine feature a cylinder deactivation system? This technology allows the deactivation of one or more cylinders under specific conditions predefined in the CO\ :sub:`2`\ MPAS code. The implementation in CO\ :sub:`2`\ MPAS allows to use different deactivation ratios. So in the case of an 8-cylinder engine a 50% deactivation (4 cylinders off) or a 25% deactivation ratio (2 cylinders off) are plausible. CO\ :sub:`2`\ MPAS selects the optimal ratio at each point from the plausible deactivation ratios provided by the user. The user cannot alter the deactivation strategy. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for **Rally** release the specific input is considered to be optional. _0=No | 1=Yes_
+
+**fuel type**
+``````````````
+`fuel_type` * **``has_lean_burn``:** 0 = No | 1 = Yes - Relevant only for positive ignition engines (gasoline engines). It refers to the burning of fuel with an excess of air in an internal combustion engine (default: 0)_
+
+**fuel type**
+``````````````
+`fuel_type` * **``has_gear_box_thermal_management``:**  The specific technology option applies only to vehicles in which the temperature of the gearbox is regulated from the vehicle's cooling circuit using a heat-exchanger, heating storage system or other methods for directing engine waste-heat to the gearbox. Gearbox mounting and other passive systems (encapsulation) should not be considered. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for Rally release the specific input is considered to be optional. Default:0.  
+
+**fuel type**
+``````````````
+`fuel_type` * **``has_exhausted_gas_recirculation``:** 0 = No | 1 = Yes -  Is the vehicle equipped with external (High or Low pressure or combination of the two) exhaust gas recirculation?  EGR recirculates a portion of an engine's exhaust gas back to the engine cylinders to reduce NOx emissions (default: 1 for diesel vehicles, 0 for gasolines). The technology does not concern internal (in-cylinder) EGR_
+
+**fuel type**
+``````````````
+`fuel_type` * **``has_selective_catalytic_reduction ``:** 0 = No | 1 = Yes -  Is the vehicle equipped with an Selective Catalytic Reduction system? The technology is relevant only for compression ignition engines. SCR uses urea to reduce NOx emissions. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for **Rally** release the specific input is considered to be optional. (default: 0 for diesel vehicles)_
 
 Dyno - Vehicle configuration
 ''''''''''''''''''''''''''''''''''
-* **``n_dyno_axes.WLTP-H``:** Number of rotating axis of the dyno, _Default:2_
-* **``n_dyno_axes.WLTP-L``:** Number of rotating axis of the dyno, _Default:2_
+**n_dyno_axes.WLTP-H**
+``````````````
+The WLTP regulation states that WLTP tests should be performed using a dyno with 2 rotating axis. Therefore, the default value for this variable is 2. Set ``n_dyno_axes.WLTP-H`` to 1 in case a 1 rotating axis dyno was used during the WLTP-H test.
+
+**n_dyno_axes.WLTP-L**
+``````````````
+The WLTP regulation states that WLTP tests should be performed using a dyno with 2 rotating axis. Therefore, the default value for this variable is 2. Set ``n_dyno_axes.WLTP-L`` to 1 in case a 1 rotating axis dyno was used during the WLTP-L test.
