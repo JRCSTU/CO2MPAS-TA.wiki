@@ -1,7 +1,8 @@
 Glossary of terms used in CO\ :sub:`2`\ MPAS.  
----------------------------------------------
+=============================================
 
-## Generic terms
+Generic terms
+--------------
 
 * **NEDC:** New European Driving Cycle
 * **WLTP:** Worldwide harmonized Light vehicles Test Procedures
@@ -34,7 +35,8 @@ Glossary of terms used in CO\ :sub:`2`\ MPAS.
         (we have to work on that) := Output Report + Dice Decision + Hash #2  (rouhgly unequivocally associated with all files above)
 
   
-## Reports & exchanged files
+Reports & exchanged files
+----------------------------
 
 * **output summary report:** The excel-sheet conveying possibly confidential information to the TAAs whether a CO\ :sub:`2`\ MPAS for a vehicle was successful, and what was the key results.
   Alternative/related names: **output summary sheet, summary sheet, output summary report, summary report**
@@ -42,8 +44,8 @@ Glossary of terms used in CO\ :sub:`2`\ MPAS.
   Alternative/related names: **dice email, sampling response, sampling flag**
 
 
-## Input file terminology  
-
+Input file terminology  
+----------------------------
 ### Vehicle general characteristics
 
 * **``input_version``:** It corresponds to the version of the template file used for CO\ :sub:`2`\ MPAS not to the CO\ :sub:`2`\ MPAS version of the code. Different versions of the file have been used throughout the development of the tool. Input from version > 2.2.5 can be used for type approving. 
