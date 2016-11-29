@@ -56,148 +56,147 @@ The `input_version` corresponds to the version of the template file used for CO\
 ``````````````
 `engine_fuel_lower_heating_value` Lower heating value of fuel used in the test
 
-**fuel type**
+**fuel_carbon_content_percentage**
 ``````````````
-`fuel_type` 
-* **``fuel_carbon_content_percentage``:** The amount of carbon produced when a gram of fuel is burned
+``fuel_carbon_content_percentage`` The amount of carbon produced when a gram of fuel is burned
 
-**fuel type**
+**ignition_type**
 ``````````````
-`fuel_type` * **``ignition_type``:** Positive ignition or compression ignition
+``ignition_type`` Positive ignition or compression ignition
 
-**fuel type**
+**engine_capacity**
 ``````````````
-`fuel_type` * **``engine_capacity``:** The total volume of all the cylinders in cubic meters
+``engine_capacity`` The total volume of all the cylinders in cubic meters
 
-**fuel type**
+**engine_stroke**
 ``````````````
-`fuel_type` * **``engine_stroke``:**  A stroke refers to the full travel of the piston along the cylinder, in either direction  
+``engine_stroke``  A stroke refers to the full travel of the piston along the cylinder, in either direction  
 
-**fuel type**
+**idle_engine_speed_median**
 ``````````````
-`fuel_type` * **``idle_engine_speed_median``:** Idle engine speed [RPM] at warm conditions.
+``idle_engine_speed_median`` Idle engine speed [RPM] at warm conditions.
 
-**fuel type**
+**engine_idle_fuel_consumption**
 ``````````````
-`fuel_type` * **``engine_idle_fuel_consumption``:** Idle fuel consumption of the vehicle in warm conditions. What is the idling fuel consumption of the vehicle when velocity is 0, Start-stop system is disengaged, and battery SOC is at balance conditions?
+``engine_idle_fuel_consumption`` Idle fuel consumption of the vehicle in warm conditions. What is the idling fuel consumption of the vehicle when velocity is 0, Start-stop system is disengaged, and battery SOC is at balance conditions?
 
-**fuel type**
+**final_drive_ratio**
 ``````````````
-`fuel_type` * **``final_drive_ratio``:** Final drive ratio, if included in the gearbox ratios put 1. If a car has two different final drive ratios please set this variable to 1 and provide the total ratios in gear_box_ratios tab.
+``final_drive_ratio`` Final drive ratio, if included in the gearbox ratios put 1. If a car has two different final drive ratios please set this variable to 1 and provide the total ratios in gear_box_ratios tab.
 
-**fuel type**
+**tyre_code**
 ``````````````
-`fuel_type` * **``tyre_code``:** Tyre code of the tyres used in the WLTP test (_e.g.,P195/55R16 85H_)
+``tyre_code`` Tyre code of the tyres used in the WLTP test (_e.g.,P195/55R16 85H_)
 
-**fuel type**
+**gear_box_type**
 ``````````````
-`fuel_type` * **``gear_box_type``:** Gearbox type: _automatic/manual/CVT_
+``gear_box_type`` Gearbox type: _automatic/manual/CVT_
 
-**fuel type**
+**start_stop_activation_time**
 ``````````````
-`fuel_type` * **``start_stop_activation_time``:** Start/stop activation time elapsed from test start, how many seconds after the NEDC test the _S/S_ system is expected to be enabled.
+``start_stop_activation_time`` Start/stop activation time elapsed from test start, how many seconds after the NEDC test the _S/S_ system is expected to be enabled.
 
-**fuel type**
+**alternator_nomimal_voltage**
 ``````````````
-`fuel_type` * **``alternator_nomimal_voltage``:** Alternator nomimal voltage.
+``alternator_nomimal_voltage`` Alternator nomimal voltage.
 
-**fuel type**
+**alternator_nomimal_power**
 ``````````````
-`fuel_type` * **``alternator_nomimal_power``:** Alternator maximum power.
+``alternator_nomimal_power`` Alternator maximum power.
 
-**fuel type**
+**battery_capacity**
 ``````````````
-`fuel_type` * **``battery_capacity``:** Battery capacity.
+``battery_capacity`` Battery capacity.
 
-**fuel type**
+**calibration.initial_temperature.WLTP-H**
 ``````````````
-`fuel_type` * **``calibration.initial_temperature.WLTP-H``:** Initial temperature of the test cell during WLTP-H test. It is used to calibrate the thermal model. _Default value = 23 C_
+``calibration.initial_temperature.WLTP-H`` Initial temperature of the test cell during WLTP-H test. It is used to calibrate the thermal model. _Default value = 23 C_
 
-**fuel type**
+**calibration.initial_temperature.WLTP-L**
 ``````````````
-`fuel_type` * **``calibration.initial_temperature.WLTP-L``:** Initial temperature of the test cell during WLTP-L test. It is used to calibrate the thermal model. _Default value = 23 C_
+``calibration.initial_temperature.WLTP-L`` Initial temperature of the test cell during WLTP-L test. It is used to calibrate the thermal model. _Default value = 23 C_
 
-**fuel type**
+**alternator_efficiency**
 ``````````````
-`fuel_type` * **``alternator_efficiency``:** Average alternator efficiency as declared by the manufacturer, if not provided equal to _default value=0.67_
+``alternator_efficiency`` Average alternator efficiency as declared by the manufacturer, if not provided equal to _default value=0.67_
 
-**fuel type**
+**gear_box_ratios**
 ``````````````
-`fuel_type` * **``gear_box_ratios``:** Gear box ratios [_ratio gear 1, ratio gear 2, ..._]
+``gear_box_ratios`` Gear box ratios [_ratio gear 1, ratio gear 2, ..._]
 
-**fuel type**
+**full_load_speeds**
 ``````````````
-`fuel_type` * **``full_load_speeds``:** T1 max speed. Input the engine speed [rpm] array used by the OEM to calculate the gearshifting in WLTP.   
+``full_load_speeds`` T1 max speed. Input the engine speed [rpm] array used by the OEM to calculate the gearshifting in WLTP.   
 
-**fuel type**
+**full_load_powers**
 ``````````````
-`fuel_type` * **``full_load_powers``:** T1 max power. Input the engine power [kW] array used by the OEM to calculate the gearshifting in WLTP.  
+``full_load_powers`` T1 max power. Input the engine power [kW] array used by the OEM to calculate the gearshifting in WLTP.  
   
 Road loads
 ''''''''''''
-**fuel type**
+**vehicle_mass.WLTP-H**
 ``````````````
-`fuel_type` * **``vehicle_mass.WLTP-H``:** Dyno applied mass [kg]
+``vehicle_mass.WLTP-H`` Dyno applied mass [kg]
 
-**fuel type**
+**f0.WLTP-H**
 ``````````````
-`fuel_type` * **``f0.WLTP-H``:** F0 road load coefficient WLTP-H. Rolling resistance force [N], when angle_slope==0
+``f0.WLTP-H`` F0 road load coefficient WLTP-H. Rolling resistance force [N], when angle_slope==0
 
-**fuel type**
+**f1.WLTP-H**
 ``````````````
-`fuel_type` * **``f1.WLTP-H``:** F1 road load coefficient WLTP-H. Defined by Dyno procedure [N/(km/h)].
+``f1.WLTP-H`` F1 road load coefficient WLTP-H. Defined by Dyno procedure [N/(km/h)].
 
-**fuel type**
+**f2.WLTP-H**
 ``````````````
-`fuel_type` * **``f2.WLTP-H``:** F2 road load coefficient WLTP-H. As used in the Dyno and defined by respective guidelines [N/(km/h) \exp(2)].
+``f2.WLTP-H`` F2 road load coefficient WLTP-H. As used in the Dyno and defined by respective guidelines [N/(km/h) \exp(2)].
 
-**fuel type**
+**vehicle_mass.WLTP-L**
 ``````````````
-`fuel_type` * **``vehicle_mass.WLTP-L``:** Dyno applied mass [kg]
+``vehicle_mass.WLTP-L`` Dyno applied mass [kg]
 
-**fuel type**
+**f0.WLTP-L**
 ``````````````
-`fuel_type` * **``f0.WLTP-L``:** F0 road load coefficient WLTP-L. Rolling resistance force [N], when angle_slope==0
+``f0.WLTP-L`` F0 road load coefficient WLTP-L. Rolling resistance force [N], when angle_slope==0
 
-**fuel type**
+**f1.WLTP-L**
 ``````````````
-`fuel_type` * **``f1.WLTP-L``:** F1 road load coefficient WLTP-L. Defined by Dyno procedure [N/(km/h)].
+``f1.WLTP-L`` F1 road load coefficient WLTP-L. Defined by Dyno procedure [N/(km/h)].
 
-**fuel type**
+**f2.WLTP-L**
 ``````````````
-`fuel_type` * **``f2.WLTP-L``:** F2 road load coefficient WLTP-L. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
+``f2.WLTP-L`` F2 road load coefficient WLTP-L. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
 
-**fuel type**
+**vehicle_mass.NEDC-H**
 ``````````````
-`fuel_type` * **``vehicle_mass.NEDC-H``:** Dyno applied mass [kg].
+``vehicle_mass.NEDC-H`` Dyno applied mass [kg].
 
-**fuel type**
+**f0.NEDC-H**
 ``````````````
-`fuel_type` * **``f0.NEDC-H``:** F0 road load coefficient NEDC-H. Rolling resistance force [N], when angle_slope==0
+``f0.NEDC-H`` F0 road load coefficient NEDC-H. Rolling resistance force [N], when angle_slope==0
 
-**fuel type**
+**f1.NEDC-H**
 ``````````````
-`fuel_type` * **``f1.NEDC-H``:** F1 road load coefficient NEDC-H. Defined by Dyno procedure [N/(km/h)].
+``f1.NEDC-H`` F1 road load coefficient NEDC-H. Defined by Dyno procedure [N/(km/h)].
 
-**fuel type**
+**f2.NEDC-H**
 ``````````````
-`fuel_type` * **``f2.NEDC-H``:** F2 road load coefficient NEDC-H. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
+``f2.NEDC-H`` F2 road load coefficient NEDC-H. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
 
-**fuel type**
+**vehicle_mass.NEDC-L**
 ``````````````
-`fuel_type` * **``vehicle_mass.NEDC-L``:** Dyno applied mass [kg]
+``vehicle_mass.NEDC-L`` Dyno applied mass [kg]
 
-**fuel type**
+**f0.NEDC-L**
 ``````````````
-`fuel_type` * **``f0.NEDC-L``:** F0 road load coefficient NEDC-L. Rolling resistance force [N], when angle_slope==0
+``f0.NEDC-L`` F0 road load coefficient NEDC-L. Rolling resistance force [N], when angle_slope==0
 
-**fuel type**
+**f1.NEDC-L**
 ``````````````
-`fuel_type` * **``f1.NEDC-L``:** F1 road load coefficient NEDC-L. Defined by Dyno procedure [N/(km/h)].
+``f1.NEDC-L`` F1 road load coefficient NEDC-L. Defined by Dyno procedure [N/(km/h)].
 
-**fuel type**
+**f2.NEDC-L**
 ``````````````
-`fuel_type` * **``f2.NEDC-L``:** F2 road load coefficient NEDC-L. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
+``f2.NEDC-L`` F2 road load coefficient NEDC-L. As used in the Dyno and defined by respective guidelines [N/(km/h)^2].
 
 
 Targets
