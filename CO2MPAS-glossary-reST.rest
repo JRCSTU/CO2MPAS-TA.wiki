@@ -3,7 +3,8 @@ Glossary of terms used in CO\ :sub:`2`\ MPAS.
 
 Generic terms
 --------------
-    NaDC
+.. glossary::
+    Nadc
 * **NEDC:** New European Driving Cycle
 * **WLTP:** Worldwide harmonized Light vehicles Test Procedures
 * **reproducibility:** Note that differences in the output of CO\ :sub:`2`\ MPAS between 2 identical runs (same computer, same input file, same flags) may occur due to the rounding of decimals > 12th position.
