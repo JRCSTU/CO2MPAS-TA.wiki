@@ -201,46 +201,46 @@ Road loads
 
 
 Targets
-''''''''''''''''''''''''''''''''''
-**fuel type**
+''''''''''''
+**co2_emissions_low.WLTP-H**
 ``````````````
-`fuel_type` * **``co2_emissions_low.WLTP-H``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements. 
+``co2_emissions_low.WLTP-H``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements. 
 
-**fuel type**
+**co2_emissions_medium.WLTP-H**
 ``````````````
-`fuel_type` * **``co2_emissions_medium.WLTP-H``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
+``co2_emissions_medium.WLTP-H``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
 
-**fuel type**
+**co2_emissions_high.WLTP-H**
 ``````````````
-`fuel_type` * **``co2_emissions_high.WLTP-H``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
+``co2_emissions_high.WLTP-H``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
 
-**fuel type**
+**co2_emissions_extra_high.WLTP-H**
 ``````````````
-`fuel_type` * **``co2_emissions_extra_high.WLTP-H``:** Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
+``co2_emissions_extra_high.WLTP-H``:** Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-H test measurements.
 
-**fuel type**
+**co2_emissions_low.WLTP-L**
 ``````````````
-`fuel_type` * **``co2_emissions_low.WLTP-L``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+``co2_emissions_low.WLTP-L``:** Phase low, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
 
-**fuel type**
+**co2_emissions_medium.WLTP-L**
 ``````````````
-`fuel_type` * **``co2_emissions_medium.WLTP-L``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+``co2_emissions_medium.WLTP-L``:** Phase medium, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
 
-**fuel type**
+**co2_emissions_high.WLTP-L**
 ``````````````
-`fuel_type` * **``co2_emissions_high.WLTP-L``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+``co2_emissions_high.WLTP-L``:** Phase high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
 
-**fuel type**
+**co2_emissions_extra_high.WLTP-L**
 ``````````````
-`fuel_type` * **``co2_emissions_extra_high.WLTP-L``:** Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
+``co2_emissions_extra_high.WLTP-L``:** Phase extra high, CO\ :sub:`2`\  emissions bag values [gCO\ :sub:`2`\ /km], not corrected for RCB, not rounded WLTP-L test measurements.
 
-**fuel type**
+**target declared_co2_emission_value.NEDC-H**
 ``````````````
-`fuel_type` * **``target declared_co2_emission_value.NEDC-H``:** Declared value for NEDC vehicle H [gCO\ :sub:`2`\ M/km]. Value should be Ki factor corrected.
+``target declared_co2_emission_value.NEDC-H``:** Declared value for NEDC vehicle H [gCO\ :sub:`2`\ M/km]. Value should be Ki factor corrected.
 
-**fuel type**
+**target declared_co2_emission_value.NEDC-L**
 ``````````````
-`fuel_type` * **``target declared_co2_emission_value.NEDC-L``:** Declared value for NEDC vehicle L [gCO\ :sub:`2`\ /km]. Value should be Ki factor corrected.
+``target declared_co2_emission_value.NEDC-L``:** Declared value for NEDC vehicle L [gCO\ :sub:`2`\ /km]. Value should be Ki factor corrected.
 
 **fuel type**
 ``````````````
@@ -251,15 +251,24 @@ Targets
 `fuel_type` * **``ta_certificate_number``:** Type aproving body certificate number. This number is printed in the output file of CO\ :sub:`2`\ MPAS
 
 Drive mode
-''''''''''''''''''''''''''''''''''
+'''''''''''''
+The CO\ :sub:`2`\ MPAS model can handle vehicles that have 2x4 and 4x4 wheel drive. Provide in this section the driving mode used in the WLTP and NEDC tests. The default value for all tests is 2x4 wheel drive.
+
+**n_wheel_drive.WLTP-H**
+``````````````
+Specify through ``n_wheel_drive.WLTP-H`` if the WLTP-H test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
+
+**n_wheel_drive.WLTP-L**
+``````````````
+Specify through ``n_wheel_drive.WLTP-L`` if the WLTP-L test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
+
 **n_wheel_drive.NEDC-H**
 ``````````````
-``n_wheel_drive.NEDC-H`` Specify 2-wheel driving or 4-wheel driving NEDC-L test (default:2)
+Specify through ``n_wheel_drive.NEDC-H`` if the NEDC-H test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
 
 **n_wheel_drive.NEDC-L**
 ``````````````
-``n_wheel_drive.NEDC-L`` Specify 2-wheel driving or 4-wheel driving NEDC-L test (default:2)
-
+Specify through ``n_wheel_drive.NEDC-L`` if the NEDC-L test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
 
 Vehicle technologies   
 ''''''''''''''''''''''''
@@ -279,27 +288,35 @@ Set ``has_energy_recuperation`` to 1 if the vehicle is equipped with any kind of
 
 **has_torque_converter**
 ``````````````
-If the vehicle is equiped ``has_torque_converter`` Does the vehicle use torque converter? (default:0 if gear_box_type=='manual', else 1)
+On automatic transmission vehicles, set ``has_torque_converter`` to 1 if the vehicle is equipped with this technology. For manual transmission vehicles and for automatics without torque converter, set ``has_torque_converter`` to 0. The default is 0.
 
 **fuel_saving_at_strategy**
 ``````````````
-``fuel_saving_at_strategy`` Setting this value to _1_ will allow the correlation tool to use a higher gear at constant speed driving than in case of transient conditions. 0=No | 1=Yes (default:1)
+Setting ``fuel_saving_at_strategy`` to 1 will allow CO\ :sub:`2`\ MPAS to use a higher gear at constant speed driving than in case of transient conditions, resulting in a reduction of fuel consumption. This technology was refered as ``eco_mode`` in previous releases of CO\ :sub:`2`\ MPAS. The default is 1. 
+
+**has_periodically_regenerating_systems**
+``````````````
+If the vehicle is equipped with periodically regenerating systems, set ``has_periodically_regenerating_systems`` to 1. Otherwise, set it to 0. The default is 0.
+
+**ki_factor**
+``````````````
+For vehicles without periodically regenerating systems ``ki_factor`` is set to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
 
 **engine_has_variable_valve_actuation**
 ``````````````
-``engine_has_variable_valve_actuation`` Does the engine feature variable valve actuation? Variable Valve Actuation (VVA) includes a range of technologies which are used to enable variable valve event timing, duration and/or lift. The term as set includes Valve Timing Control (VTC)—also referred to as Variable Valve Timing (VVT) systems and Variable Valve Lift (VVL) or a combination of these systems (phasing, timing and lift variation). 0=No | 1=Yes
+Variable Valve Actuation (VVA) includes a range of technologies which are used to enable variable valve event timing, duration and/or lift. The term as set includes Valve Timing Control (VTC)—also referred to as Variable Valve Timing (VVT) systems and Variable Valve Lift (VVL) or a combination of these systems (phasing, timing and lift variation). If the vehicle features VVA, set ``engine_has_variable_valve_actuation`` to 1. Otherwise, set it to 0. The default is 0.
 
 **engine_has_cylinder_deactivation**
 ``````````````
-``engine_has_cylinder_deactivation`` Does the engine feature a cylinder deactivation system? This technology allows the deactivation of one or more cylinders under specific conditions predefined in the CO\ :sub:`2`\ MPAS code. The implementation in CO\ :sub:`2`\ MPAS allows to use different deactivation ratios. So in the case of an 8-cylinder engine a 50% deactivation (4 cylinders off) or a 25% deactivation ratio (2 cylinders off) are plausible. CO\ :sub:`2`\ MPAS selects the optimal ratio at each point from the plausible deactivation ratios provided by the user. The user cannot alter the deactivation strategy. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for **Rally** release the specific input is considered to be optional. 0=No | 1=Yes
+``engine_has_cylinder_deactivation`` Does the engine feature a cylinder deactivation system? This technology allows the deactivation of one or more cylinders under specific conditions predefined in the CO\ :sub:`2`\ MPAS code. The implementation in CO\ :sub:`2`\ MPAS allows to use different deactivation ratios. So in the case of an 8-cylinder engine a 50% deactivation (4 cylinders off) or a 25% deactivation ratio (2 cylinders off) are plausible. CO\ :sub:`2`\ MPAS selects the optimal ratio at each point from the plausible deactivation ratios provided by the user. The user cannot alter the deactivation strategy. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for **Rally** release the specific input is considered to be optional. 0=No | 1=Yes. The default is 0.
 
 **has_lean_burn**
 ``````````````
-``has_lean_burn`` 0 = No | 1 = Yes - Relevant only for positive ignition engines (gasoline engines). It refers to the burning of fuel with an excess of air in an internal combustion engine (default: 0)
+``has_lean_burn`` 0 = No | 1 = Yes - Relevant only for positive ignition engines (gasoline engines). It refers to the burning of fuel with an excess of air in an internal combustion engine (default: 0). The default is 0.
 
 **has_gear_box_thermal_management**
 ``````````````
-``has_gear_box_thermal_management``  The specific technology option applies only to vehicles in which the temperature of the gearbox is regulated from the vehicle's cooling circuit using a heat-exchanger, heating storage system or other methods for directing engine waste-heat to the gearbox. Gearbox mounting and other passive systems (encapsulation) should not be considered. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for Rally release the specific input is considered to be optional. Default:0.  
+``has_gear_box_thermal_management``  The specific technology option applies only to vehicles in which the temperature of the gearbox is regulated from the vehicle's cooling circuit using a heat-exchanger, heating storage system or other methods for directing engine waste-heat to the gearbox. Gearbox mounting and other passive systems (encapsulation) should not be considered. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for Rally release the specific input is considered to be optional. The default is 0.  
 
 **has_exhausted_gas_recirculation**
 ``````````````
