@@ -304,6 +304,7 @@ Variable Valve Actuation (VVA) includes a range of technologies which are used t
 **engine_has_cylinder_deactivation**
 ``````````````
 This technology allows the deactivation of one or more cylinders under specific conditions predefined in the CO\ :sub:`2`\ MPAS code. The implementation in CO\ :sub:`2`\ MPAS allows to use different deactivation ratios. So in the case of an 8-cylinder engine, a 50% deactivation (4 cylinders off) or a 25% deactivation ratio (2 cylinders off) are plausible. CO\ :sub:`2`\ MPAS selects the optimal ratio at each point from the plausible deactivation ratios provided by the user. The user cannot alter the deactivation strategy. If the vehicle is equipped with a cylinder deactivation system, then set ``engine_has_cylinder_deactivation`` to 1 and indicate the deactivation ratios in the ``active_cylinder_ratios`` tab. Note that the ``active_cylinder_ratios`` always starts with 1 (all cylinders are active) and then it the user can set the corresponding ratios. For example, if the vehicle has an engine with 6 cylinders and it has the possibility to deactivate 2 or 3 or 4 cylinders, you have to introduce the following ratios: 0.66 (4/6), 0.5 (3/6), and 0.33 (2/6). If the vehicle does not have cylinder deactivation set ``engine_has_cylinder_deactivation`` to 0. The default is 0.
+Note that **as of November 2016 this specific technology is in validation phase** due to lack of sufficient data to support its appropriate implementation in the code. For **Rally** release, this specific input is considered to be optional.
 
 **has_lean_burn**
 ``````````````
@@ -316,7 +317,7 @@ Note that **as of November 2016 this specific technology is in validation phase*
 
 **has_exhausted_gas_recirculation**
 ``````````````
-``has_exhausted_gas_recirculation`` 0 = No | 1 = Yes -  Is the vehicle equipped with external (High or Low pressure or combination of the two) exhaust gas recirculation?  EGR recirculates a portion of an engine's exhaust gas back to the engine cylinders to reduce NOx emissions (default: 1 for diesel vehicles, 0 for gasolines). The technology does not concern internal (in-cylinder).
+Exhaust gas recirculation (EGR) recirculates a portion of an engine's exhaust gas back to the engine cylinders to reduce NO\ :sub:`x`\ emissions. The technology does not concern internal (in-cylinder) EGR. Set ``has_exhausted_gas_recirculation`` to 1 if the vehicle is equipped with external EGR (High pressure, Low pressure, or a combination of the two) Otherwise, set it to 0. The default is 0 for gasolines, and 1 for diesel vehicles. 
 
 **has_selective_catalytic_reduction**
 ``````````````
