@@ -10,8 +10,25 @@ The ``input_version`` corresponds to the version of the template file used for C
 
 **vehicle_family_id**
 ```````````````````````
-The ``vehicle_family_id`` 
+The ``vehicle_family_id`` corresponds to an individual code for each vehicle that is simulated with the CO\ :sub:`2`\ MPAS model. This ID is allocated in the *output report* and in the *dice report*.   
+    
+The ID has the following structure: **FT-TA-WMI-yyyy-nnnn**
+   
+Where:
 
+- **FT** is an identifier of the family type
+        IP = Interpolation family as defined in paragraph 5.6.
+
+        RL = Road load family as defined in paragraph 5.7.
+
+        RM = Road load matrix family as defined in paragraph 5.8.
+
+        PR = Periodically regenerating systems (Ki) family as defined in paragraph 5.9.
+- **TA** is the distinguishing number of the authority responsible for the family approval as defined in section 1 of point 1 of Annex VII of Directive (EC) 2007/46.   
+- **WMI** (world manufacturer identifier) is a code that identifies the manufacturer in a unique manner and is defined in ISO 3780:2009. For a single manufacturers several WMI codes may be used.   
+- **yyyy** is the year when the test for the family were concluded.   
+- **nnnn** is a four digit sequence number.   
+   
 **fuel type**
 ``````````````
 ``fuel_type`` is used to indicate the type of fuel used by the vehicle during the test. The user must select one among the following options: diesel, gasoline, LPG, NG or biomethane, ethanol(E85), or biodiesel. 
