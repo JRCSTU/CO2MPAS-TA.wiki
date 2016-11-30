@@ -297,23 +297,22 @@ If the vehicle is equipped with periodically regenerating systems (anti-pollutio
 ``````````````
 For vehicles without `periodically regenerating systems <https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary-reST#has_periodically_regenerating_systems>`_ ``ki_factor`` is set to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
 
-
-
 **engine_has_variable_valve_actuation**
 ``````````````
 Variable Valve Actuation (VVA) includes a range of technologies which are used to enable variable valve event timing, duration and/or lift. The term as set includes Valve Timing Control (VTC)—also referred to as Variable Valve Timing (VVT) systems and Variable Valve Lift (VVL) or a combination of these systems (phasing, timing and lift variation). If the vehicle features VVA, set ``engine_has_variable_valve_actuation`` to 1. Otherwise, set it to 0. The default is 0.
 
 **engine_has_cylinder_deactivation**
 ``````````````
-This technology allows the deactivation of one or more cylinders under specific conditions predefined in the CO\ :sub:`2`\ MPAS code. The implementation in CO\ :sub:`2`\ MPAS allows to use different deactivation ratios. So in the case of an 8-cylinder engine, a 50% deactivation (4 cylinders off) or a 25% deactivation ratio (2 cylinders off) are plausible. CO\ :sub:`2`\ MPAS selects the optimal ratio at each point from the plausible deactivation ratios provided by the user. The user cannot alter the deactivation strategy. If the vehicle is equipped with a cylinder deactivation system, then set ``engine_has_cylinder_deactivation`` to 1 and indicate the deactivation ratios in the ```active_cylinder_ratios``` tab. Note that the ```active_cylinder_ratios``` always starts with 1 (all cylinders are active) and then it the user can set the corresponding ratios. For example, if the vehicle has an engine with 6 cylinders and it has the possibility to deactivate 2 or 3 or 4 cylinders, you have to introduce the following ratios: 0.66 (4/6), 0.5 (3/6), and 0.33 (2/6). If the vehicle does not have cylinder deactivation set ```engine_has_cylinder_deactivation``` to 0. The default is 0.
+This technology allows the deactivation of one or more cylinders under specific conditions predefined in the CO\ :sub:`2`\ MPAS code. The implementation in CO\ :sub:`2`\ MPAS allows to use different deactivation ratios. So in the case of an 8-cylinder engine, a 50% deactivation (4 cylinders off) or a 25% deactivation ratio (2 cylinders off) are plausible. CO\ :sub:`2`\ MPAS selects the optimal ratio at each point from the plausible deactivation ratios provided by the user. The user cannot alter the deactivation strategy. If the vehicle is equipped with a cylinder deactivation system, then set ``engine_has_cylinder_deactivation`` to 1 and indicate the deactivation ratios in the ``active_cylinder_ratios`` tab. Note that the ``active_cylinder_ratios`` always starts with 1 (all cylinders are active) and then it the user can set the corresponding ratios. For example, if the vehicle has an engine with 6 cylinders and it has the possibility to deactivate 2 or 3 or 4 cylinders, you have to introduce the following ratios: 0.66 (4/6), 0.5 (3/6), and 0.33 (2/6). If the vehicle does not have cylinder deactivation set ``engine_has_cylinder_deactivation`` to 0. The default is 0.
 
 **has_lean_burn**
 ``````````````
-``has_lean_burn`` 0 = No | 1 = Yes - Relevant only for positive ignition engines (gasoline engines). It refers to the burning of fuel with an excess of air in an internal combustion engine (default: 0). The default is 0.
+The lean burn (LB) technology refers to the burning of fuel with an excess of air in an internal combustion engine. All compression ignition vehicles are supposed to be equipped with LB by default therefore for compression ignition ``has_lean_burn`` must be set to 0. For positive ignition engines set ``has_lean_burn`` to 1 if the vehicle is equipped with LB, otherwise set it to 0. The default is 0.
 
 **has_gear_box_thermal_management**
 ``````````````
-``has_gear_box_thermal_management``  The specific technology option applies only to vehicles in which the temperature of the gearbox is regulated from the vehicle's cooling circuit using a heat-exchanger, heating storage system or other methods for directing engine waste-heat to the gearbox. Gearbox mounting and other passive systems (encapsulation) should not be considered. **As of November 2016 the specific technology is still in validation phase due to lack of sufficient data for its validation.** Hence for Rally release the specific input is considered to be optional. The default is 0.  
+This specific technology option applies only to vehicles in which the temperature of the gearbox is regulated from the vehicle's cooling circuit using a heat-exchanger, heating storage system or other methods for directing engine waste-heat to the gearbox. Gearbox mounting and other passive systems (encapsulation) should not be considered. In case the vehicle is equipped with the described gear box thermal management system, set ``has_gear_box_thermal_management`` to 1, otherwise, set it to 0. The default is 0.   
+Note that **as of November 2016 this specific technology is in validation phase** due to lack of sufficient data to support its appropriate implementation in the code. For **Rally** release, this specific input is considered to be optional.
 
 **has_exhausted_gas_recirculation**
 ``````````````
