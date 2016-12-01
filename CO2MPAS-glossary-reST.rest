@@ -10,7 +10,7 @@ The ``input_version`` corresponds to the version of the template file used for C
 
 **vehicle_family_id**
 ```````````````````````
-The ``vehicle_family_id`` corresponds to an individual code for each vehicle that is simulated with the CO\ :sub:`2`\ MPAS model. This ID is allocated in the *output report* and in the *dice report*.   
+The ``vehicle_family_id`` corresponds to an individual code for each vehicle that is simulated with the CO\ :sub:`2`\ MPAS model. This ID does not affect the NEDC prediction. The ID is allocated in the *output report* and in the *dice report*.   
     
 The ID has the following structure: **FT-TA-WMI-yyyy-nnnn**
    
