@@ -234,7 +234,7 @@ Declared value for NEDC vehicle L [g|CO2|/km]. Value should be Ki factor correct
 
 ``ta_certificate_number``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Type aproving body certificate number. This number is printed in the output file of |co2mpas|
+Type approving body certificate number. This number is printed in the output file of |co2mpas|
 
 Drive mode
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -242,19 +242,19 @@ The |co2mpas| model can handle vehicles that have 2x4 and 4x4 wheel drive. Provi
 
 ``n_wheel_drive.WLTP-H``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Specify through ``n_wheel_drive.WLTP-H`` if the WLTP-H test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
+Specify whether WLTP-H test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
 
 ``n_wheel_drive.WLTP-L``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Specify through ``n_wheel_drive.WLTP-L`` if the WLTP-L test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
+Specify whether the WLTP-L test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
 
 ``n_wheel_drive.NEDC-H``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Specify through ``n_wheel_drive.NEDC-H`` if the NEDC-H test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
+Specify whether the NEDC-H test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
 
 ``n_wheel_drive.NEDC-L``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Specify through ``n_wheel_drive.NEDC-L`` if the NEDC-L test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
+Specify whether NEDC-L test is conducted on 2-wheel driving or 4-wheel driving. The default is 2-wheel drive.
 
 
 
