@@ -75,7 +75,7 @@ Tyre code of the tyres used in the WLTP test (e.g., P195/55R16 85H\). |co2mpas| 
 
 ``gear_box_type``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Gearbox type: _automatic/manual/CVT_
+Indicate the kind of gear box among automatic transmission, manual transmission, or continuously variable transmission (CVT).
 
 ``start_stop_activation_time``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -98,11 +98,11 @@ Battery capacity.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Initial temperature of the test cell during WLTP-H test. 
 It is used to calibrate the thermal model. 
-Default value = 23 C_
+Default value = 23 C
 
 ``calibration.initial_temperature.WLTP-L``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Initial temperature of the test cell during WLTP-L test. It is used to calibrate the thermal model. _Default value = 23 C_
+Initial temperature of the test cell during WLTP-L test. It is used to calibrate the thermal model. _Default value = 23 C
 
 ``alternator_efficiency``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
