@@ -358,6 +358,12 @@ Hash-ID
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 A very big number usually expressed in hexadecimal form that can be generated cryptographically from any kind of `e-file <https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary#electronic-file-e-file>`_ based exclusively on its contents; even if a single bit of the file changes, its hash-id is guaranteed to be different.
 
+Dice
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The |co2mpas| application responsible for producing a sampling flag that defines whether a Vehicle has to undergo a physical testing under NEDC (in addition to WLTP).
+
+Alternative/related names: **dice application, sampling application, dice command**
+
 Git
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 An open-source version control system use for software development that organizes files in version folders, stored based on their `SHA1 hashes <https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary#SHA1>`_.  It is distributed, in the sense that any git installation can communicate and exchange files and versions with any other installation.
@@ -372,7 +378,7 @@ Example::
 
 Git DB
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-The git repository maintained by the `dice` command that collects all the files and the reports generated during the Type Approving process with |co2mpas|.  It is created by the TS and must be sent to the TAA.  Any *hash-ids* generated in the mean time are retrieved by this repo.
+The git repository maintained by the `Dice <https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary#Dice>`_ command that collects all the files and the reports generated during the Type Approving process with |co2mpas|.  It is created by the Technical Service and must be sent to the Type Approval Authority.  Any *hash-ids* generated in the mean time are retrieved by this repository.
 Alternative/related names: **Hash DB, Git repo DB, Git repo, Git db**
 
 IO
@@ -394,16 +400,9 @@ A sheet in the Output file that contains they key results of the simulation.
 
 Alternative/related names: **output summary sheet, summary sheet, output summary report, summary report**
 
-Dice
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-The |co2mpas| application responsible for producing a sampling flag that defines whether a Vehicle has to undergo a physical testing under NEDC (in addition to NEDC).
-
-Alternative/related names: **dice application, sampling application, dice command**
-
 Dice Report 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-A sheet in the Output file containing non-confidential results 
-of the simulation to be communicated to supervision bodies through a timestamp server.
+A sheet in the Output file containing non-confidential results of the simulation to be communicated to supervision bodies through a timestamp server.
 Alternative/related names: **dice email, sampling response, sampling flag**
 
 Dice email
@@ -420,7 +419,7 @@ The response email from timestamp-server, from which the OK/SAMPLE Decision-flag
 
 Decision flag
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-The OK/SAMPLE flag derived from the Dice stamp's signature - it is an abstract entity, not stored anywhere per se.
+The OK/SAMPLE flag derived from the Dice stamp's signature - it is an abstract entity, not stored anywhere per se. SAMPLE meaning that indipendently of the result of |co2mpas| prediction the vehicle has to undergo an NEDC physical test. OK means that the declared NEDC value is accepted (if |co2mpas| prediction does not deviate more than 4% of the declared NEDC value).
 
 Dice decision
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
