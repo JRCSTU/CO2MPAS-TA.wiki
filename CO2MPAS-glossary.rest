@@ -411,7 +411,9 @@ The response email from timestamp-server, from which the OK/SAMPLE Decision-flag
 
 Decision flag
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-The OK/SAMPLE flag derived from the Dice stamp's signature - it is an abstract entity, not stored anywhere per se. SAMPLE meaning that indipendently of the result of |co2mpas| prediction the vehicle has to undergo an NEDC physical test. OK means that the declared NEDC value is accepted (if |co2mpas| prediction does not deviate more than 4% of the declared NEDC value).
+The OK/SAMPLE flag derived from the Dice stamp's signature - it is an abstract entity, not stored anywhere per se. SAMPLE meaning that indipendently of the result of |co2mpas| prediction, the vehicle has to undergo an NEDC physical test. OK means that the declared NEDC value is accepted (if |co2mpas| prediction does not deviate more than 4% of the declared NEDC value).
+
+.. image:: https://github.com/VictorValverde/CO2MPASreporting/blob/co2mpas/dice_co2mpas_dev.PNG
 
 Dice decision
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
