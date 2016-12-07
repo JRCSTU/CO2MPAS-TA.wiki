@@ -47,31 +47,31 @@ The amount of carbon present in the fuel by weight, expressed in [%].
 
 ``ignition_type``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Positive ignition or compression ignition
+Indicate wether the engine of the vehicle is a spark ignition (= positive ignition) or a compression ignition one.
 
 ``engine_capacity``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-The total volume of all the cylinders in cubic meters
+The total volume of all the cylinders of the engine, expressed in cubic centimeters [cc].
 
 ``engine_stroke``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-A stroke refers to the full travel of the piston along the cylinder, in either direction  
+A stroke refers to the full travel of the piston along the cylinder, in either direction. Indicate the stroke of the engine, expressed in [mm].  
 
 ``idle_engine_speed_median``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Idle engine speed [RPM] at warm conditions.
+Indicate the engine speed in warm conditions during idling, expressed in revolutions per minute [rpm].
 
 ``engine_idle_fuel_consumption``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Idle fuel consumption of the vehicle in warm conditions. What is the idling fuel consumption of the vehicle when velocity is 0, Start-stop system is disengaged, and battery SOC is at balance conditions?
+Provide the fuel consumption of the vehicle in warm conditions during idling. The idling fuel consumption of the vehicle, expressed in grams of fuel per second [gFuel/sec] should be measured when velocity of the engine is 0, the start-stop system is disengaged, and the battery state of charge is at balance conditions. For |co2mpas| purposes, the engine idle fuel consumption can be measured as follows: after a WLTP pysical test, when the engine is warm, leave the car to idle and make a constant measure of fuel consumption for 2 minutes. Disregard the first minute (in which the FC can be affected by the electric system), then calculate idle fuel consumption as the average fuel consumption of the vehicle during the subsequent 1 minute.
 
 ``final_drive_ratio``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Final drive ratio, if included in the gearbox ratios put 1. If a car has two different final drive ratios please set this variable to 1 and provide the total ratios in gear_box_ratios tab.
+Set the final drive ratio. If the final drive ratio is included in the gearbox ratios, set this input to 1. If the car has two different final drive ratios, please set this variable to 1 and provide the total ratios in gear_box_ratios tab (gearbox ratio multiplied by final drive ratio).
 
 ``tyre_code``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tyre code of the tyres used in the WLTP test (_e.g.,P195/55R16 85H\_)
+Tyre code of the tyres used in the WLTP test (e.g., P195/55R16 85H\). |co2mpas| does not require the full tyre code to work. But at least provide the following information: nominal width of the tyre, in [mm]; ratio of height to width [%]; and the load index (e.g., 195/55R16\)
 
 ``gear_box_type``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
