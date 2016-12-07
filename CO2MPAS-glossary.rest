@@ -394,12 +394,6 @@ Original Equipment Manufacturers, eg. Vehicle manufacturer
 Reports & exchanged files
 ----------------------------
 
-Output Report
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-A sheet in the Output file that contains they key results of the simulation.
-
-Alternative/related names: **output summary sheet, summary sheet, output summary report, summary report**
-
 Dice Report 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 A sheet in the Output file containing non-confidential results of the simulation to be communicated to supervision bodies through a timestamp server.
@@ -427,6 +421,12 @@ A new file stored in the TAA files as received from timestamps server::
 
     := Dice stamp + Decision flag
     
+Output Report
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+A sheet in the Output file that contains they key results of the simulation.
+
+Alternative/related names: **output summary sheet, summary sheet, output summary report, summary report**
+
 TAA Report
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 A "printed" PDF file sent to TAA to generate the Certificate (rouhgly unequivocally associated with all files above)::
