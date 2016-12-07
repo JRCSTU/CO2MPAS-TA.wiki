@@ -39,11 +39,11 @@ Used to indicate the type of fuel used by the vehicle during the test. The user 
 
 ``engine fuel lower heating value``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Lower heating value of fuel used in the test
+Lower heating value of the fuel used in the test, expressed in [kJ/kg of fuel].
 
 ``fuel_carbon_content_percentage``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-The amount of carbon produced when a gram of fuel is burned
+The amount of carbon present in the fuel by weight, expressed in [%].
 
 ``ignition_type``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
