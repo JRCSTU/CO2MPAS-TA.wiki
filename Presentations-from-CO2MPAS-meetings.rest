@@ -20,5 +20,7 @@
 
 - `Overview of NEDC/WLTP correlation process <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/01_Correlation%20process%20Ispra_Dec.pdf>`_
 
+- `CO2MPAS users contact channels <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/03_user_communication.pdf>`_
+
 
 In the [[Demos]] page of the wiki you can find input and output CO2MPAS files to get practice on filling-in the input file, and checking problems, syncronizing, etc.
