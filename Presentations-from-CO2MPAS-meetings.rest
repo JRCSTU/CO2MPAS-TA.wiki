@@ -18,11 +18,11 @@
 
 - `Agenda <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/00_Agenda.pdf>`_
 
+- `CO2MPAS overview and next steps <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/05_CO2MPAS_overview.pdf>`_
+
 - `Overview of NEDC/WLTP correlation process <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/01_Correlation%20process%20Ispra_Dec.pdf>`_
 
 - `CO2MPAS users contact channels <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/03_user_communication.pdf>`_
-
-- `CO2MPAS overview and next steps <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/05_CO2MPAS_overview.pdf>`_
 
 - `CO2MPAS validation <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/04_validation.pdf>`_
 
