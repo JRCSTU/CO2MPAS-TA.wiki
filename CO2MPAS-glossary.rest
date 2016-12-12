@@ -2,6 +2,9 @@
 Glossary of terms used in |co2mpas|.  
 #############################################
 
+.. Note::
+   The authoritative terms descriptions are in `this page <https://docs.co2mpas.io/en/dev/glossary.html>`_.
+
 .. contents::
 
 Input file terminology  
