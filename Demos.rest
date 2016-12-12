@@ -18,13 +18,26 @@ Vehicle 1
 - `Vehicle1 WLTP-H OBD time series <>`_
 
 Vehicle 2
----------
-- `Vehicle2 characteristics <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_characteristics.txt>`_
+----------
+
+- `Vehicle2 characteristics <>`_
+
+- `Vehicle2 test masses <>`_
+
+- `Vehicle2 full load curve <>`_
  
-- `Vehicle2 WLTP-H dyno time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_WLTP-H_ts.csv>`_
+- `Vehicle2 WLTP-H dyno time series <>`_
 
-- `Vehicle2 WLTP-H OBD time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_OBD_WLTP-H_ts.csv>`_
+- `Vehicle2 WLTP-H OBD time series <>`_
 
-- `CO2MPAS output file for Vehicle2 WITHOUT data synchronization <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/20161125_174210-vehicle1_co2mpas_template.xlsx>`_
+Vehicle 3
+---------
+- `Vehicle3 characteristics <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_characteristics.txt>`_
+ 
+- `Vehicle3 WLTP-H dyno time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_WLTP-H_ts.csv>`_
 
-- `CO2MPAS output file for Vehicle1 WITH data synchronization <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/20161125_174710-vehicle1_co2mpas_template_sync.xlsx>`_
+- `Vehicle3 WLTP-H OBD time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle1_OBD_WLTP-H_ts.csv>`_
+
+- `CO2MPAS output file for Vehicle3 WITHOUT data synchronization <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/20161125_174210-vehicle1_co2mpas_template.xlsx>`_
+
+- `CO2MPAS output file for Vehicle3 WITH data synchronization <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/20161125_174710-vehicle1_co2mpas_template_sync.xlsx>`_
