@@ -20,15 +20,15 @@ Vehicle 1
 Vehicle 2
 ----------
 
-- `Vehicle2 characteristics <>`_
+- `Vehicle2 characteristics <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/data_demo2.txt>`_
 
-- `Vehicle2 test masses <>`_
+- `Vehicle2 test masses <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/demo2_masses.txt>`_
 
-- `Vehicle2 full load curve <>`_
+- `Vehicle2 full load curve <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/rpm_vs_power_demo2.txt>`_
  
-- `Vehicle2 WLTP-H dyno time series <>`_
+- `Vehicle2 WLTP-H dyno time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/wltp-h_Dyno_demo2.csv>`_
 
-- `Vehicle2 WLTP-H OBD time series <>`_
+- `Vehicle2 WLTP-H OBD time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/wltp-h_OBD_demo2.csv>`_
 
 Vehicle 3
 ---------
