@@ -1,6 +1,6 @@
 "Homework" sample files
 -------------------------
-(*) To download these ``.txt`` files on your computer, click on the "Raw" button on the file-header, to the right, and then "Save as..." the whole page.
+(*) To download these ``.txt`` and ``.csv`` files on your computer, click on the "Raw" button on the file-header, to the right, and then "Save as..." the whole page.
 
 - `Example input file NOT running in TA mode for having extra input data <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Input_with_extra_data.xlsx>`_
 
