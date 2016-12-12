@@ -26,6 +26,6 @@
 
 - `CO2MPAS validation <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/04_validation.pdf>`_
 
-- `CO2MPAS model description <>`_
+- `CO2MPAS model description <>`_ (TBD)
 
 In the [[Demos]] page of the wiki you can find input and output CO2MPAS files to get practice on filling-in the input file, and checking problems, syncronizing, etc.
