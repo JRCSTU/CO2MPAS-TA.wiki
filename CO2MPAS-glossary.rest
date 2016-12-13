@@ -390,6 +390,13 @@ OEM
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Original Equipment Manufacturers, eg. Vehicle manufacturer 
 
+Rotational mass
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+to be added
+
+Preconditioning effect
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+to be added
 
 
 Reports & exchanged files
