@@ -117,11 +117,12 @@ Insert in the ``gear_box_ratios`` tab of the input file the gear box ratios as a
 
 ``full_load_speeds``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Insert in the ``T1_map`` tab of the input file the engine full load speeds. Input the engine speed [rpm] array used by the OEM to calculate the gearshifting in WLTP. The engine maximum speed, and the engine speed at maximum power are read from this array. 
+Insert in the ``T1_map`` tab of the input file the engine full load speeds. Input the engine speed [rpm] array used by the OEM to calculate the gearshifting in WLTP. The engine maximum speed, and the engine speed at maximum power are read from this array. Introduce base values, without any safety margin.
 
 ``full_load_powers``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Insert in the ``T1_map`` tab of the input file the engine full load powers. Input the engine power [kW] array used by the OEM to calculate the gearshifting in WLTP. The engine maximum power is read from this array. 
+Insert in the ``T1_map`` tab of the input file the engine full load powers. Input the engine power [kW] array used by the OEM to calculate the gearshifting in WLTP. The engine maximum power is read from this array. Introduce base values, without any safety margin.
+
   
 Road loads
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
