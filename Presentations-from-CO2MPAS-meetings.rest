@@ -9,7 +9,7 @@
 
 - `CO2MPAS model description (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20161124_CO2MPAS_MODEL_DESCRIPTION.pdf>`_
 
-- `CO2MPAS dice workflow (powerpoint) <https://jrcstu.github.io/co2mpas/Presentations/20161124_Dice_workflow.pptx>`_
+- CO2MPAS dice workflow (`PDF <co2mpas/Presentations/20161124_Dice_workflow.pdf>`_, `PowerPoint <https://jrcstu.github.io/co2mpas/Presentations/20161124_Dice_workflow.pptx>`_)
 
 - `CO2MPAS users contact channels (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20162411_user_communication.pdf>`_
 
