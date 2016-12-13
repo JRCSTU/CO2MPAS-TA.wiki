@@ -13,9 +13,9 @@ Vehicle 1
 
 - `Vehicle1 full load curve <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Full%20load%20curve.txt>`_
  
-- `Vehicle1 WLTP-H dyno time series <>`_
+- `Vehicle1 WLTP-H dyno time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/v01_dyno_time_series.csv>`_
 
-- `Vehicle1 WLTP-H OBD time series <>`_
+- `Vehicle1 WLTP-H OBD time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/v01_OBD_time_series.csv>`_
 
 Vehicle 2
 ----------
