@@ -9,8 +9,6 @@ Vehicle 1
 
 - `Vehicle1 characteristics <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle_characteristics.txt>`_
 
-- `Vehicle1 test masses <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Vehicle_masses.txt>`_
-
 - `Vehicle1 full load curve <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Full%20load%20curve.txt>`_
  
 - `Vehicle1 WLTP-H dyno time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/v01_dyno_time_series.csv>`_
@@ -21,8 +19,6 @@ Vehicle 2
 ----------
 
 - `Vehicle2 characteristics <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/data_demo2.txt>`_
-
-- `Vehicle2 test masses <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/demo2_masses.txt>`_
 
 - `Vehicle2 full load curve <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/rpm_vs_power_demo2.txt>`_
  
