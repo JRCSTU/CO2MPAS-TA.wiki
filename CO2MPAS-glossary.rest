@@ -291,7 +291,7 @@ If the vehicle is equipped with periodically regenerating systems (anti-pollutio
 
 ``ki_factor``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-For vehicles without `periodically regenerating systems <https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary-reST#has_periodically_regenerating_systems>`_ ``ki_factor`` is set to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05.
+For vehicles without `periodically regenerating systems <https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary-reST#has_periodically_regenerating_systems>`_ ``ki_factor`` is set to 1. For vehicles with periodically regenerating systems, if not provided, this value is set to 1.05. The ``ki_factor`` to be used for |co2mpas| is the same value used for NEDC physical tests.
 
 ``engine_has_variable_valve_actuation``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
