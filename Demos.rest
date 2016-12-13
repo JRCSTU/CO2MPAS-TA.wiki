@@ -15,6 +15,8 @@ Vehicle 1
 
 - `Vehicle1 WLTP-H OBD time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/v01_OBD_time_series.csv>`_
 
+- `Vehicle1 Input file after time series synchronization <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/vehicle01_syn.xlsx>`_
+
 Vehicle 2
 ----------
 
@@ -25,6 +27,8 @@ Vehicle 2
 - `Vehicle2 WLTP-H dyno time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/wltp-h_Dyno_demo2.csv>`_
 
 - `Vehicle2 WLTP-H OBD time series <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/wltp-h_OBD_demo2.csv>`_
+
+- `Vehicle2 Input file after time series synchronization <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/vehicle02_syn.xlsx>`_
 
 Vehicle 3
 ---------
