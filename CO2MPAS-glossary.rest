@@ -66,7 +66,7 @@ Indicate the engine speed in warm conditions during idling, expressed in revolut
 
 ``engine_idle_fuel_consumption``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Provide the fuel consumption of the vehicle in warm conditions during idling. The idling fuel consumption of the vehicle, expressed in grams of fuel per second [gFuel/sec] should be measured when velocity of the engine is 0, the start-stop system is disengaged, and the battery state of charge is at balance conditions. For |co2mpas| purposes, the engine idle fuel consumption can be measured as follows: after a WLTP pysical test, when the engine is warm, leave the car to idle and make a constant measure of fuel consumption for 2 minutes. Disregard the first minute (in which the FC can be affected by the electric system), then calculate idle fuel consumption as the average fuel consumption of the vehicle during the subsequent 1 minute.
+Provide the fuel consumption of the **vehicle** in warm conditions during idling. The idling fuel consumption of the vehicle, expressed in grams of fuel per second [gFuel/sec] should be measured when velocity of the engine is 0, the start-stop system is disengaged, and the battery state of charge is at balance conditions. For |co2mpas| purposes, the engine idle fuel consumption can be measured as follows: after a WLTP pysical test, when the engine is warm, leave the car to idle and make a constant measure of fuel consumption for 2 minutes. Disregard the first minute (in which the FC can be affected by the electric system), then calculate idle fuel consumption as the average fuel consumption of the vehicle during the subsequent 1 minute.
 
 ``final_drive_ratio``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -398,6 +398,13 @@ Preconditioning effect
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 to be added
 
+Model scores
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+After each run of the |co2mpas| model, it is possible to check in the `dice report sheet` a set of scores that are an indicator of the result of the model for https://co2mpas.io/_images/CO2MPAS_model_score_targets_limits.png
+
+Bag phases
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+to be added
 
 Reports & exchanged files
 ----------------------------
