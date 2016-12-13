@@ -109,7 +109,7 @@ The default value is 23 °C.
 
 ``alternator_efficiency``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Average alternator efficiency as declared by the manufacturer; if the value is not provided, the default value is = 0.67.
+Average alternator efficiency as declared by the manufacturer over the WLTP cycle; if the value is not provided, the default value is = 0.67.
 
 ``gear_box_ratios``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
