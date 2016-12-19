@@ -32,8 +32,8 @@
 
 - `CO2MPAS workshop RandomTests (PDF) <https://jrcstu.github.io/co2mpas/Presentations/2016_12_12_Ciuffo_CO2MPAS_workshop_RandomTests.pdf>`_
 
-- `Considerations BEFORE running CO2MPAS (PDF) <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/Before_CO2MPAS_Jelica.pdf>`_
+- `Considerations BEFORE running CO2MPAS (PDF) <https://jrcstu.github.io/co2mpas/Presentations/Before_CO2MPAS_Jelica.pdf>`_
 
-- `Considerations AFTER running CO2MPAS (PDF) <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/After_CO2MPAS_Jelica.pdf>`_
+- `Considerations AFTER running CO2MPAS (PDF) <https://jrcstu.github.io/co2mpas/Presentations/After_CO2MPAS_Jelica.pdf>`_
 
 In the [[Demos]] page of the wiki you can find input and output CO2MPAS files to get practice on filling-in the input file, and checking problems, syncronizing, etc.
