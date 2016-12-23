@@ -26,8 +26,7 @@
 
 - `CO2MPAS validation (PDF) <https://jrcstu.github.io/co2mpas/Presentations/04_validation.pdf>`_
 
-- `CO2MPAS model description (PDF)
-<https://jrcstu.github.io/co2mpas/Presentations/2016_12_12_CO2MPAS_workshop_public.pdf>`_ 
+- `CO2MPAS model description (PDF) <https://jrcstu.github.io/co2mpas/Presentations/2016_12_12_CO2MPAS_workshop_public.pdf)`_ 
 
 - `CO2MPAS workshop Intro (PDF) <https://jrcstu.github.io/co2mpas/Presentations/2016_12_12_Ciuffo_CO2MPAS_workshop_Intro.pdf>`_
 
