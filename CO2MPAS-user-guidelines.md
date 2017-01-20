@@ -95,7 +95,7 @@ CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emissi
 ### engineering: ```batch```
 ====
 The CO<sub>2</sub>MPAS **engineering mode** provides the user full control of the tool. By using the engineering mode, all the running [flags](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-model-flags) become available for the user. Also, the user can provide additional inputs beyond the declaration ones and check their effect on the NEDC CO<sub>2</sub> prediction. The CO<sub>2</sub>MPAS model run in engineering mode, is less strict than the type approval mode and therefore it will more likely produce a result/produce error logs that can help understanding why the program is not predicting the NEDC CO<sub>2</sub> emission.   
-To launch a simulation from the GUI on declaration mode, once the input file/folder and the output folder have been indicated, click on the _Advanced_ button and a new menu will appear. Make sure to click on the Engineering Mode button until it gets colored in green (Green sets the flag to True, Red color sets the flag to False, default color does not set any flag).
+To launch a simulation from the GUI on engineering mode, once the input file/folder and the output folder have been indicated, click on the _Advanced_ button and a new menu will appear. Make sure to click on the Engineering Mode button until it gets colored in green (Green sets the flag to True, Red color sets the flag to False, default color does not set any flag).
 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/runBatchmode.gif)
 
