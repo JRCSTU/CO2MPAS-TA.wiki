@@ -227,7 +227,7 @@ For each WLTP interpolation family following a completed test run of the CO<sub>
 - type ``co2dice project report`` to generate the contents of the [Dice email](https://co2mpas.io/glossary.html#term-dice-email) that contains a [Hash](https://co2mpas.io/glossary.html#term-hash) coding the Input and Output file + the [Dice report](https://co2mpas.io/glossary.html#term-dice-report).
 - type ``co2dice project tstamp`` to send the [Dice email](https://co2mpas.io/glossary.html#term-dice-email) to the time-stamp server.  
 - After 10-15 minutes you will receive in your provided e-mail address the [dice stamp](https://co2mpas.io/glossary.html#term-dice-stamp) that has to be decoded by typing in the console ``co2dice project tparse``. Copy the whole e-mail received and paste it in the console (Ctrl+C), close the command by pressing Ctrl+Z, and press enter. The dice stamp will be decoded showing at the end of the message the sampling number, ie the OK/SAMPLE decision-flag
-- To double check the decision flag type ``co2dice project list`` that will give you the status of the project you are working on and the result of the Dice.   
+- To double check the decision flag type ``co2dice project ls`` that will give you the status of the project you are working on and the result of the Dice.   
        
 ### Dice scenarios   
 A time-stamped reply shall be sent in return including a randomly generated integer number in the range 0 to 99 which is automatically tranlated into the [dice decision](https://co2mpas.io/glossary.html#term-dice-decision-flag). Where the number is in the range of 90 to 99 (**SAMPLE**) the vehicle shall be selected for one physical NEDC measurement taking into account the precisions specified in section 3.3. of Annexes to the correlation regulation.
@@ -260,7 +260,7 @@ This section provides instructions on CO<sub>2</sub>MPAS usage so that one can b
 
 - Make sure that the versions of CO<sub>2</sub>MPAS tool and input file are the most recent ones and that the code is coming from the original [source](https://github.com/JRCSTU/CO2MPAS-TA/releases/download/v1.4.1/co2mpas_ALLINONE-64bit-v1.4.1.7z).
 
-- Check that the [installed libraries of python](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Python_libraries_version) are the ones distributed with the All-in-One and not updates have been manually done. In order to get a list of the installed libraries and their versions in your Python environment, open a console (Windows Start Menu --> CO2MPAS --> open bash console) and type ``pip list > libraries.txt``. This command will create a text file containing all the Python installed libraries and versions.
+- Check that the [installed libraries of python](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Python_libraries_version) are the ones distributed with the All-in-One and not updates have been manually done. In order to get a list of the installed libraries and their versions in your Python environment, open a console (Windows Start Menu --> CO2MPAS --> open bash console) and type ``pip ls > libraries.txt``. This command will create a text file containing all the Python installed libraries and versions.
 
 - The CO<sub>2</sub>MPAS input file has _[only the data](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs)_ required for its use.
 
