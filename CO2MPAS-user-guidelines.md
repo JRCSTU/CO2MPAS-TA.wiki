@@ -127,38 +127,29 @@ This Excel tab contains an individual code for the simulated vehicle [Vehicle fa
 The second table presents the declared and the simulated average specific CO<sub>2</sub> emissions [ki-factor corrected](https://co2mpas.io/glossary.html#term-ki-factor) and it shows the calculated deviation as ``(Prediction - Target)/Target*100``. For each WLTP interpolation family, the manufacturer shall declare to the approval authority the NEDC CO<sub>2</sub> combined value for vehicle H, and, where applicable, vehicle L. That value should be Ki factor corrected. The NEDC CO<sub>2</sub> reference values for vehicle H and, where applicable, vehicle L simulated by the CO<sub>2</sub>MPAS and Ki factor corrected can be found in second raw. The CO<sub>2</sub>MPAS deviation (%) is shown in the third raw.
    
 The final NEDC CO<sub>2</sub> value for test vehicle H or L to be used in the type approval certificate shall be the manufacturer declared value, if CO<sub>2</sub>MPAS deviation does not exceed 4 per cent (4.0000001 is not accepted as valid result). CO<sub>2</sub>MPAS deviation may be negative without any limitation. If the CO<sub>2</sub>MPAS deviation exceeds the manufacturer declared value by more than 4 per cent, the NEDC CO<sub>2</sub> simulated by the CO<sub>2</sub>MPAS may be used in the type approval certificate for test vehicle H or L, or the manufacturer may request that a physical measurement is performed.    
-The third table in the has information about CO<sub>2</sub> emissions simulated by the CO2MPAS for UDC and EUDC phases of NEDC. These values are not Ki factor corrected and should be used for the purpose of calculations outlined in section 3.3. of Annexes to the correlation regulation.
+    
+The third table presents the information about CO<sub>2</sub> emissions simulated by CO<sub>2</sub>MPAS for UDC and EUDC phases of NEDC. These values are not Ki factor corrected and should be used for the purpose of calculations outlined in section 3.3. of Annexes to the correlation regulation.
 
-
-This summary may contain confidential data.      
+The fourth table presents the submodel scores for the simulations. The CO<sub>2</sub>MPAS model is comprised of 8 submodels each one of them is calibrated based on the input WLTP data provided. The calibrated model is then used to predict NEDC. Essentially, a model fails the calibration when CO<sub>2</sub>MPAS is unable to accurately (according to the empirical scores set by JRC) reproduce the behaviour over WLTP. A warning is announced to the user but CO<sub>2</sub>MPAS proceeds to the prediction phase. The metrics and scores for each submodel are described in the [site](https://co2mpas.io/_images/CO2MPAS_model_score_targets_limits.png). A color code is assigned to the score in order to help the user to qualitatively assess the performance of each submodel (dark green meaning Good performance and graduately changing to orange which indicates a problem in the calibration). Additionaly, the _output file_ summarizes basic inputs of the simulated vehicle (RLs, masses, engine capacity, etc.). This summary may contain confidential data but it is not in any case subject to online circulation.      
 
 #### CO2MPAS DICE REPORT (_dice_report_ tab)   
-This tab contains non-confidential information to be communicated with a timestamped email to CLIMA, JRC, TAAs to the TAAs. The result of the sampling whether to run a real NEDC test or not will be comunicated by email later on. Note that the sampling is not yet fully implemented in the Rally release.     
-   
-The future behaviour of the  Dice is the following.    
-   
-For each WLTP interpolation family following a completed test run of the CO<sub>2</sub>MPAS the type approval authority or the designated technical service shall use the relevant commands in the correlation tool to send the signed dice report to a time-stamp-server and then to a functional mailbox in DG CLIMA.
-
-A time-stamped reply shall be sent in return including a randomly generated integer number in the range 1 to 100. Where the number is in the range of 91 to 100 the vehicle shall be selected for one physical NEDC measurement taking into account the precisions specified in section 3.3. of Annexes to the correlation regulation.
-The test results shall be documented in accordance with Annex VIII to Directive 2007/46/EC. 
-With random number four scenarios are possible.	
-- Scenario 1: In the case that for both vehicles H and L the CO2MPAS deviation did not exceed 4 percent and for both vehicles (L and H) the manufacturer declared value is accepted, the vehicle configuration selected for physical measurement shall be the vehicle L, if the random number is in the range from 91 to 95, and vehicle H, if the random number is in the range from 96 to 100.
-- Scenario 2: For one vehicle configuration CO2MPAS deviation did exceed 4 percent and that vehicle is physically tested. For another configuration CO2MPAS deviation did not exceed 4 percent and for that vehicle the manufacturer declared value is accepted. If the random number received is in the range from 91 to 100 physical measurement should be performed for the vehicle configuration where declared value is accepted and where CO2MPAS deviation did not exceed 4 percent.
-- Scenario 3: For one vehicle configuration CO2MPAS deviation did exceed 4 percent but the vehicle is not physically tested and CO2MPAS result is accepted. For another configuration CO2MPAS deviation did not exceed 4 percent and for that vehicle the manufacturer declared value is accepted. If the random number received is in the range from 91 to 95 vehicle L shall be tested and if the random number received is in the range from 96 to 100 vehicle H shall be tested.
-- Scenario 4: If the CO2MPAS deviation did exceed 4 percent for both vehicle configurations (vehicle H and L) reply from the time-stamped server in terms of generated random number should be neglected.
-    
+This tab contains non-confidential information to be communicated to the time-stamp server via a [timestamped email](https://co2mpas.io/glossary.html#term-dice-email). After this communication the [DICE] will be rolled selecting randomly 1/10 cases, and the type approval authority or the designated technical service, as well as the supervisory body (DG CLIMA), will receive the [dice stamp](https://co2mpas.io/glossary.html#term-dice-stamp), that is to say whether to run a physical NEDC test taking into account the precisions specified in section 3.3. of Annexes to the correlation regulation (**SAMPLE**) or not (**OK). Note that the sampling is implemented from the "Stamp" release and it is to be used by means of the command console.     
+       
 #### SUMMARY (_summary_ tab)
 It contains a comprehensive overview of the main model inputs, outputs and scores regarding the functioning of the CO<sub>2</sub>MPAS sumodels.    
+    
 #### NEDC and WLTP graph tabs.
 These tabs contain a graphical overview of the calibration, and prediction of the CO<sub>2</sub>MPAS model for the aforementioned cycles. They aim at understanding the general behaviour of a simulated vehicle for the main temporal series (electric currents, engine power, engine speed, velocity, temperature, fuel consumption).    
+    
 #### MODEL OUPUT TABS.
 The following tabs contain all the data that was input the CO<sub>2</sub>MPAS model as well as all the data that was produced during the simulation. This information is explicit for transparency purposes. Note that a CO<sub>2</sub>MPAS output file can be run as input since it contains all the necessary input data.
+    
 #### PROCESS INFORMATION
 The _proc_info_ Excel tab contains a list of the model version (together with the Python libraries version), as well as the runtime of the execution and the flags that were used. This information is essential to replicate the run if needed in the future to get the same outputs.   
-
+    
 ### 4.2 The batch summary file
 The summary file contains the CO<sub>2</sub> target and prediction values for every phase as well as a list of the model CO<sub>2</sub> parameters, and the information of success/fail flags of CO<sub>2</sub> submodels for all the vehicles that were launched together in the same simulation. It is a light file that can be easily stored for future reference/comparisons.   
-
+     
 ## 5. Introducing a new vehicle.  
 Here follows an overview of the contents of the CO<sub>2</sub>MPAS input file. The section provides information on the inputs that are expected to be filled in in the input file for CO<sub>2</sub>MPAS to work. Please, be sure to check the [glossary](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary) for the definitions used in the input file.   
     
@@ -242,7 +233,19 @@ The necessary steps that the user needs to perform in order to synchronize time-
     
 ![](https://github.com/vinci1it2000/co2mpas/blob/534a80a2ca4cfc3d69a41b9db3653ef24b21bebd/doc/_static/Co2mpasALLINONE-Datasync_Run.gif)  
    
-## 8. Updating CO<sub>2</sub>MPAS.  
+## 8. The Dice
+   
+For each WLTP interpolation family following a completed test run of the CO<sub>2</sub>MPAS, the type approval authority or the designated technical service shall use the relevant commands in the correlation tool to send the signed dice report to a time-stamp-server and then to a functional mailbox in DG CLIMA.
+   
+A time-stamped reply shall be sent in return including a randomly generated integer number in the range 1 to 100. Where the number is in the range of 91 to 100 the vehicle shall be selected for one physical NEDC measurement taking into account the precisions specified in section 3.3. of Annexes to the correlation regulation.
+The test results shall be documented in accordance with Annex VIII to Directive 2007/46/EC. 
+With random number four scenarios are possible.	
+- Scenario 1: In the case that for both vehicles H and L the CO2MPAS deviation did not exceed 4 percent and for both vehicles (L and H) the manufacturer declared value is accepted, the vehicle configuration selected for physical measurement shall be the vehicle L, if the random number is in the range from 91 to 95, and vehicle H, if the random number is in the range from 96 to 100.
+- Scenario 2: For one vehicle configuration CO2MPAS deviation did exceed 4 percent and that vehicle is physically tested. For another configuration CO2MPAS deviation did not exceed 4 percent and for that vehicle the manufacturer declared value is accepted. If the random number received is in the range from 91 to 100 physical measurement should be performed for the vehicle configuration where declared value is accepted and where CO2MPAS deviation did not exceed 4 percent.
+- Scenario 3: For one vehicle configuration CO2MPAS deviation did exceed 4 percent but the vehicle is not physically tested and CO2MPAS result is accepted. For another configuration CO2MPAS deviation did not exceed 4 percent and for that vehicle the manufacturer declared value is accepted. If the random number received is in the range from 91 to 95 vehicle L shall be tested and if the random number received is in the range from 96 to 100 vehicle H shall be tested.
+- Scenario 4: If the CO2MPAS deviation did exceed 4 percent for both vehicle configurations (vehicle H and L) reply from the time-stamped server in terms of generated random number should be neglected.
+       
+## 9. Updating CO<sub>2</sub>MPAS.  
 The CO<sub>2</sub>MPAS tool is subject to future updates which aim to improve its capabilities and/or correct bugs detected in the code. In the case that an update of CO<sub>2</sub>MPAS is available there are 2 possible scenarios:
 - That CO<sub>2</sub>MPAS is released **with** a new version of the _All-in-One_. In this case, delete the old _All-in-One_ folder from your computer, delete the CO2MPAS shortcut from the Windows Start-Menu, and proceed to a new installation of the updated _All-in-One_ described in [Section 2.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#2-downloading-and-installing-the-software)  
   
@@ -252,14 +255,14 @@ The CO<sub>2</sub>MPAS tool is subject to future updates which aim to improve it
   
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/co2mpas/updateCO2MPAS2.gif)
   
-## 9. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
+## 10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.  
 It is possible to contact the CO<sub>2</sub>MPAS-Team to notify bugs/errors in the software or to ask guidance regarging the use of the tool. To raise issues to the development team that could be beneficial for other users to check, you can create an issue in the Github page of CO<sub>2</sub>MPAS. Give as much information as possible regarding the problem faced and, if possible, provide files to the CO<sub>2</sub>MPAS-Team to be able to replicate the problem. Visit https://github.com/JRCSTU/CO2MPAS-TA/issues and creae a new issue. An automatic notification will be sent to the developers and you will receive notifications when an answer is provided. Make sure that your question has not yet been asked before by using the search box.  
   
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/co2mpas/newissueinGH.gif)
   
 Alternatively, you can send an e-mail to the CO<sub>2</sub>MPAS functional mailbox: [CO2MPAS@jrc.ec.europa.eu](mailto:CO2MPAS@jrc.ec.europa.eu)  
 
-## 10. How to assess/evaluate CO<sub>2</sub>MPAS results & accuracy
+## 11. How to assess/evaluate CO<sub>2</sub>MPAS results & accuracy
 This section provides instructions on CO<sub>2</sub>MPAS usage so that one can be confident that the tool is used as it is originally planed and with all its potential. 
 
 - Make sure that the versions of CO<sub>2</sub>MPAS tool and input file are the most recent ones and that the code is coming from the original [source](https://github.com/JRCSTU/CO2MPAS-TA/releases/download/v1.4.1/co2mpas_ALLINONE-64bit-v1.4.1.7z).
