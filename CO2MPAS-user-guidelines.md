@@ -41,7 +41,7 @@
 [8. The DICE.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#8-the-dice)  
 [9. Updating CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#9-updating-co2mpas)  
 [10. Reporting bugs/errors, asking questions to the CO<sub>2</sub>MPAS-Team.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#10-reporting-bugserrors-asking-questions-to-the-co2mpas-team)  
-[11. How to assess CO<sub>2</sub>MPAS results.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#11-how-to-assess-co2mpas-results)  
+[11. How to assess CO<sub>2</sub>MPAS results.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#11-how-to-assessevaluate-co2mpas-results--accuracy)  
 [12. Glossary of terms used in CO<sub>2</sub>MPAS.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary)   
 
 ***
