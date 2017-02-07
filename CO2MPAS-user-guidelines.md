@@ -74,7 +74,7 @@ The CO<sub>2</sub>MPAS tool can be used either through a [Graphical User Interfa
 The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI. In order to launch the GUI simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> CO2MPAS.    
     
 Advanced users may refer to the [CO<sub>2</sub>MPAS site](https://co2mpas.io/usage.html#co2mpas-command-syntax) for a comprehensive description of the console usage. If you wish To launch the console, simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> CO2MPAS CONSOLE. This will open a [cmd.exe console](https://en.wikipedia.org/wiki/Cmd.exe). From the cmd.exe console press Control+F2 to open a [bash console](https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29) if you feel more confortable with it.   
-Note that the console can also be launched from the CO2MPAS GUI Menu bar by clicking the _launch console_ button.  
+Note that the console can also be launched from the CO<sub>2</sub>MPAS GUI Menu bar by clicking the _launch console_ button.  
   
 ### 3.1 Getting  the demo files.  
 The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. The CO<sub>2</sub>MPAS tool is accompanied by a set of demo files which are pre-populated Excel files containing realistic but fictitious data of vehicles.      
@@ -91,7 +91,7 @@ For type approval use RUN TA button (`co2mpas ta` in the console); for engineeri
 
 ### type approval: ```ta```
 ===
-CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in **type approval mode** which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input it will raise a warning and it will not produce any result. The type approval command is the CO<sub>2</sub>MPAS running mode that is fully aligned to the [WLTP-NEDC correlation Regulation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&gYsYfQyLRa3DqHm8YKXObaxj0Is1LmebRoBfg8saKszVqHZGdIwy2rS97ztb5t8b)  
+CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in **type approval mode** which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input it will raise a warning and it will not produce any result. The type approval command is the CO<sub>2</sub>MPAS running mode that is fully aligned to the [WLTP-NEDC correlation Regulation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&dos_id=0&ds_id=45835&version=2)  
 
 ### engineering: ```batch```
 ====
@@ -106,18 +106,18 @@ In order to use the engineering mode from the command line, the flag `engineerin
 ### 3.3 Running the CO<sub>2</sub>MPAS model.  
   
 Follow these steps to run CO<sub>2</sub>MPAS on Type-approval mode, using a demo file as input:  
-- click "Run CO2MPAS" from the Windows Start-Menu.  
-- select one of the demo files from the appropriate folder.   
+- click "CO2MPAS" from the Windows Start-Menu to launch the GUI.  
+- select as input one of the demo files from the appropriate folder.   
 - select the Output folder.   
 - Click on RUN TA button.
-- You can follow the execution of the model in the _Log messages_ box. For a successful execution the output files will be allocated in the selected Output Folder and the files are also accesible in the _Output Result Files_ box of the GUI.
+- You can follow the execution of the model in the _Log messages_ box. For a successful execution the output files will be allocated in the selected Output Folder and the files are also accesible in the _Output Result Files_ box of the GUI. Note that if needed, the log provided by the model can be copied by selecting the text with the mouse and pressing ``Ctrl+C``
 
 ![](https://github.com/vinci1it2000/co2mpas/blob/534a80a2ca4cfc3d69a41b9db3653ef24b21bebd/doc/_static/Co2mpasALLINONE-TA_Run.gif)
    
 ## 4. Exploring the output of the model.  
-CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional batch summary file that contains a set of results from each input file. From version 1.4.1 CO<sub>2</sub>MPAS produces the report for sampling (dice report) within the output file as a tab named _dice report_. CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summary files is as follows: 
-- output file: YYYYMMDD_HHMMSS-inputfilename.xlsx   
-- batch summary file: YYYYMMDD_HHMMSS-summary.xlsx
+CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional batch summary file that contains a set of results from each input file. From version 1.4.1 CO<sub>2</sub>MPAS produces within the output file a tab named _output_report_ containing the main results and a tab named _dice_report_ that is issued for [sampling](https://co2mpas.io/glossary.html#term-dice). CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summary files is as follows: 
+- output file: _YYYYMMDD_HHMMSS-inputfilename.xlsx_   
+- batch summary file: _YYYYMMDD_HHMMSS-summary.xlsx_
 
 ### 4.1 The output file
 The output file contains the following set of Excel tabs:   
