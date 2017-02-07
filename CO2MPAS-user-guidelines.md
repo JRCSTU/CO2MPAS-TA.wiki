@@ -64,16 +64,17 @@ To download CO<sub>2</sub>MPAS an install it in your computer follow the followi
 * Download the _All-in-One_ from this [link](https://github.com/JRCSTU/CO2MPAS-TA/releases/download/v1.4.1/co2mpas_ALLINONE-64bit-v1.4.1.7z) (right click and Save as). Note that it is a compressed file weighting 369 MB file.  
 * Uncompress the _All-in-One_ file that has a .7z extension with the 7-zip software. This software is similar to winzip and winrar but unlike those, 7-zip avoids out-of-memory errors when expanding long directories. 7-zip software can be downloaded for free from [here](http://portableapps.com/apps/utilities/7-zip_portable). Note that uncompressing the file can take up to 30 minutes.       
 ![](https://co2mpas.io/_images/Co2mpasALLINONE-Extract.gif)    
-* Double-click on the INSTALL.bat file which will add CO<sub>2</sub>MPAS in the Windows Start-Menu.  
+* Double-click on the INSTALL.vbs file which will add CO<sub>2</sub>MPAS in the Windows Start-Menu.  
 * It is possible now to use CO<sub>2</sub>MPAS utilities from the Windows Start-Menu.  
        
 Linux users with a Python-3 installation with the scientific Python libraries updated to the correspondent _All-in-One_ versions ([list of libraries](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Python_libraries_version)), can install the CO<sub>2</sub>MPAS package through the command console (_pip install co2mpas_).   
    
 ## 3. My first CO<sub>2</sub>MPAS run.        
 The CO<sub>2</sub>MPAS tool can be used either through a [Graphical User Interface](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) or trough a [console](https://en.wikipedia.org/wiki/Command-line_interface).   
-The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI. In order to launch the GUI simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> Run CO2MPAS.    
+The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI. In order to launch the GUI simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> CO2MPAS.    
     
-Advanced users may refer to the [CO<sub>2</sub>MPAS site](https://co2mpas.io/usage.html) for a comprehensive description of the console usage. If you wish To launch the console, simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> Open [bash console](https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29) or Open [cmd.exe console](https://en.wikipedia.org/wiki/Cmd.exe) (choose the console in which you feel more confortable).   
+Advanced users may refer to the [CO<sub>2</sub>MPAS site](https://co2mpas.io/usage.html#co2mpas-command-syntax) for a comprehensive description of the console usage. If you wish To launch the console, simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> CO2MPAS CONSOLE. This will open a [cmd.exe console](https://en.wikipedia.org/wiki/Cmd.exe). From the cmd.exe console press Control+F2 to open a [bash console](https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29) if you feel more confortable with it.   
+Note that the console can also be launched from the CO2MPAS GUI Menu bar by clicking the _launch console_ button.  
   
 ### 3.1 Getting  the demo files.  
 The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. The CO<sub>2</sub>MPAS tool is accompanied by a set of demo files which are pre-populated Excel files containing realistic but fictitious data of vehicles.      
