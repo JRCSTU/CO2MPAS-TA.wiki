@@ -51,7 +51,7 @@ CO<sub>2</sub>MPAS is a backward-calculation longitudinal-dynamics CO<sub>2</sub
 **The CO<sub>2</sub>MPAS model uses as input data measured during a WLTP test of a given vehicle and predicts the CO<sub>2</sub> emission value that the same vehicle would have on a NEDC test.**   
   
 Two main scenarios are foreseen in the use of CO<sub>2</sub>MPAS:
-- **WLTP interpolation family**: users provide road loads, mass, WLTP bag results and time series for both WLTP-H and WLTP-L, and road loads, masses, and NEDC declared CO<sub>2</sub> for both NEDC-H and NEDC-L. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H and NEDC-L based on WLTP-L test respectively.
+- **WLTP interpolation family**: users provide road loads, mass, WLTP bag results and time series for both WLTP-H and WLTP-L, and road loads, masses, and NEDC declared CO<sub>2</sub> for both NEDC-H and NEDC-L. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H and NEDC-L based on WLTP-L test, respectively.
 - **Individual vehicle use**: users provide road loads, masses, WLTP bag results and time series for WLTP-H, and road loads, mass, and NEDC declared CO<sub>2</sub> for NEDC-H. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H. 
   
 Please be aware of the existing [known limitations](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-known-limitations) of the model.
