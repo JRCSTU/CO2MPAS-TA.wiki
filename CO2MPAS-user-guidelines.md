@@ -3,7 +3,7 @@
 
 ### This page contains user guidelines intended for first users of CO<sub>2</sub>MPAS. It contains the explanations and definitions required to understand how to use the model, understand its needs, and analyse its outputs. These guidelines are particularly written for users without specific IT knowledge. For a comprehensive explanation of the model refer to the [CO<sub>2</sub>MPAS site](https://co2mpas.io).   
   
-### Furthermore, the document contains a [glossary](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-glossary) with the definitions of the variables used in CO<sub>2</sub>MPAS.    
+### Furthermore, the document contains a [glossary](https://co2mpas.io/glossary.html) with the definitions of the variables used in CO<sub>2</sub>MPAS.    
 
 ***
 
