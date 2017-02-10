@@ -11,14 +11,14 @@
   
 [1. Aim of the CO<sub>2</sub>MPAS model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/1.-Aim-of-the-CO2MPAS-model.)     
 [2. Downloading and installing the software.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/2.-Downloading-and-installing-the-software.)   
-[3. My first CO<sub>2</sub>MPAS run.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#3-my-first-co2mpas-run)     
-  1. Getting the demo files.  
-  2. CO<sub>2</sub>MPAS running modes: type approval and engineering.  
-  3. Running the CO<sub>2</sub>MPAS model.
+[3. My first CO<sub>2</sub>MPAS run.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/3.-My-first-CO2MPAS-run.)     
+  1. [Getting the demo files](https://github.com/JRCSTU/CO2MPAS-TA/wiki/3.-My-first-CO2MPAS-run.#31-getting--the-demo-files).  
+  2. [CO<sub>2</sub>MPAS running modes: type approval and engineering](https://github.com/JRCSTU/CO2MPAS-TA/wiki/3.-My-first-CO2MPAS-run.#32-co2mpas-running-modes-type-approval-and-engineering).  
+  3. [Running the CO<sub>2</sub>MPAS model](https://github.com/JRCSTU/CO2MPAS-TA/wiki/3.-My-first-CO2MPAS-run.#33-running-the-co2mpas-model).
   
-[4. Exploring the output of the model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#4-exploring-the-output-of-the-model)   
-  1. The output file.  
-  2. The batch summary file.  
+[4. Exploring the output of the model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/4.-Exploring-the-output-of-the-model.)   
+  1. [The output file](https://github.com/JRCSTU/CO2MPAS-TA/wiki/4.-Exploring-the-output-of-the-model.#41-the-output-file).  
+  2. [The batch summary file](https://github.com/JRCSTU/CO2MPAS-TA/wiki/4.-Exploring-the-output-of-the-model.#42-the-batch-summary-file).  
     
 [5. Introducing a new vehicle.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#5-introducing-a-new-vehicle)   
   1. Creating an empty input file.  
@@ -46,111 +46,11 @@
 
 ***
 
-## 1. Aim of the CO<sub>2</sub>MPAS model.    
-CO<sub>2</sub>MPAS is a backward-calculation longitudinal-dynamics CO<sub>2</sub> and fuel-consumption simulator for light-duty M1 & N1 vehicles (cars and vans), specially crafted to calculate CO<sub>2</sub> emissions of a vehicle over the NEDC test by using the results of an official WLTP test, according to the [EU legislation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&dos_id=0&ds_id=45835&version=2).  
-  
-**The CO<sub>2</sub>MPAS model uses as input data measured during a WLTP test of a given vehicle and predicts the CO<sub>2</sub> emission value that the same vehicle would have on a NEDC test.**   
-  
-Two main scenarios are foreseen in the use of CO<sub>2</sub>MPAS:
-- **WLTP interpolation family**: users provide road loads, mass, WLTP bag results and time series for both WLTP-H and WLTP-L, and road loads, masses, and NEDC declared CO<sub>2</sub> for both NEDC-H and NEDC-L. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H and NEDC-L based on WLTP-L test, respectively.
-- **Individual vehicle use**: users provide road loads, masses, WLTP bag results and time series for WLTP-H, and road loads, mass, and NEDC declared CO<sub>2</sub> for NEDC-H. In this case, CO<sub>2</sub>MPAS predicts NEDC-H based on WLTP-H. 
-  
-Please be aware of the existing [known limitations](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-known-limitations) of the model.
-
-## 2. Downloading and installing the software.  
-CO<sub>2</sub>MPAS is fully developed in the [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) programming language. The CO<sub>2</sub>MPAS _All-in-One_ is a utility developed by the CO<sub>2</sub>MPAS-Team to provide users a fully functional Python environment to be able to run the CO<sub>2</sub>MPAS tool. It is important to be aware that CO<sub>2</sub>MPAS results depend on the version of the Python libraries installed in the computer. Therefore slightly different CO<sub>2</sub> predictions may occur for different combinations of Python libraries. The _All-in-One_ contains all the Python libraries (updated to their last version at the time of the release) needed to run CO<sub>2</sub>MPAS in computers running Windows. For type-approval declaration purposes it is mandatory to run CO<sub>2</sub>MPAS through the _All-in-One_ utility since this is the only way to guarantee that the CO<sub>2</sub>MPAS results are [reproducible](https://co2mpas.io/glossary.html#term-reproducibility) and [repeatable](https://co2mpas.io/glossary.html#term-repeatability).
-
-To download CO<sub>2</sub>MPAS an install it in your computer follow the following steps. 
-  
-* Download the _All-in-One_ from this [link](https://github.com/JRCSTU/CO2MPAS-TA/releases/download/v1.5.2/co2mpas_AIO-v1.5.2.7z) (right click and Save as). Note that it is a compressed file weighting 365 MB file.  
-* Uncompress the _All-in-One_ file that has a .7z extension with the 7-zip software. This software is similar to winzip and winrar but unlike those, 7-zip avoids out-of-memory errors when expanding long directories. 7-zip software can be downloaded for free from [here](http://portableapps.com/apps/utilities/7-zip_portable). Note that uncompressing the file can take up to 20 minutes.       
-![](https://co2mpas.io/_images/Co2mpasALLINONE-Extract.gif)    
-* Double-click on the INSTALL.vbs file which will add CO<sub>2</sub>MPAS in the Windows Start-Menu.  
-* It is possible now to use CO<sub>2</sub>MPAS utilities from the Windows Start-Menu.  
-       
-Linux users with a Python-3 installation with the scientific Python libraries updated to the correspondent _All-in-One_ versions ([list of libraries](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Python_libraries_version)), can install the CO<sub>2</sub>MPAS package through the command console (_pip install co2mpas_).   
-   
-## 3. My first CO<sub>2</sub>MPAS run.        
-The CO<sub>2</sub>MPAS tool can be used either through a [Graphical User Interface](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) or trough a [console](https://en.wikipedia.org/wiki/Command-line_interface).   
-The GUI is designed to help users to easily run CO<sub>2</sub>MPAS with a few clicks. This section explains the steps needed to make a simple CO<sub>2</sub>MPAS run using the GUI. In order to launch the GUI simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> CO2MPAS.    
-    
-Advanced users may refer to the [CO<sub>2</sub>MPAS site](https://co2mpas.io/usage.html#co2mpas-command-syntax) for a comprehensive description of the console usage. If you wish To launch the console, simply click on the Windows Start-Menu --> All Programs --> CO2MPAS --> CO2MPAS CONSOLE. This will open a [cmd.exe console](https://en.wikipedia.org/wiki/Cmd.exe). From the cmd.exe console press Control+F2 to open a [bash console](https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29) if you feel more confortable with it.   
-Note that the console can also be launched from the CO<sub>2</sub>MPAS GUI Menu bar by clicking the _launch console_ button.  
-  
-### 3.1 Getting  the demo files.  
-The input to CO<sub>2</sub>MPAS is provided my means of a Microsoft Excel file. The CO<sub>2</sub>MPAS tool is accompanied by a set of demo files which are pre-populated Excel files containing realistic but fictitious data of vehicles.      
-    
-In order to get the demo files click on the "Templates & Samples" tab of the CO<sub>2</sub>MPAS GUI and select the folder that will contain the demo files. --> The demo files (.xlsx) have been created in the designated folder.
-
-![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/generateDEMOS.gif)
-
-### 3.2 CO<sub>2</sub>MPAS running modes: type approval and engineering.  
-From Rally release (CO<sub>2</sub>MPAS v1.4.1), the model has two main modes of operation. Each mode is accompanied by an ad-hoc Run button and a launching console command.   
-For type approval use RUN TA button (`co2mpas ta` in the console); for engineering purposes, use the RUN button (`co2mpas batch` in the console).
-
-![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/main.PNG)
-
-### type approval: ```ta```
-===
-CO<sub>2</sub>MPAS simulates the NEDC fuel consumption and CO<sub>2</sub> emission of the given vehicle in **type approval mode** which means that the program reads just the [required declaration inputs](https://github.com/JRCSTU/CO2MPAS-TA/wiki/TA_compulsory_inputs) (marked as compulsory inputs in input file version >= 2.2.5) and produces an NEDC prediction. If CO<sub>2</sub>MPAS finds some extra input it will raise a warning and it will not produce any result. The type approval command is the CO<sub>2</sub>MPAS running mode that is fully aligned to the [WLTP-NEDC correlation Regulation](http://ec.europa.eu/transparency/regcomitology/index.cfm?do=search.documentdetail&dos_id=0&ds_id=45835&version=2)  
-
-### engineering: ```batch```
-====
-The CO<sub>2</sub>MPAS **engineering mode** provides the user full control of the tool. By using the engineering mode, all the running [flags](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#6-co2mpas-model-flags) become available for the user. Also, the user can provide additional inputs beyond the declaration ones and check their effect on the NEDC CO<sub>2</sub> prediction. The CO<sub>2</sub>MPAS model run in engineering mode, is less strict than the type approval mode and therefore it will more likely produce a result/produce error logs that can help understanding why the program is not predicting the NEDC CO<sub>2</sub> emission.   
-To launch a simulation from the GUI on engineering mode, once the input file/folder and the output folder have been indicated, click on the _Advanced_ button and a new menu will appear. Make sure to click on the Engineering Mode button until it gets colored in green (Green sets the flag to True, Red color sets the flag to False, default color does not set any flag).
-
-![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/runBatchmode.gif)
-
-In order to use the engineering mode from the command line, the flag `engineering_mode` has to be set to True either in the Excel input file, either through the command line (```co2mpas batch "C:/myinputs" -O "C:/myoutputs" -D flag.engineering_mode=True```).   
 
 
-### 3.3 Running the CO<sub>2</sub>MPAS model.  
-  
-Follow these steps to run CO<sub>2</sub>MPAS on Type-approval mode, using a demo file as input:  
-- click "CO2MPAS" from the Windows Start-Menu to launch the GUI.  
-- select as input one of the demo files from the appropriate folder.   
-- select the Output folder.   
-- Click on RUN TA button.
-- You can follow the execution of the model in the _Log messages_ box. For a successful execution the output files will be allocated in the selected Output Folder and the files are also accesible in the _Output Result Files_ box of the GUI. Note that if needed, the log provided by the model can be copied by selecting the text with the mouse and pressing ``Ctrl+C``
 
-![](https://github.com/vinci1it2000/co2mpas/blob/534a80a2ca4cfc3d69a41b9db3653ef24b21bebd/doc/_static/Co2mpasALLINONE-TA_Run.gif)
-   
-## 4. Exploring the output of the model.  
-CO<sub>2</sub>MPAS produces by default 1 output file per each input file plus an additional batch summary file that contains a set of results from each input file. From version 1.4.1 CO<sub>2</sub>MPAS produces within the output file a tab named _output_report_ containing the main results and a tab named _dice_report_ that is issued for [sampling](https://co2mpas.io/glossary.html#term-dice). CO<sub>2</sub>MPAS is built in such a way that the nomenclature of the output and summary files is as follows: 
-- output file: _YYYYMMDD_HHMMSS-inputfilename.xlsx_   
-- batch summary file: _YYYYMMDD_HHMMSS-summary.xlsx_
 
-### 4.1 The output file
-The output file contains the following set of Excel tabs:   
-#### CO2MPAS SUMMARY OUTPUT REPORT (_output_report_ tab).
-This Excel tab contains an individual code for the simulated vehicle [Vehicle family ID](https://co2mpas.io/glossary.html#term-vehicle-family-id), the CO<sub>2</sub>MPAS version used, the date and time when CO<sub>2</sub>MPAS was used, and whether CO<sub>2</sub>MPAS  was used in type approval or engineering mode.   
-  
-The second table presents the declared and the simulated average specific CO<sub>2</sub> emissions [ki-factor corrected](https://co2mpas.io/glossary.html#term-ki-factor) and it shows the calculated deviation as ``(Prediction - Target)/Target*100``. For each WLTP interpolation family, the manufacturer shall declare to the approval authority the NEDC CO<sub>2</sub> combined value for vehicle H, and, where applicable, vehicle L. That value should be Ki factor corrected. The NEDC CO<sub>2</sub> reference values for vehicle H and, where applicable, vehicle L simulated by the CO<sub>2</sub>MPAS and Ki factor corrected can be found in second raw. The CO<sub>2</sub>MPAS deviation (%) is shown in the third raw.
-   
-The final NEDC CO<sub>2</sub> value for test vehicle H or L to be used in the type approval certificate shall be the manufacturer declared value, if CO<sub>2</sub>MPAS deviation does not exceed 4 per cent (4.0000001 is not accepted as valid result). CO<sub>2</sub>MPAS deviation may be negative without any limitation. If the CO<sub>2</sub>MPAS deviation exceeds the manufacturer declared value by more than 4 per cent, the NEDC CO<sub>2</sub> simulated by the CO<sub>2</sub>MPAS may be used in the type approval certificate for test vehicle H or L, or the manufacturer may request that a physical measurement is performed.    
-    
-The third table presents the information about CO<sub>2</sub> emissions simulated by CO<sub>2</sub>MPAS for UDC and EUDC phases of NEDC. These values are not Ki factor corrected and should be used for the purpose of calculations outlined in section 3.3. of Annexes to the correlation regulation.
 
-The fourth table presents the submodel scores for the simulations. The CO<sub>2</sub>MPAS model is comprised of 8 submodels each one of them is calibrated based on the input WLTP data provided. The calibrated model is then used to predict NEDC. Essentially, a model fails the calibration when CO<sub>2</sub>MPAS is unable to accurately (according to the empirical scores set by JRC) reproduce the behaviour over WLTP. A warning is announced to the user but CO<sub>2</sub>MPAS proceeds to the prediction phase. The metrics and scores for each submodel are described in the [site](https://co2mpas.io/_images/CO2MPAS_model_score_targets_limits.png). A color code is assigned to the score in order to help the user to qualitatively assess the performance of each submodel (dark green meaning Good performance and graduately changing to orange which indicates a problem in the calibration). Additionaly, the _output file_ summarizes basic inputs of the simulated vehicle (RLs, masses, engine capacity, etc.). This summary may contain confidential data but it is not in any case subject to online circulation.      
-
-#### CO2MPAS DICE REPORT (_dice_report_ tab)   
-This tab contains non-confidential information, including the CO<sub>2</sub>MPAS deviation, to be communicated to the time-stamp server via a [timestamped email](https://co2mpas.io/glossary.html#term-dice-email). After this communication the [DICE](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#8-the-dice) will be rolled selecting randomly 10% of the cases for a pysical test. The type approval authority or the designated technical service, as well as the supervisory body (DG CLIMA), will receive the [dice stamp](https://co2mpas.io/glossary.html#term-dice-stamp) stating the [dice decision](https://co2mpas.io/glossary.html#term-dice-decision-flag) (either **SAMPLE** or **OK**), that is to say whether to run a physical NEDC test (taking into account the precisions specified in section 3.3. of Annexes to the correlation regulation) or not. Note that the sampling is implemented from the "Stamp" release and it is to be used by means of the command console.     
-       
-#### SUMMARY (_summary_ tab)
-It contains a comprehensive overview of the main model inputs, outputs and scores regarding the functioning of the CO<sub>2</sub>MPAS sumodels.    
-    
-#### NEDC and WLTP graph tabs.
-These tabs contain a graphical overview of the calibration, and prediction of the CO<sub>2</sub>MPAS model for the aforementioned cycles. They aim at understanding the general behaviour of a simulated vehicle for the main temporal series (electric currents, engine power, engine speed, velocity, temperature, fuel consumption).    
-    
-#### MODEL OUPUT TABS.
-The following tabs contain all the data that was input the CO<sub>2</sub>MPAS model as well as all the data that was produced during the simulation. This information is explicit for transparency purposes. Note that a CO<sub>2</sub>MPAS output file can be run as input since it contains all the necessary input data.
-    
-#### PROCESS INFORMATION
-The _proc_info_ Excel tab contains a list of the model version (together with the Python libraries version), as well as the runtime of the execution and the flags that were used. This information is essential to replicate the run if needed in the future to get the same outputs.   
-    
-### 4.2 The batch summary file
-The summary file contains the CO<sub>2</sub> target and prediction values for every phase as well as a list of the model CO<sub>2</sub> parameters, and the information of success/fail flags of CO<sub>2</sub> submodels for all the vehicles that were launched together in the same simulation. It is a light file that can be easily stored for future reference/comparisons.   
-     
 ## 5. Introducing a new vehicle.  
 Here follows an overview of the contents of the CO<sub>2</sub>MPAS input file. The section provides information on the inputs that are expected to be filled in in the input file for CO<sub>2</sub>MPAS to work. Please, be sure to check the [glossary](https://co2mpas.io/glossary.html) for the definitions used in the input file.   
     
