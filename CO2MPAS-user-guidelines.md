@@ -9,7 +9,7 @@
 
 ## Index of the user guidelines
   
-[1. Aim of the CO<sub>2</sub>MPAS model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Aim-of-the-CO2MPAS-model)     
+[1. Aim of the CO<sub>2</sub>MPAS model.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/1.-Aim-of-the-CO2MPAS-model.)     
 [2. Downloading and installing the software.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/2.-Downloading-and-installing-the-software.)   
 [3. My first CO<sub>2</sub>MPAS run.](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#3-my-first-co2mpas-run)     
   1. Getting the demo files.  
