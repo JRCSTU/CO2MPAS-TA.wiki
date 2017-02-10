@@ -11,3 +11,4 @@ To download CO<sub>2</sub>MPAS an install it in your computer follow the followi
        
 Linux users with a Python-3 installation with the scientific Python libraries updated to the correspondent _All-in-One_ versions ([list of libraries](https://github.com/JRCSTU/CO2MPAS-TA/wiki/Python_libraries_version)), can install the CO<sub>2</sub>MPAS package through the command console (_pip install co2mpas_).   
    
+[Back to the Index of the user guidelines](https://github.com/JRCSTU/CO2MPAS-TA/wiki/CO2MPAS-user-guidelines#index-of-the-user-guidelines)
