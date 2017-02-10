@@ -238,7 +238,14 @@ If the e-mail config file is properly set when typing ``co2dice project ls``, a 
 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/02_create_project.PNG)  
 
-- type ``co2dice project append -i C:/MyInputfile.xlsx -o C:/MyOutputfile.xlsx``. This will add the Input and Output files from CO<sub>2</sub>MPAS to the project. Now the state of the project is ``wltp_iof`` meaning that input and output file have been added to the project.
+- type:
+
+  ```
+  co2dice project append  -i C:/MyInputfile.xlsx  -o C:/MyOutputfile.xlsx  C:/MySummaryfile.xlsx
+  ```
+
+  to add the Input, Output and Summary files from CO<sub>2</sub>MPAS into the DICE-project. 
+  Now the state of the project is ``wltp_iof`` meaning that input and output file have been added to the project.
 
 ![](https://github.com/VictorValverde/CO2MPASreporting/blob/SummaryMultipleVehicles/03_append_documents.PNG)  
 
