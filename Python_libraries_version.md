@@ -1,4 +1,5 @@
-_All-in-One version 1.5.x_ Python libraries version.  
+_All-in-One version 1.5.5_ Python libraries version.
+
 * adodbapi (2.6.0.7)
 * alabaster (0.7.9)
 * algopy (0.5.3)
@@ -29,7 +30,7 @@ _All-in-One version 1.5.x_ Python libraries version.
 * clint (0.5.1)
 * cloudpickle (0.2.1)
 * clrmagic (0.0.1a2)
-* co2mpas (1.5.5rc0)
+* co2mpas (1.5.5.post0)
 * colorama (0.3.7)
 * CommonMark (0.5.4)
 * comtypes (1.1.3)
@@ -42,6 +43,7 @@ _All-in-One version 1.5.x_ Python libraries version.
 * dask (0.12.0)
 * datashape (0.5.2)
 * db.py (0.5.2)
+* ddt (1.1.1)
 * decorator (4.0.10)
 * dill (0.2.6)
 * distributed (1.14.0)
@@ -207,6 +209,7 @@ _All-in-One version 1.5.x_ Python libraries version.
 * scipy (0.18.1)
 * seaborn (0.8.dev0)
 * setuptools (28.7.1)
+* setuptools-git (1.1)
 * simplegeneric (0.8.1)
 * simplejson (3.10.0)
 * sip (4.18.1)
