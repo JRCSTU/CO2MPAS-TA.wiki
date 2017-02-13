@@ -1,3 +1,8 @@
+* Type Approval identifier (Section 1)
+* World Manufacturer identifier
+* Type Approval year
+* Family Type ('IP', 'RL', 'RM', 'PR')
+* Type Approval sequence number
 * fuel_type
 * engine_fuel_lower_heating_value
 * fuel_carbon_content_percentage
