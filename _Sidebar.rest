@@ -10,7 +10,7 @@
   * [[Glossary|https://co2mpas.io/glossary.html]]
   * [[Presentations|Presentations-from-CO2MPAS-meetings]]
   * [[Demo files and test cases|Demos]]
-  * [[HOWTO to assess CO2MPAS results? |https://github.com/JRCSTU/CO2MPAS-TA/wiki/11.-How-to-assess-CO-sub-2--sub-MPAS-results.]]
+  * [[HOWTO to assess CO2MPAS results? |https://github.com/JRCSTU/CO2MPAS-TA/wiki/11.-How-to-assess-CO2MPAS-results.]]
   * [[Known Limitations|CO2MPAS-known-limitations]]
   * [[Compulsory inputs for Type approval|TA_compulsory_inputs]]
 
