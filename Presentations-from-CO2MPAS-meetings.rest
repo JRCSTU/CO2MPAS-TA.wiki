@@ -37,3 +37,7 @@
 - `Considerations AFTER running CO2MPAS (PDF) <https://jrcstu.github.io/co2mpas/Presentations/After_CO2MPAS_Jelica.pdf>`_
 
 In the [[Demos]] page of the wiki you can find input and output CO2MPAS files to get practice on filling-in the input file, and checking problems, synchronizing, etc.
+
+15-May 2016 CO2MPAS Workshop with TSs
+===============================================
+Download this "unpublished" release: https://github.com/JRCSTU/CO2MPAS-TA/releases/edit/untagged-810f9bd2c55dab50f344
