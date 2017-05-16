@@ -44,7 +44,7 @@ Download this "unpublished" release: https://github.com/JRCSTU/CO2MPAS-TA/releas
 
 - `Agenda (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_Agenda_workshop_for_TA-TS.pdf>`_
 
-- `NEDC/WLTP correlation process (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_Correlation_process_Ispra_May 2017_FINAL for CIRCABC.pdf>`_
+- `NEDC/WLTP correlation process (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_Correlation_process_Ispra_May_2017_FINAL_for_CIRCABC.pdf>`_
 
 - `Overview of the Correlation and CO2MPAS process (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_Correlation_process.pdf>`_
 
