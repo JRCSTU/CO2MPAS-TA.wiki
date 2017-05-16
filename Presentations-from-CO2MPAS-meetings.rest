@@ -42,16 +42,14 @@ In the [[Demos]] page of the wiki you can find input and output CO2MPAS files to
 ===============================================
 Download this "unpublished" release: https://github.com/JRCSTU/CO2MPAS-TA/releases/tag/v1.5.7.b3
 
-- `Agenda (PDF) <jrcstu.github.io/co2mpas/Presentations/20170515_Agenda_workshop_for_TA-TS.pdf>`_
+- `Agenda (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_Agenda_workshop_for_TA-TS.pdf>`_
 
-- `NEDC/WLTP correlation process (PDF) <jrcstu.github.io/co2mpas/Presentations/20170515_Correlation_process_Ispra_May 2017_FINAL for CIRCABC.pdf>`_
+- `NEDC/WLTP correlation process (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_Correlation_process_Ispra_May 2017_FINAL for CIRCABC.pdf>`_
 
-- `Overview of the Correlation and CO2MPAS process (PDF) <jrcstu.github.io/co2mpas/Presentations/20170515_Correlation_process.pdf>`_
+- `Overview of the Correlation and CO2MPAS process (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_Correlation_process.pdf>`_
 
-- `CO2MPAS users contact channels (PDF) <jrcstu.github.io/co2mpas/Presentations/20170515_user_communication.pdf>`_
+- `CO2MPAS users contact channels (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_user_communication.pdf>`_
 
-- `Working Document about DICE (PDF) <jrcstu.github.io/co2mpas/Presentations/20170515_CO2MPAS_WS_Instructions_for_running_DICE.pdf>`_
+- `Working Document about DICE (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_CO2MPAS_WS_Instructions_for_running_DICE.pdf>`_
 
-- `Instruction and configurations for the DICE (PDF) <jrcstu.github.io/co2mpas/Presentations/20170515_CO2MPAS_Instruction_SOCKS-DICE_commands_DICE_workflow.pdf>`_
-
-
+- `Instruction and configurations for the DICE (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_CO2MPAS_Instruction_SOCKS-DICE_commands_DICE_workflow.pdf>`_
