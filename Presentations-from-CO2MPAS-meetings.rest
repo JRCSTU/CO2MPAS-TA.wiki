@@ -41,3 +41,5 @@ In the [[Demos]] page of the wiki you can find input and output CO2MPAS files to
 15-May 2017 CO2MPAS Workshop with TSs
 ===============================================
 Download this "unpublished" release: https://github.com/JRCSTU/CO2MPAS-TA/releases/tag/v1.5.7.b3
+
+- `Agenda (PDF) <https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/Presentations/20170515_Agenda_workshop_for_TA-TS.pdf>`_
