@@ -53,3 +53,7 @@ Download this "unpublished" release: https://github.com/JRCSTU/CO2MPAS-TA/releas
 - `Working Document about DICE (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_CO2MPAS_WS_Instructions_for_running_DICE.pdf>`_
 
 - `Instruction and configurations for the DICE (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_CO2MPAS_Instruction_SOCKS-DICE_commands_DICE_workflow.pdf>`_
+
+Other material
+==============
+- `Secure Data Handling <https://docs.google.com/presentation/d/13CoriiB5qpvkUrDZ8fSLQyg9MWFoe1k9TC7Ypl0FCxg/edit?usp=sharing>`_
