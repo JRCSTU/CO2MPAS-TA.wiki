@@ -56,4 +56,4 @@ Download this "unpublished" release: https://github.com/JRCSTU/CO2MPAS-TA/releas
 
 Other material
 ==============
-- `Secure Data Handling <https://docs.google.com/presentation/d/13CoriiB5qpvkUrDZ8fSLQyg9MWFoe1k9TC7Ypl0FCxg/edit?usp=sharing>`_
+- `Secure Data Handling <https://docs.google.com/presentation/d/1iO4vGkb_IC3BmgXLULwBkxqNsBMPkFeUypo36iUusgc/>`_
