@@ -54,6 +54,16 @@ Download this "unpublished" release: https://github.com/JRCSTU/CO2MPAS-TA/releas
 
 - `Instruction and configurations for the DICE (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_CO2MPAS_Instruction_SOCKS-DICE_commands_DICE_workflow.pdf>`_
 
+14-Νοv 2018 CO2MPAS Workshop Enlargement and Integration Action 2018
+====================================================================
+
+- `Agenda (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20181114_Agenda_Enlargement.pdf>`_
+
+- `European policies to reduce CO2 emissions and fuel/energy consumption from road transport (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20181114_Regulations.pdf>`_
+
+- `Introduction to the CO2MPAS tool (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20181114_co2mpas_presentation.pdf>`_
+
+
 Other material
 ==============
 - `Secure Data Handling <https://docs.google.com/presentation/d/1iO4vGkb_IC3BmgXLULwBkxqNsBMPkFeUypo36iUusgc/>`_
