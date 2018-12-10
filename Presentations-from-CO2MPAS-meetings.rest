@@ -54,7 +54,7 @@ Download this "unpublished" release: https://github.com/JRCSTU/CO2MPAS-TA/releas
 
 - `Instruction and configurations for the DICE (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20170515_CO2MPAS_Instruction_SOCKS-DICE_commands_DICE_workflow.pdf>`_
 
-14-Νοv 2018 CO2MPAS Workshop Enlargement and Integration Action 2018
+15-Νοv 2018 CO2MPAS Workshop Enlargement and Integration Action 2018
 ====================================================================
 
 - `Agenda (PDF) <https://jrcstu.github.io/co2mpas/Presentations/20181114_Agenda_Enlargement.pdf>`_
