@@ -13,7 +13,7 @@
 3. [CO<sub>2</sub>MPAS model related](#model)
 
 
-### CO<sub>2</sub>MPAS start <a name="introduction"></a>
+## CO<sub>2</sub>MPAS start <a name="introduction"></a>
 
 
 #### 1) Demo Files 
@@ -94,7 +94,7 @@ In particular, the EUPL is NOT a "permissive" license[1], but a "copyleft" one[2
 [2] [https://en.wikipedia.org/wiki/Copyleft](https://en.wikipedia.org/wiki/Copyleft)  
 
 
-### CO<sub>2</sub>MPAS related regulation <a name="regulation"></a>
+## CO<sub>2</sub>MPAS related regulation <a name="regulation"></a>
 
 
 #### 1) Correlation Regulation 
@@ -306,7 +306,7 @@ This regression line will then be used to determine CO<sub>2</sub>  emissions of
 if their cycle energy is between energy high (TMH and RLH) and energy low (TML and RLL).   
 
 
-### CO<sub>2</sub>MPAS model <a name="model"></a>
+## CO<sub>2</sub>MPAS model <a name="model"></a>
 
 
 #### 1) SOC balance 
