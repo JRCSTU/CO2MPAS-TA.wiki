@@ -24,13 +24,14 @@ Q:
 Can you provide some information on the physical background. We are interested in the formulas used for the calculations CO<sub>2</sub>MPAS tool.  
 A:  
 All the formulas are visible to the users if you visit the respective functions' description pages. If you haven't already done so,
-we suggest that you get started from here: https://CO<sub>2</sub>MPAS.io/explanation.html . 
-Further to the above by visiting https://CO<sub>2</sub>MPAS.io/py-modindex.html  you will find all the "physical" functions containing the respective equations.  
-For example by clicking on the " CO<sub>2</sub>MPAS.model.physical.wheels" you will see a listing of all the functions related to the wheels.  
+we suggest that you get started from here: [https://CO<sub>2</sub>MPAS.io/explanation.html](https://CO<sub>2</sub>MPAS.io/explanation.html). 
+Further to the above by visiting [https://CO<sub>2</sub>MPAS.io/py-modindex.html](https://CO<sub>2</sub>MPAS.io/py-modindex.html) 
+you will find all the "physical" functions containing the respective equations.  
+For example by clicking on the "CO<sub>2</sub>MPAS.model.physical.wheels" you will see a listing of all the functions related to the wheels.  
 The new list that will appear will contain the name of the functions and links to further details. 
 Take for example one of the functions "calculate_wheel_powers".
 You will be prompted with all the characteristics of the function and a link to the sources of the function where you can examine in detail all the formulas and the code itself 
-(https://CO<sub>2</sub>MPAS.io/_modules/CO<sub>2</sub>MPAS/model/physical/wheels.html#calculate_wheel_powers)
+([https://CO<sub>2</sub>MPAS.io/_modules/CO<sub>2</sub>MPAS/model/physical/wheels.html#calculate_wheel_powers](https://CO<sub>2</sub>MPAS.io/_modules/CO<sub>2</sub>MPAS/model/physical/wheels.html#calculate_wheel_powers))
 
 
 #### 3) Validation of CO<sub>2</sub>MPAS    
@@ -53,10 +54,10 @@ Can you please send to me the information how to download the last version of th
 And where can I find the last documents, release notes etc?  
 A:  
 The starting page for all resources related to using CO<sub>2</sub>MPAS is this one:  
-    https://CO<sub>2</sub>MPAS.io  
+    [https://CO<sub>2</sub>MPAS.io](https://CO<sub>2</sub>MPAS.io)
 Please take the time and familiarize your self with the instructions provided within.
 For more technical guidelines you may search into the wiki:  
-    https://github.com/JRCSTU/CO<sub>2</sub>MPAS-TA/wiki/CO<sub>2</sub>MPAS-user-guidelines  
+    [https://github.com/JRCSTU/CO<sub>2</sub>MPAS-TA/wiki/CO<sub>2</sub>MPAS-user-guidelines](https://github.com/JRCSTU/CO<sub>2</sub>MPAS-TA/wiki/CO<sub>2</sub>MPAS-user-guidelines)
 Finally, you may register into GitHub, [CO<sub>2</sub>MPAS-TA](https://github.com/JRCSTU/CO<sub>2</sub>MPAS-TA) and [open an issue](https://github.com/JRCSTU/CO<sub>2</sub>MPAS-TA/issues)  
 and subscribe to the [issue #8](https://github.com/JRCSTU/CO<sub>2</sub>MPAS-TA/issues/8) in order to get notifications for the new CO<sub>2</sub>MPAS releases.
 
@@ -146,7 +147,7 @@ A:
 SOC Balance [%] is the low voltage battery balance SOC. 
 CO<sub>2</sub>MPAS software tries to maintain this SOC, so in WLTP SOC will oscillate around this value.
 SOC window [%] is the range around the balance point where SOC will oscillate.  
-![soc_balance](https://github.com/JRCSTU/jrcstu.github.io/blob/master/CO<sub>2</sub>MPAS/co2mpas_faq/soc_balance.PNG)
+![soc_balance](https://github.com/JRCSTU/jrcstu.github.io/blob/master/co2mpas/co2mpas_faq/soc_balance.PNG)
 
 
 #### 3) Engine speed out hot  
@@ -197,7 +198,7 @@ For a true quality check we would need an ECU, or fuel flow-meter generated sign
 
 #### 8) ``Dyno axis``   
 Q:   
-What does the input ``Number of dyno axis WLTP`` mean?
+What does the input ``Number of dyno axis WLTP`` mean?   
 A:  
 Usually NEDC test results measured at single roller dynos (1 axis),  
 while the WLTP foresees measurements to be done at 2 roller dynos (2 axis).  
@@ -227,7 +228,7 @@ Input cannot be parsed, due to:
 ````  
 A:  
 When reading the input file, CO<sub>2</sub>MPAS uses a schema to check that the data provided follows a set of basic criteria. In the case of the alternator currents, those are negative when the alternator is on and charging the battery.  
- It can be bypassed using the --soft-validation flag for engineering mode, i.e. to investigate results on a given car despite not following all the specifications established in the GTR.  
+ It can be bypassed using the soft validation flag for engineering mode, i.e. to investigate results on a given car despite not following all the specifications established in the GTR.  
 
 The check is trying to identify a possible input error. 
 1) Since the alternator should not contribute to the vehicle motion, its current have to be <= 0  
@@ -293,8 +294,8 @@ Q:
 If we calculate 4WD vehicles (tested on a 2 axes dyno)  in Co2mPAS, 
 we receive following error:   
 ```   
-:WARNI:CO<sub>2</sub>MPAS.model.physical.final_drive:WARNING: n_dyno_axes(1) < n_wheel_drive(4) / 2!    
-:WARNI:CO<sub>2</sub>MPAS.model.physical.final_drive:WARNING: n_dyno_axes(1) < n_wheel_drive(4) / 2!    
+:WARNI:CO2MPAS.model.physical.final_drive:WARNING: n_dyno_axes(1) < n_wheel_drive(4) / 2!    
+:WARNI:CO2MPAS.model.physical.final_drive:WARNING: n_dyno_axes(1) < n_wheel_drive(4) / 2!    
 ```   
 For 4WD model we set in the input file `n_dyno_axes` =2 and n_wheel_drive =4.
 Still, in the output file we see that the NEDC was simulated with `n_dyno_axes` =1.    
@@ -340,7 +341,7 @@ c. If you find a specific problem with regards to RPM prediction during cold sta
 please let us know what is it precisely by providing us the respective input data (if possible).
 
 
-#### 15) ``increased electrical power effect on CO<sub>2</sub> ``
+#### 15) ``increased electrical power effect on CO2 ``
 Q:  
 I tried to simulate the effect of an increased electrical power consumption by increasing the alternator and battery current (WLTP input) by a certain percentage (e.g. 20%, 40%, 60%, 80%, 100%), 
 without touching other input data. 
@@ -557,7 +558,8 @@ If min and/or max tire pressure is different for front and rear tires than it sh
 Q:  
 Is CO<sub>2</sub>MPAS able to identify Start-Stop activation at speed higher than 0? Input data: In which cycle does Start-stop-activating time is referring to?  
 A:  
-Model will identify that from WLTP tests. Start-Stop activation time refers to NEDC. Find better definitions now in https://CO<sub>2</sub>MPAS.io/glossary.html#input-file-terminology  
+Model will identify that from WLTP tests. Start-Stop activation time refers to NEDC. 
+Find better definitions now in [https://CO<sub>2</sub>MPAS.io/glossary.html#input-file-terminology](https://CO<sub>2</sub>MPAS.io/glossary.html#input-file-terminology)  
 
 
 #### 30)  Start-Stop activation  
