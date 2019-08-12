@@ -7,7 +7,7 @@
 **This page will be frequently updated. 
 
 
-# Table of contents
+## Table of contents
 1. [CO<sub>2</sub>MPAS start](#introduction)
 2. [CO<sub>2</sub>MPAS regulation related](#regulation)
 3. [CO<sub>2</sub>MPAS model related](#model)
@@ -77,8 +77,8 @@ in order to receive type approval for the specific vehicle.
 On the other hand, in the Draft implementing measure (D045835/02) it mentions the following: 
 “…(4)It is however desirable to limit the testing burden for both manufacturers and type approval 
 authorities and the possibility to determine the reference NEDC CO<sub>2</sub>  emission values by way of simulations should therefore be provided. “
-The last cited sentence would mean that the manufacturer is able to decide whether they want to use the simulation tool or not. 
-A:  
+The last cited sentence would mean that the manufacturer is able to decide whether they want to use the simulation tool or not.    
+A:     
 Only in case of hybrids and plug-in hybrids OEMs can skip the use of correlation tool and go directly with double testing (NEDC). For all other technologies correlation tool must be used.
 
 
@@ -660,8 +660,8 @@ CO<sub>2</sub>MPAS selects the optimal ratio at each point from the plausible de
 #### 24) ``fuel_saving_ta_strategy``
 Q:  
 For the variable ``fuel_saving_at_strategy``, it is difficult to enter an explicit value for this variable. 
-What are the technical conditions or orientation guide to answer this question: Use a higher gear at constant speed or not?
-A:  
+What are the technical conditions or orientation guide to answer this question: Use a higher gear at constant speed or not?   
+A:     
 All AT cases that we have investigated it is quite clear if the gearbox employs such a logic at steady state driving or if it doesn't (in NEDC).  
 Our advice on how to test ex-post the validity of the selection is the following. 
 Run CO<sub>2</sub>MPAS in both modes (enabled and disabled). 
@@ -735,7 +735,7 @@ Finally, you try to synchronize the data with reference velocities these two sig
 
 #### 29)  Tyre pressure  
 Q:      
-How to determine Pmax and Pmin for vehicles which have different tyre pressure between front and rear??   
+How to determine Pmax and Pmin for vehicles which have different tyre pressure between front and rear?    
 A:   
 If min and/or max tire pressure is different for front and rear tires than it shall be calculated as average min and/or average max of front and rear pressures.
 
