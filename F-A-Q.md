@@ -99,7 +99,7 @@ In particular, the EUPL is NOT a "permissive" license[1], but a "copyleft" one[2
 
 #### 1) Correlation Regulation 
 Q:   
-Where can we find the correlation regulation? 
+Where can we find the correlation regulation?
 A:  
 Below some useful links:  
 - The correlation regulation for passenger vehicles REGULATION (EU) 2017/1153 [Here the consolidated version with latest updates on 21.12.2018](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:02017R1153-20190201&from=EN)
