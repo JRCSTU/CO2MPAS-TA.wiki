@@ -18,7 +18,7 @@
 
 #### 1) Demo Files 
 Q:  
-What vehicles are the Demo files consisted of?  
+Which vehicles are used in the Demo files?  
 A:  
 Vehicles provided in the Demo files do not correspond to real vehicles. 
 The data included in those files are indicative mixes of data from real vehicles but the final result does not correspond to any actual car. 
