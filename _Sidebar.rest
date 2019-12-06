@@ -1,4 +1,4 @@
-* **Home:** https://co2mpas.io/
+* **Home:** https://co2mpas.readthedocs.io/
 * `repository <https://github.com/JRCSTU/CO2MPAS-TA>`_
 * `downloads <http://github.com/JRCSTU/CO2MPAS-TA/releases/>`_
 * `docs <http://docs.co2mpas.io/>`_
